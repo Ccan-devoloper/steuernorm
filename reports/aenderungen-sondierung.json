@@ -1,5 +1,5 @@
 {
- "erzeugt": "2026-11-01T12:43:03.438Z",
+ "erzeugt": "2026-12-02T01:17:53.000Z",
  "basis": "https://testphase.rechtsinformationen.bund.de",
  "gesetz": "Solidaritätszuschlaggesetz",
  "proben": [
@@ -196,12 +196,12 @@
    "url": "https://testphase.rechtsinformationen.bund.de/v1/legislation?searchTerm=Umsatzsteuergesetz",
    "status": 200,
    "typ": "application/json",
-   "laenge": 99281,
+   "laenge": 95366,
    "daten": {
     "@type": "hydra:Collection",
     "@context": "https://testphase.rechtsinformationen.bund.de/v1/context.jsonld",
     "@id": "/v1/legislation?pageIndex=0&size=100",
-    "totalItems": 48,
+    "totalItems": 46,
     "member": [
      {
       "@type": "SearchResult",
@@ -228,22 +228,22 @@
        "encoding": [
         {
          "@type": "LegislationObject",
-         "@id": "/v1/legislation/eli/bund/bgbl-1/1979/s1953/2026-06-29/1/deu/2026-08-07/regelungstext-1/html",
-         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/1979/s1953/2026-06-29/1/deu/2026-08-07/regelungstext-1.html",
+         "@id": "/v1/legislation/eli/bund/bgbl-1/1979/s1953/2026-06-29/1/deu/2026-11-23/regelungstext-1/html",
+         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/1979/s1953/2026-06-29/1/deu/2026-11-23/regelungstext-1.html",
          "encodingFormat": "text/html",
          "inLanguage": "de"
         },
         {
          "@type": "LegislationObject",
-         "@id": "/v1/legislation/eli/bund/bgbl-1/1979/s1953/2026-06-29/1/deu/2026-08-07/regelungstext-1/xml",
-         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/1979/s1953/2026-06-29/1/deu/2026-08-07/regelungstext-1.xml",
+         "@id": "/v1/legislation/eli/bund/bgbl-1/1979/s1953/2026-06-29/1/deu/2026-11-23/regelungstext-1/xml",
+         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/1979/s1953/2026-06-29/1/deu/2026-11-23/regelungstext-1.xml",
          "encodingFormat": "application/xml",
          "inLanguage": "de"
         },
         {
          "@type": "LegislationObject",
-         "@id": "/v1/legislation/eli/bund/bgbl-1/1979/s1953/2026-06-29/1/deu/2026-08-07/zip",
-         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/1979/s1953/2026-06-29/1/deu/2026-08-07.zip",
+         "@id": "/v1/legislation/eli/bund/bgbl-1/1979/s1953/2026-06-29/1/deu/2026-11-23/zip",
+         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/1979/s1953/2026-06-29/1/deu/2026-11-23.zip",
          "encodingFormat": "application/zip",
          "inLanguage": "de"
         }
@@ -1978,67 +1978,6 @@
       "@type": "SearchResult",
       "item": {
        "@type": "Legislation",
-       "@id": "/v1/legislation/eli/bund/bgbl-1/2009/s1870/2026-10-19/1/deu",
-       "name": "Tabaksteuergesetz",
-       "legislationIdentifier": "eli/bund/bgbl-1/2009/s1870/2026-10-19/1/deu",
-       "exampleOfWork": {
-        "@type": "Legislation",
-        "@id": "/v1/legislation/eli/bund/bgbl-1/2009/s1870",
-        "legislationIdentifier": "eli/bund/bgbl-1/2009/s1870",
-        "legislationDate": "2009-07-15",
-        "datePublished": "2009-07-21",
-        "isPartOf": {
-         "@type": "PublicationIssue",
-         "name": "BGBl I, 2009 1870"
-        }
-       },
-       "temporalCoverage": null,
-       "abbreviation": "TabStG",
-       "alternateName": null,
-       "legislationLegalForce": "InForce",
-       "encoding": [
-        {
-         "@type": "LegislationObject",
-         "@id": "/v1/legislation/eli/bund/bgbl-1/2009/s1870/2026-10-19/1/deu/2026-10-20/regelungstext-1/html",
-         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/2009/s1870/2026-10-19/1/deu/2026-10-20/regelungstext-1.html",
-         "encodingFormat": "text/html",
-         "inLanguage": "de"
-        },
-        {
-         "@type": "LegislationObject",
-         "@id": "/v1/legislation/eli/bund/bgbl-1/2009/s1870/2026-10-19/1/deu/2026-10-20/regelungstext-1/xml",
-         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/2009/s1870/2026-10-19/1/deu/2026-10-20/regelungstext-1.xml",
-         "encodingFormat": "application/xml",
-         "inLanguage": "de"
-        },
-        {
-         "@type": "LegislationObject",
-         "@id": "/v1/legislation/eli/bund/bgbl-1/2009/s1870/2026-10-19/1/deu/2026-10-20/zip",
-         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/2009/s1870/2026-10-19/1/deu/2026-10-20.zip",
-         "encodingFormat": "application/zip",
-         "inLanguage": "de"
-        }
-       ]
-      },
-      "textMatches": [
-       {
-        "@type": "SearchResultMatch",
-        "name": "§ 23d Versandhandel",
-        "text": "Als Privatpersonen gelten alle Erwerber, die sich gegenüber dem Versandhändler nicht als solche Abnehmer ausweisen, deren innergemeinschaftliche Erwerbe nach den Vorschriften des <mark>Umsatzsteuergesetzes</mark> der Umsatzsteuer unterliegen. (2) Wer als Versandhändler mit Sitz im Steuergebiet Tabakwaren des steuerrechtlich freien Verkehrs",
-        "location": "art-z23d"
-       },
-       {
-        "@type": "SearchResultMatch",
-        "name": "§ 2 Steuertarif",
-        "text": "Januar 2020 gültige Umsatzsteuersatz nach § 12 des <mark>Umsatzsteuergesetzes</mark>. (4) Das Bundesministerium der Finanzen macht im Bundesanzeiger jeweils im Monat Januar eines Jahres mit Wirkung vom 15.",
-        "location": "art-z2"
-       }
-      ]
-     },
-     {
-      "@type": "SearchResult",
-      "item": {
-       "@type": "Legislation",
        "@id": "/v1/legislation/eli/bund/bgbl-1/2019/s1929/2019-11-30/1/deu",
        "name": "Gaststaatgesetz",
        "legislationIdentifier": "eli/bund/bgbl-1/2019/s1929/2019-11-30/1/deu",
@@ -2566,22 +2505,22 @@
        "encoding": [
         {
          "@type": "LegislationObject",
-         "@id": "/v1/legislation/eli/bund/bgbl-1/2024/149/2026-05-12/1/deu/2026-05-18/regelungstext-1/html",
-         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/2024/149/2026-05-12/1/deu/2026-05-18/regelungstext-1.html",
+         "@id": "/v1/legislation/eli/bund/bgbl-1/2024/149/2026-05-12/1/deu/2026-12-01/regelungstext-1/html",
+         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/2024/149/2026-05-12/1/deu/2026-12-01/regelungstext-1.html",
          "encodingFormat": "text/html",
          "inLanguage": "de"
         },
         {
          "@type": "LegislationObject",
-         "@id": "/v1/legislation/eli/bund/bgbl-1/2024/149/2026-05-12/1/deu/2026-05-18/regelungstext-1/xml",
-         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/2024/149/2026-05-12/1/deu/2026-05-18/regelungstext-1.xml",
+         "@id": "/v1/legislation/eli/bund/bgbl-1/2024/149/2026-05-12/1/deu/2026-12-01/regelungstext-1/xml",
+         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/2024/149/2026-05-12/1/deu/2026-12-01/regelungstext-1.xml",
          "encodingFormat": "application/xml",
          "inLanguage": "de"
         },
         {
          "@type": "LegislationObject",
-         "@id": "/v1/legislation/eli/bund/bgbl-1/2024/149/2026-05-12/1/deu/2026-05-18/zip",
-         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/2024/149/2026-05-12/1/deu/2026-05-18.zip",
+         "@id": "/v1/legislation/eli/bund/bgbl-1/2024/149/2026-05-12/1/deu/2026-12-01/zip",
+         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/2024/149/2026-05-12/1/deu/2026-12-01.zip",
          "encodingFormat": "application/zip",
          "inLanguage": "de"
         }
@@ -2676,22 +2615,22 @@
        "encoding": [
         {
          "@type": "LegislationObject",
-         "@id": "/v1/legislation/eli/bund/bgbl-1/1976/s3341/2026-06-29/1/deu/2026-08-04/regelungstext-1/html",
-         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/1976/s3341/2026-06-29/1/deu/2026-08-04/regelungstext-1.html",
+         "@id": "/v1/legislation/eli/bund/bgbl-1/1976/s3341/2026-06-29/1/deu/2026-11-23/regelungstext-1/html",
+         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/1976/s3341/2026-06-29/1/deu/2026-11-23/regelungstext-1.html",
          "encodingFormat": "text/html",
          "inLanguage": "de"
         },
         {
          "@type": "LegislationObject",
-         "@id": "/v1/legislation/eli/bund/bgbl-1/1976/s3341/2026-06-29/1/deu/2026-08-04/regelungstext-1/xml",
-         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/1976/s3341/2026-06-29/1/deu/2026-08-04/regelungstext-1.xml",
+         "@id": "/v1/legislation/eli/bund/bgbl-1/1976/s3341/2026-06-29/1/deu/2026-11-23/regelungstext-1/xml",
+         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/1976/s3341/2026-06-29/1/deu/2026-11-23/regelungstext-1.xml",
          "encodingFormat": "application/xml",
          "inLanguage": "de"
         },
         {
          "@type": "LegislationObject",
-         "@id": "/v1/legislation/eli/bund/bgbl-1/1976/s3341/2026-06-29/1/deu/2026-08-04/zip",
-         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/1976/s3341/2026-06-29/1/deu/2026-08-04.zip",
+         "@id": "/v1/legislation/eli/bund/bgbl-1/1976/s3341/2026-06-29/1/deu/2026-11-23/zip",
+         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/1976/s3341/2026-06-29/1/deu/2026-11-23.zip",
          "encodingFormat": "application/zip",
          "inLanguage": "de"
         }
@@ -2820,61 +2759,6 @@
       "@type": "SearchResult",
       "item": {
        "@type": "Legislation",
-       "@id": "/v1/legislation/eli/bund/hist/1922/0801-96-1/2026-10-06/1/deu",
-       "name": "Luftverkehrsgesetz",
-       "legislationIdentifier": "eli/bund/hist/1922/0801-96-1/2026-10-06/1/deu",
-       "exampleOfWork": {
-        "@type": "Legislation",
-        "@id": "/v1/legislation/eli/bund/hist/1922/0801-96-1",
-        "legislationIdentifier": "eli/bund/hist/1922/0801-96-1",
-        "legislationDate": "1922-08-01",
-        "datePublished": "1922-08-01",
-        "isPartOf": {
-         "@type": "PublicationIssue",
-         "name": "1922 0801-96-1"
-        }
-       },
-       "temporalCoverage": null,
-       "abbreviation": "LuftVG",
-       "alternateName": null,
-       "legislationLegalForce": "InForce",
-       "encoding": [
-        {
-         "@type": "LegislationObject",
-         "@id": "/v1/legislation/eli/bund/hist/1922/0801-96-1/2026-10-06/1/deu/2026-10-30/regelungstext-1/html",
-         "contentUrl": "/v1/legislation/eli/bund/hist/1922/0801-96-1/2026-10-06/1/deu/2026-10-30/regelungstext-1.html",
-         "encodingFormat": "text/html",
-         "inLanguage": "de"
-        },
-        {
-         "@type": "LegislationObject",
-         "@id": "/v1/legislation/eli/bund/hist/1922/0801-96-1/2026-10-06/1/deu/2026-10-30/regelungstext-1/xml",
-         "contentUrl": "/v1/legislation/eli/bund/hist/1922/0801-96-1/2026-10-06/1/deu/2026-10-30/regelungstext-1.xml",
-         "encodingFormat": "application/xml",
-         "inLanguage": "de"
-        },
-        {
-         "@type": "LegislationObject",
-         "@id": "/v1/legislation/eli/bund/hist/1922/0801-96-1/2026-10-06/1/deu/2026-10-30/zip",
-         "contentUrl": "/v1/legislation/eli/bund/hist/1922/0801-96-1/2026-10-06/1/deu/2026-10-30.zip",
-         "encodingFormat": "application/zip",
-         "inLanguage": "de"
-        }
-       ]
-      },
-      "textMatches": [
-       {
-        "@type": "SearchResultMatch",
-        "name": "§ 32",
-        "text": "August 2013 geltenden Fassung zu erhebenden Auslagen ist eine für die Amtshandlungen nach § 32 Abs. 4 Satz 1 Nr. 7 nach dem <mark>Umsatzsteuergesetz</mark> geschuldete Umsatzsteuer hinzuzurechnen.",
-        "location": "art-z32"
-       }
-      ]
-     },
-     {
-      "@type": "SearchResult",
-      "item": {
-       "@type": "Legislation",
        "@id": "/v1/legislation/eli/bund/bgbl-2/1990/s889/2022-08-15/1/deu",
        "name": "Vertrag zwischen der Bundesrepublik Deutschland und der Deutschen Demokratischen Republik über die Herstellung der Einheit Deutschlands",
        "legislationIdentifier": "eli/bund/bgbl-2/1990/s889/2022-08-15/1/deu",
@@ -2935,16 +2819,16 @@
      "last": "/v1/legislation?pageIndex=0&size=100"
     }
    },
-   "gestalt": "{ @type: \"hydra:Collection\", @context: string, @id: \"/v1/legislation?pageIndex=0&size=100\", totalItems: 48, member: Array(48) von { @type: \"SearchResult\", item: { @type, @id, name, legislationIdentifier, exampleOfWork, temporalCoverage, abbreviation, alternateName, legislationLegalForce, encoding }, textMatches: Array(1) }, view: { @type: \"hydra:PartialCollectionView\", first: \"/v1/legislation?pageIndex=0&size=100\", previous: null, next: null, last: \"/v1/legislation?pageIndex=0&size=100\" } }"
+   "gestalt": "{ @type: \"hydra:Collection\", @context: string, @id: \"/v1/legislation?pageIndex=0&size=100\", totalItems: 46, member: Array(46) von { @type: \"SearchResult\", item: { @type, @id, name, legislationIdentifier, exampleOfWork, temporalCoverage, abbreviation, alternateName, legislationLegalForce, encoding }, textMatches: Array(1) }, view: { @type: \"hydra:PartialCollectionView\", first: \"/v1/legislation?pageIndex=0&size=100\", previous: null, next: null, last: \"/v1/legislation?pageIndex=0&size=100\" } }"
   },
   {
    "zweck": "UStG als LegalDocML",
-   "url": "https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/1979/s1953/2026-06-29/1/deu/2026-08-07/regelungstext-1.xml",
+   "url": "https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/1979/s1953/2026-06-29/1/deu/2026-11-23/regelungstext-1.xml",
    "status": 200,
    "typ": "application/xml",
-   "laenge": 1160199,
+   "laenge": 1159831,
    "xml": {
-    "elemente": 58,
+    "elemente": 56,
     "haeufigste": {
      "akn:num": 1319,
      "akn:p": 1313,
@@ -2979,7 +2863,7 @@
      "akn:paragraph": 458
     }
    },
-   "gestalt": "XML · 58 Elementarten · gesucht gefunden: akn:meta, akn:FRBRdate, akn:FRBRExpression, akn:lifecycle, akn:eventRef, akn:temporalData, akn:temporalGroup, akn:timeInterval, akn:body, akn:article, akn:paragraph",
+   "gestalt": "XML · 56 Elementarten · gesucht gefunden: akn:meta, akn:FRBRdate, akn:FRBRExpression, akn:lifecycle, akn:eventRef, akn:temporalData, akn:temporalGroup, akn:timeInterval, akn:body, akn:article, akn:paragraph",
    "auszuege": {},
    "perioden": {
     "zahl": 88,
@@ -2993,18 +2877,18 @@
     ]
    },
    "ereignisse": [
-    "<akn:eventRef GUID=\"70da8e4b-b515-4e1f-bd42-c3308eac570c\" date=\"1001-01-01\" eId=\"meta-n1_lebzykl-n1_ereignis-n1\" refersTo=\"verkuendung\" source=\"attributsemantik-noch-undefiniert\" type=\"generation\"/>",
-    "<akn:eventRef GUID=\"a9348499-ed70-4c76-acb9-b2c35dbab6fc\" date=\"1001-01-01\" eId=\"meta-n1_lebzykl-n1_ereignis-n2\" refersTo=\"ausfertigung\" source=\"attributsemantik-noch-undefiniert\" type=\"generation\"/>",
-    "<akn:eventRef GUID=\"ba1594ab-25c9-4256-9f2a-d26cad5d8f73\" date=\"1001-01-01\" eId=\"meta-n1_lebzykl-n1_ereignis-n3\" refersTo=\"inkrafttreten\" source=\"attributsemantik-noch-undefiniert\" type=\"generation\"/>",
-    "<akn:eventRef GUID=\"613896b8-a13f-4d55-a544-ab92cf103c43\" date=\"1001-01-01\" eId=\"meta-n1_lebzykl-n1_ereignis-n4\" refersTo=\"ausfertigung\" source=\"attributsemantik-noch-undefiniert\" type=\"amendment\"/>",
-    "<akn:eventRef GUID=\"e89b3d94-acd4-42b3-94a2-ae1fc271aaa4\" date=\"1001-01-01\" eId=\"meta-n1_lebzykl-n1_ereignis-n5\" refersTo=\"inkrafttreten\" source=\"attributsemantik-noch-undefiniert\" type=\"amendment\"/>",
-    "<akn:eventRef GUID=\"894d40fc-ee88-46f6-a1e1-9a6b51a9c94a\" date=\"1001-01-01\" eId=\"meta-n1_lebzykl-n1_ereignis-n6\" refersTo=\"ausfertigung\" source=\"attributsemantik-noch-undefiniert\" type=\"amendment\"/>",
-    "<akn:eventRef GUID=\"6e33303d-81b6-460a-9f5e-cecbb1513a5d\" date=\"1001-01-01\" eId=\"meta-n1_lebzykl-n1_ereignis-n7\" refersTo=\"inkrafttreten-weggefallen\" source=\"attributsemantik-noch-undefiniert\" type=\"amendment\"/>",
-    "<akn:eventRef GUID=\"488096c6-f3c8-4c94-b598-e506d268216d\" date=\"1001-01-01\" eId=\"meta-n1_lebzykl-n1_ereignis-n8\" refersTo=\"ausfertigung\" source=\"attributsemantik-noch-undefiniert\" type=\"amendment\"/>",
-    "<akn:eventRef GUID=\"1dfa4b53-78e5-4bd9-870d-fafad031b0db\" date=\"1001-01-01\" eId=\"meta-n1_lebzykl-n1_ereignis-n9\" refersTo=\"inkrafttreten\" source=\"attributsemantik-noch-undefiniert\" type=\"amendment\"/>",
-    "<akn:eventRef GUID=\"4874a0a9-c4ab-45e5-a0b3-8aff1d72e3e6\" date=\"1001-01-01\" eId=\"meta-n1_lebzykl-n1_ereignis-n10\" refersTo=\"ausfertigung\" source=\"attributsemantik-noch-undefiniert\" type=\"amendment\"/>",
-    "<akn:eventRef GUID=\"83483727-2f7d-4ca7-a0ef-47d75b346f93\" date=\"1001-01-01\" eId=\"meta-n1_lebzykl-n1_ereignis-n11\" refersTo=\"inkrafttreten\" source=\"attributsemantik-noch-undefiniert\" type=\"amendment\"/>",
-    "<akn:eventRef GUID=\"07579326-b677-431c-90d4-1ff84047c621\" date=\"1001-01-01\" eId=\"meta-n1_lebzykl-n1_ereignis-n12\" refersTo=\"ausfertigung\" source=\"attributsemantik-noch-undefiniert\" type=\"amendment\"/>"
+    "<akn:eventRef GUID=\"16b21520-e39a-4887-bda5-6267f5c7d8c4\" date=\"1001-01-01\" eId=\"meta-n1_lebzykl-n1_ereignis-n1\" refersTo=\"verkuendung\" source=\"attributsemantik-noch-undefiniert\" type=\"generation\"/>",
+    "<akn:eventRef GUID=\"5f9e1f33-5708-41e6-a9b1-3f40a229ac1b\" date=\"1001-01-01\" eId=\"meta-n1_lebzykl-n1_ereignis-n2\" refersTo=\"ausfertigung\" source=\"attributsemantik-noch-undefiniert\" type=\"generation\"/>",
+    "<akn:eventRef GUID=\"9c09eb94-9452-4764-9c8a-575f4a1998a7\" date=\"1001-01-01\" eId=\"meta-n1_lebzykl-n1_ereignis-n3\" refersTo=\"inkrafttreten\" source=\"attributsemantik-noch-undefiniert\" type=\"generation\"/>",
+    "<akn:eventRef GUID=\"889298fc-2464-4085-888c-7713993c9c79\" date=\"1001-01-01\" eId=\"meta-n1_lebzykl-n1_ereignis-n4\" refersTo=\"ausfertigung\" source=\"attributsemantik-noch-undefiniert\" type=\"amendment\"/>",
+    "<akn:eventRef GUID=\"8ba848b8-2b20-4618-a257-d7902bb2f487\" date=\"1001-01-01\" eId=\"meta-n1_lebzykl-n1_ereignis-n5\" refersTo=\"inkrafttreten\" source=\"attributsemantik-noch-undefiniert\" type=\"amendment\"/>",
+    "<akn:eventRef GUID=\"35ed1323-0168-4b1a-81c1-529666947236\" date=\"1001-01-01\" eId=\"meta-n1_lebzykl-n1_ereignis-n6\" refersTo=\"ausfertigung\" source=\"attributsemantik-noch-undefiniert\" type=\"amendment\"/>",
+    "<akn:eventRef GUID=\"eaf142b4-0eac-4b49-8f6f-12619ce81f12\" date=\"1001-01-01\" eId=\"meta-n1_lebzykl-n1_ereignis-n7\" refersTo=\"inkrafttreten-weggefallen\" source=\"attributsemantik-noch-undefiniert\" type=\"amendment\"/>",
+    "<akn:eventRef GUID=\"319d1dd5-afce-4d5d-9167-c57e8b75eb0b\" date=\"1001-01-01\" eId=\"meta-n1_lebzykl-n1_ereignis-n8\" refersTo=\"ausfertigung\" source=\"attributsemantik-noch-undefiniert\" type=\"amendment\"/>",
+    "<akn:eventRef GUID=\"f74d66ff-3ec3-4ed6-a4c4-b9eabaa2517c\" date=\"1001-01-01\" eId=\"meta-n1_lebzykl-n1_ereignis-n9\" refersTo=\"inkrafttreten\" source=\"attributsemantik-noch-undefiniert\" type=\"amendment\"/>",
+    "<akn:eventRef GUID=\"26728e11-0da2-44a1-827d-f62012816cfe\" date=\"1001-01-01\" eId=\"meta-n1_lebzykl-n1_ereignis-n10\" refersTo=\"ausfertigung\" source=\"attributsemantik-noch-undefiniert\" type=\"amendment\"/>",
+    "<akn:eventRef GUID=\"128d0a56-5169-44fa-8093-a61ae3c3cbcb\" date=\"1001-01-01\" eId=\"meta-n1_lebzykl-n1_ereignis-n11\" refersTo=\"inkrafttreten\" source=\"attributsemantik-noch-undefiniert\" type=\"amendment\"/>",
+    "<akn:eventRef GUID=\"0c06bb7c-19dc-47de-a0ec-ad4f5c6ce49d\" date=\"1001-01-01\" eId=\"meta-n1_lebzykl-n1_ereignis-n12\" refersTo=\"ausfertigung\" source=\"attributsemantik-noch-undefiniert\" type=\"amendment\"/>"
    ]
   },
   {
@@ -3012,12 +2896,12 @@
    "url": "https://testphase.rechtsinformationen.bund.de/v1/legislation?searchTerm=Abgabenordnung",
    "status": 200,
    "typ": "application/json",
-   "laenge": 246101,
+   "laenge": 245897,
    "daten": {
     "@type": "hydra:Collection",
     "@context": "https://testphase.rechtsinformationen.bund.de/v1/context.jsonld",
     "@id": "/v1/legislation?pageIndex=0&size=100",
-    "totalItems": 275,
+    "totalItems": 278,
     "member": [
      {
       "@type": "SearchResult",
@@ -3044,22 +2928,22 @@
        "encoding": [
         {
          "@type": "LegislationObject",
-         "@id": "/v1/legislation/eli/bund/bgbl-1/1976/s3341/2026-06-29/1/deu/2026-08-04/regelungstext-1/html",
-         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/1976/s3341/2026-06-29/1/deu/2026-08-04/regelungstext-1.html",
+         "@id": "/v1/legislation/eli/bund/bgbl-1/1976/s3341/2026-06-29/1/deu/2026-11-23/regelungstext-1/html",
+         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/1976/s3341/2026-06-29/1/deu/2026-11-23/regelungstext-1.html",
          "encodingFormat": "text/html",
          "inLanguage": "de"
         },
         {
          "@type": "LegislationObject",
-         "@id": "/v1/legislation/eli/bund/bgbl-1/1976/s3341/2026-06-29/1/deu/2026-08-04/regelungstext-1/xml",
-         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/1976/s3341/2026-06-29/1/deu/2026-08-04/regelungstext-1.xml",
+         "@id": "/v1/legislation/eli/bund/bgbl-1/1976/s3341/2026-06-29/1/deu/2026-11-23/regelungstext-1/xml",
+         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/1976/s3341/2026-06-29/1/deu/2026-11-23/regelungstext-1.xml",
          "encodingFormat": "application/xml",
          "inLanguage": "de"
         },
         {
          "@type": "LegislationObject",
-         "@id": "/v1/legislation/eli/bund/bgbl-1/1976/s3341/2026-06-29/1/deu/2026-08-04/zip",
-         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/1976/s3341/2026-06-29/1/deu/2026-08-04.zip",
+         "@id": "/v1/legislation/eli/bund/bgbl-1/1976/s3341/2026-06-29/1/deu/2026-11-23/zip",
+         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/1976/s3341/2026-06-29/1/deu/2026-11-23.zip",
          "encodingFormat": "application/zip",
          "inLanguage": "de"
         }
@@ -4729,73 +4613,6 @@
       "@type": "SearchResult",
       "item": {
        "@type": "Legislation",
-       "@id": "/v1/legislation/eli/bund/bgbl-1/2021/s2056/2024-12-02/1/deu",
-       "name": "Gesetz zur Abwehr von Steuervermeidung und unfairem Steuerwettbewerb",
-       "legislationIdentifier": "eli/bund/bgbl-1/2021/s2056/2024-12-02/1/deu",
-       "exampleOfWork": {
-        "@type": "Legislation",
-        "@id": "/v1/legislation/eli/bund/bgbl-1/2021/s2056",
-        "legislationIdentifier": "eli/bund/bgbl-1/2021/s2056",
-        "legislationDate": "2021-06-25",
-        "datePublished": "2021-06-30",
-        "isPartOf": {
-         "@type": "PublicationIssue",
-         "name": "BGBl I, 2021 2056"
-        }
-       },
-       "temporalCoverage": null,
-       "abbreviation": "StAbwG",
-       "alternateName": "Steueroasen-Abwehrgesetz",
-       "legislationLegalForce": "InForce",
-       "encoding": [
-        {
-         "@type": "LegislationObject",
-         "@id": "/v1/legislation/eli/bund/bgbl-1/2021/s2056/2024-12-02/1/deu/2025-02-17/regelungstext-1/html",
-         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/2021/s2056/2024-12-02/1/deu/2025-02-17/regelungstext-1.html",
-         "encodingFormat": "text/html",
-         "inLanguage": "de"
-        },
-        {
-         "@type": "LegislationObject",
-         "@id": "/v1/legislation/eli/bund/bgbl-1/2021/s2056/2024-12-02/1/deu/2025-02-17/regelungstext-1/xml",
-         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/2021/s2056/2024-12-02/1/deu/2025-02-17/regelungstext-1.xml",
-         "encodingFormat": "application/xml",
-         "inLanguage": "de"
-        },
-        {
-         "@type": "LegislationObject",
-         "@id": "/v1/legislation/eli/bund/bgbl-1/2021/s2056/2024-12-02/1/deu/2025-02-17/zip",
-         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/2021/s2056/2024-12-02/1/deu/2025-02-17.zip",
-         "encodingFormat": "application/zip",
-         "inLanguage": "de"
-        }
-       ]
-      },
-      "textMatches": [
-       {
-        "@type": "SearchResultMatch",
-        "name": "§ 2 Begriffsbestimmungen",
-        "text": ") oder ihren gewöhnlichen Aufenthalt (§ 9 der <mark>Abgabenordnung</mark>);Körperschaften, Personenvereinigungen und Vermögensmassen, wenn sie einen Sitz (§ 11 der <mark>Abgabenordnung</mark>) oder ihren Ort der Geschäftsleitung (§ 10 der <mark>Abgabenordnung</mark>)in einem nicht kooperativen Steuerhoheitsgebiet haben.",
-        "location": "art-z2"
-       },
-       {
-        "@type": "SearchResultMatch",
-        "name": "§ 12 Gesteigerte Mitwirkungspflichten",
-        "text": "(1) Der Steuerpflichtige hat über die nach § 90 der <mark>Abgabenordnung</mark> bestehenden Mitwirkungspflichten hinaus eine gesteigerte Mitwirkungspflicht.",
-        "location": "art-z12"
-       },
-       {
-        "@type": "SearchResultMatch",
-        "name": "§ 8 Verbot des Betriebsausgaben- und Werbungskostenabzugs",
-        "text": "oderdie Aufwendungen stammen aus Inhaberschuldverschreibungen, die durch eine Globalurkunde verbrieft und im Rahmen der Girosammelverwahrung bei einem Zentralverwahrer verwahrt werden und mit diesen vergleichbare Schuldtitel, die an einer anerkannten Börse im Sinne des § 138 Absatz 2 Satz 1 Nummer 3 Buchstabe b Satz 2 der <mark>Abgabenordnung</mark>",
-        "location": "art-z8"
-       }
-      ]
-     },
-     {
-      "@type": "SearchResult",
-      "item": {
-       "@type": "Legislation",
        "@id": "/v1/legislation/eli/bund/bgbl-1/2000/s794/2025-12-22/1/deu",
        "name": "Verordnung zur Durchführung des Stromsteuergesetzes",
        "legislationIdentifier": "eli/bund/bgbl-1/2000/s794/2025-12-22/1/deu",
@@ -6357,6 +6174,73 @@
       "@type": "SearchResult",
       "item": {
        "@type": "Legislation",
+       "@id": "/v1/legislation/eli/bund/bgbl-1/1965/s1477/2026-10-22/1/deu",
+       "name": "Finanzgerichtsordnung",
+       "legislationIdentifier": "eli/bund/bgbl-1/1965/s1477/2026-10-22/1/deu",
+       "exampleOfWork": {
+        "@type": "Legislation",
+        "@id": "/v1/legislation/eli/bund/bgbl-1/1965/s1477",
+        "legislationIdentifier": "eli/bund/bgbl-1/1965/s1477",
+        "legislationDate": "1965-10-06",
+        "datePublished": "1965-10-06",
+        "isPartOf": {
+         "@type": "PublicationIssue",
+         "name": "BGBl I, 1965 1477"
+        }
+       },
+       "temporalCoverage": null,
+       "abbreviation": "FGO",
+       "alternateName": null,
+       "legislationLegalForce": "InForce",
+       "encoding": [
+        {
+         "@type": "LegislationObject",
+         "@id": "/v1/legislation/eli/bund/bgbl-1/1965/s1477/2026-10-22/1/deu/2026-11-09/regelungstext-1/html",
+         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/1965/s1477/2026-10-22/1/deu/2026-11-09/regelungstext-1.html",
+         "encodingFormat": "text/html",
+         "inLanguage": "de"
+        },
+        {
+         "@type": "LegislationObject",
+         "@id": "/v1/legislation/eli/bund/bgbl-1/1965/s1477/2026-10-22/1/deu/2026-11-09/regelungstext-1/xml",
+         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/1965/s1477/2026-10-22/1/deu/2026-11-09/regelungstext-1.xml",
+         "encodingFormat": "application/xml",
+         "inLanguage": "de"
+        },
+        {
+         "@type": "LegislationObject",
+         "@id": "/v1/legislation/eli/bund/bgbl-1/1965/s1477/2026-10-22/1/deu/2026-11-09/zip",
+         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/1965/s1477/2026-10-22/1/deu/2026-11-09.zip",
+         "encodingFormat": "application/zip",
+         "inLanguage": "de"
+        }
+       ]
+      },
+      "textMatches": [
+       {
+        "@type": "SearchResultMatch",
+        "name": "§ 158",
+        "text": "Die eidliche Vernehmung eines Auskunftspflichtigen nach § 94 der <mark>Abgabenordnung</mark> oder die Beeidigung eines Sachverständigen nach § 96 Abs. 7 Satz 5 der <mark>Abgabenordnung</mark> durch das Finanzgericht findet vor dem dafür im Geschäftsverteilungsplan bestimmten Richter statt.",
+        "location": "art-z158"
+       },
+       {
+        "@type": "SearchResultMatch",
+        "name": "§ 48",
+        "text": "nach § 180 Abs. 2 der <mark>Abgabenordnung</mark> bestimmte Empfangsbevollmächtigte; Absatz 1 Nummer 3 bleibt unberührt.",
+        "location": "art-z48"
+       },
+       {
+        "@type": "SearchResultMatch",
+        "name": "§ 76",
+        "text": ". § 90 Abs. 2, § 93 Abs. 3 Satz 2, § 97, §§ 99, 100 der <mark>Abgabenordnung</mark> gelten sinngemäß.",
+        "location": "art-z76"
+       }
+      ]
+     },
+     {
+      "@type": "SearchResult",
+      "item": {
+       "@type": "Legislation",
        "@id": "/v1/legislation/eli/bund/bgbl-1/2021/s2506/2026-10-06/1/deu",
        "name": "Gesetz zur Errichtung und Führung eines Registers über Unternehmensbasisdaten und zur Einführung einer bundeseinheitlichen Wirtschaftsnummer für Unternehmen",
        "legislationIdentifier": "eli/bund/bgbl-1/2021/s2506/2026-10-06/1/deu",
@@ -6551,6 +6435,73 @@
         "name": "§ 17 Schätzungsbeirat",
         "text": "Scheidet ein nach Satz 1 Nummer 3 berufenes Mitglied aus, so ist ein neues sachkundiges Mitglied zu berufen. (3) Die nach Absatz 2 Satz 1 Nummer 3 berufenen Mitglieder des Schätzungsbeirats werden als Amtsträger im Sinne des § 7 Nummer 3 der <mark>Abgabenordnung</mark> tätig.",
         "location": "art-z17"
+       }
+      ]
+     },
+     {
+      "@type": "SearchResult",
+      "item": {
+       "@type": "Legislation",
+       "@id": "/v1/legislation/eli/bund/bgbl-1/2008/s2263/2026-07-21/2/deu",
+       "name": "Verordnung zur Ausführung des Personenstandsgesetzes",
+       "legislationIdentifier": "eli/bund/bgbl-1/2008/s2263/2026-07-21/2/deu",
+       "exampleOfWork": {
+        "@type": "Legislation",
+        "@id": "/v1/legislation/eli/bund/bgbl-1/2008/s2263",
+        "legislationIdentifier": "eli/bund/bgbl-1/2008/s2263",
+        "legislationDate": "2008-11-22",
+        "datePublished": "2008-11-28",
+        "isPartOf": {
+         "@type": "PublicationIssue",
+         "name": "BGBl I, 2008 2263"
+        }
+       },
+       "temporalCoverage": null,
+       "abbreviation": "PStV",
+       "alternateName": "Personenstandsverordnung",
+       "legislationLegalForce": "InForce",
+       "encoding": [
+        {
+         "@type": "LegislationObject",
+         "@id": "/v1/legislation/eli/bund/bgbl-1/2008/s2263/2026-07-21/2/deu/2026-11-04/regelungstext-1/html",
+         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/2008/s2263/2026-07-21/2/deu/2026-11-04/regelungstext-1.html",
+         "encodingFormat": "text/html",
+         "inLanguage": "de"
+        },
+        {
+         "@type": "LegislationObject",
+         "@id": "/v1/legislation/eli/bund/bgbl-1/2008/s2263/2026-07-21/2/deu/2026-11-04/regelungstext-1/xml",
+         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/2008/s2263/2026-07-21/2/deu/2026-11-04/regelungstext-1.xml",
+         "encodingFormat": "application/xml",
+         "inLanguage": "de"
+        },
+        {
+         "@type": "LegislationObject",
+         "@id": "/v1/legislation/eli/bund/bgbl-1/2008/s2263/2026-07-21/2/deu/2026-11-04/zip",
+         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/2008/s2263/2026-07-21/2/deu/2026-11-04.zip",
+         "encodingFormat": "application/zip",
+         "inLanguage": "de"
+        }
+       ]
+      },
+      "textMatches": [
+       {
+        "@type": "SearchResultMatch",
+        "name": "Anlage 1 (zu § 11)",
+        "text": "X X 2) 2157 Staat der Geburt Nur bei Geburt im Ausland X X 2170 Registerbehörde Funktionsbezeichnung X 2171 Behördenname Ortsbezeichnung X 2175 Registernummer X 2180 Staatsangehörigkeit X 2198 Identifikationsnummer Gemäß § 139b der <mark>Abgabenordnung</mark> 1) 2198 Identifikationsnummer Gemäß § 139b der <mark>Abgabenordnung</mark> 1) 2.",
+        "location": "anlagen-n1_anlage-n1"
+       },
+       {
+        "@type": "SearchResultMatch",
+        "name": "§ 56 Mitteilungen an das Standesamt",
+        "text": "Ist zu einer Person noch keine Identifikationsnummer nach § 139b der <mark>Abgabenordnung</mark> im Personenstandsregister gespeichert, teilt die Registermodernisierungsbehörde nach dem Identifikationsnummerngesetz diese auf Anforderung dem Standesamt mit, das einen Personenstandseintrag für diese Person führt. (4) Das Jugendamt teilt",
+        "location": "art-z56"
+       },
+       {
+        "@type": "SearchResultMatch",
+        "name": "§ 59 Mitteilungen bei Beurkundung im Lebenspartnerschaftsregister",
+        "text": "eines Lebenspartners mit seinem Abkömmling,Daten über die Auflösung der Lebenspartnerschaft,Daten über eine im Ausland erfolgte erneute Eheschließung oder Begründung einer Lebenspartnerschaft eines Lebenspartners nach Auflösung der Lebenspartnerschaft,Anschriften der Lebenspartner,Identifikationsnummer nach § 139b der <mark>Abgabenordnung</mark>",
+        "location": "art-z59"
        }
       ]
      },
@@ -6985,73 +6936,6 @@
       "@type": "SearchResult",
       "item": {
        "@type": "Legislation",
-       "@id": "/v1/legislation/eli/bund/bgbl-1/2009/s1870/2026-10-19/1/deu",
-       "name": "Tabaksteuergesetz",
-       "legislationIdentifier": "eli/bund/bgbl-1/2009/s1870/2026-10-19/1/deu",
-       "exampleOfWork": {
-        "@type": "Legislation",
-        "@id": "/v1/legislation/eli/bund/bgbl-1/2009/s1870",
-        "legislationIdentifier": "eli/bund/bgbl-1/2009/s1870",
-        "legislationDate": "2009-07-15",
-        "datePublished": "2009-07-21",
-        "isPartOf": {
-         "@type": "PublicationIssue",
-         "name": "BGBl I, 2009 1870"
-        }
-       },
-       "temporalCoverage": null,
-       "abbreviation": "TabStG",
-       "alternateName": null,
-       "legislationLegalForce": "InForce",
-       "encoding": [
-        {
-         "@type": "LegislationObject",
-         "@id": "/v1/legislation/eli/bund/bgbl-1/2009/s1870/2026-10-19/1/deu/2026-10-20/regelungstext-1/html",
-         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/2009/s1870/2026-10-19/1/deu/2026-10-20/regelungstext-1.html",
-         "encodingFormat": "text/html",
-         "inLanguage": "de"
-        },
-        {
-         "@type": "LegislationObject",
-         "@id": "/v1/legislation/eli/bund/bgbl-1/2009/s1870/2026-10-19/1/deu/2026-10-20/regelungstext-1/xml",
-         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/2009/s1870/2026-10-19/1/deu/2026-10-20/regelungstext-1.xml",
-         "encodingFormat": "application/xml",
-         "inLanguage": "de"
-        },
-        {
-         "@type": "LegislationObject",
-         "@id": "/v1/legislation/eli/bund/bgbl-1/2009/s1870/2026-10-19/1/deu/2026-10-20/zip",
-         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/2009/s1870/2026-10-19/1/deu/2026-10-20.zip",
-         "encodingFormat": "application/zip",
-         "inLanguage": "de"
-        }
-       ]
-      },
-      "textMatches": [
-       {
-        "@type": "SearchResultMatch",
-        "name": "§ 33 Steueraufsicht",
-        "text": "(1) Unbeschadet des § 209 Absatz 1 und 2 der <mark>Abgabenordnung</mark> unterliegen der Steueraufsicht: der Handel mit Tabakwaren,das Aufreißen von Zigaretten, Zigarren und Zigarillos in Steuerlagern und die Vernichtung und Vergällung von Tabakwaren, mit Ausnahme von versteuerten Tabakwaren im Handel,die Vernichtung und das Ungültigmachen",
-        "location": "art-z33"
-       },
-       {
-        "@type": "SearchResultMatch",
-        "name": "§ 36 Ordnungswidrigkeiten",
-        "text": "(1) Ordnungswidrig im Sinn des § 381 Absatz 1 Nummer 1 der <mark>Abgabenordnung</mark> handelt, wer vorsätzlich oder leichtfertig entgegen § 3 Absatz 3 Satz 2 unterschiedliche Kleinverkaufspreise bestimmt,entgegen § 3 Absatz 4 einen Kleinverkaufspreis nicht oder nicht richtig bestimmt,entgegen § 11 Absatz 3, § 12 Absatz 4, § 13 Absatz",
-        "location": "art-z36"
-       },
-       {
-        "@type": "SearchResultMatch",
-        "name": "§ 17 Verwendung von Steuerzeichen, Steueranmeldung, Steuererklärung",
-        "text": "Auf die Steuerzeichenschuld sind die für Verbrauchsteuern geltenden Vorschriften der <mark>Abgabenordnung</mark> sinngemäß anzuwenden.",
-        "location": "art-z17"
-       }
-      ]
-     },
-     {
-      "@type": "SearchResult",
-      "item": {
-       "@type": "Legislation",
        "@id": "/v1/legislation/eli/bund/bgbl-1/1972/s1617/2024-10-23/1/deu",
        "name": "Gesetz zur Durchführung der gemeinsamen Marktorganisationen und der Direktzahlungen",
        "legislationIdentifier": "eli/bund/bgbl-1/1972/s1617/2024-10-23/1/deu",
@@ -7402,22 +7286,22 @@
        "encoding": [
         {
          "@type": "LegislationObject",
-         "@id": "/v1/legislation/eli/bund/bgbl-1/1979/s1953/2026-06-29/1/deu/2026-08-07/regelungstext-1/html",
-         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/1979/s1953/2026-06-29/1/deu/2026-08-07/regelungstext-1.html",
+         "@id": "/v1/legislation/eli/bund/bgbl-1/1979/s1953/2026-06-29/1/deu/2026-11-23/regelungstext-1/html",
+         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/1979/s1953/2026-06-29/1/deu/2026-11-23/regelungstext-1.html",
          "encodingFormat": "text/html",
          "inLanguage": "de"
         },
         {
          "@type": "LegislationObject",
-         "@id": "/v1/legislation/eli/bund/bgbl-1/1979/s1953/2026-06-29/1/deu/2026-08-07/regelungstext-1/xml",
-         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/1979/s1953/2026-06-29/1/deu/2026-08-07/regelungstext-1.xml",
+         "@id": "/v1/legislation/eli/bund/bgbl-1/1979/s1953/2026-06-29/1/deu/2026-11-23/regelungstext-1/xml",
+         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/1979/s1953/2026-06-29/1/deu/2026-11-23/regelungstext-1.xml",
          "encodingFormat": "application/xml",
          "inLanguage": "de"
         },
         {
          "@type": "LegislationObject",
-         "@id": "/v1/legislation/eli/bund/bgbl-1/1979/s1953/2026-06-29/1/deu/2026-08-07/zip",
-         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/1979/s1953/2026-06-29/1/deu/2026-08-07.zip",
+         "@id": "/v1/legislation/eli/bund/bgbl-1/1979/s1953/2026-06-29/1/deu/2026-11-23/zip",
+         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/1979/s1953/2026-06-29/1/deu/2026-11-23.zip",
          "encodingFormat": "application/zip",
          "inLanguage": "de"
         }
@@ -8155,67 +8039,6 @@
       "@type": "SearchResult",
       "item": {
        "@type": "Legislation",
-       "@id": "/v1/legislation/eli/bund/bgbl-1/2005/s931/2025-10-28/1/deu",
-       "name": "Berufsbildungsgesetz",
-       "legislationIdentifier": "eli/bund/bgbl-1/2005/s931/2025-10-28/1/deu",
-       "exampleOfWork": {
-        "@type": "Legislation",
-        "@id": "/v1/legislation/eli/bund/bgbl-1/2005/s931",
-        "legislationIdentifier": "eli/bund/bgbl-1/2005/s931",
-        "legislationDate": "2005-03-23",
-        "datePublished": "2005-03-31",
-        "isPartOf": {
-         "@type": "PublicationIssue",
-         "name": "BGBl I, 2005 931"
-        }
-       },
-       "temporalCoverage": null,
-       "abbreviation": "BBiG",
-       "alternateName": null,
-       "legislationLegalForce": "InForce",
-       "encoding": [
-        {
-         "@type": "LegislationObject",
-         "@id": "/v1/legislation/eli/bund/bgbl-1/2005/s931/2025-10-28/1/deu/2026-10-07/regelungstext-1/html",
-         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/2005/s931/2025-10-28/1/deu/2026-10-07/regelungstext-1.html",
-         "encodingFormat": "text/html",
-         "inLanguage": "de"
-        },
-        {
-         "@type": "LegislationObject",
-         "@id": "/v1/legislation/eli/bund/bgbl-1/2005/s931/2025-10-28/1/deu/2026-10-07/regelungstext-1/xml",
-         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/2005/s931/2025-10-28/1/deu/2026-10-07/regelungstext-1.xml",
-         "encodingFormat": "application/xml",
-         "inLanguage": "de"
-        },
-        {
-         "@type": "LegislationObject",
-         "@id": "/v1/legislation/eli/bund/bgbl-1/2005/s931/2025-10-28/1/deu/2026-10-07/zip",
-         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/2005/s931/2025-10-28/1/deu/2026-10-07.zip",
-         "encodingFormat": "application/zip",
-         "inLanguage": "de"
-        }
-       ]
-      },
-      "textMatches": [
-       {
-        "@type": "SearchResultMatch",
-        "name": "§ 34 Einrichten, Führen",
-        "text": "Nummer 1 nach dem Wort „Anschrift,” die Wörter „Identifikationsnummer nach dem Identifikationsnummerngesetz und” eingefügt an dem Tag, an dem das Bundesministerium des Innern und für Heimat im Bundesgesetzblatt bekannt gibt, dass die technischen Voraussetzungen für die Verarbeitung der Identifikationsnummer nach § 139b der <mark>Abgabenordnung</mark>",
-        "location": "art-z34"
-       },
-       {
-        "@type": "SearchResultMatch",
-        "name": "§ 36 Antrag und Mitteilungspflichten",
-        "text": "Wort „Tatsachen” die Wörter „mit Ausnahme der Identifikationsnummer nach dem Identifikationsnummerngesetz” eingefügt an dem Tag, an dem das Bundesministerium des Innern und für Heimat im Bundesgesetzblatt bekannt gibt, dass die technischen Voraussetzungen für die Verarbeitung der Identifikationsnummer nach § 139b der <mark>Abgabenordnung</mark>",
-        "location": "art-z36"
-       }
-      ]
-     },
-     {
-      "@type": "SearchResult",
-      "item": {
-       "@type": "Legislation",
        "@id": "/v1/legislation/eli/bund/bgbl-1/1993/s463/1993-04-22/1/deu",
        "name": "Gesetz zur Bereinigung von in der ehemaligen Deutschen Demokratischen Republik zwischen den öffentlichen Haushalten und volkseigenen Unternehmen, Genossenschaften sowie Gewerbetreibenden begründeten Finanzbeziehungen",
        "legislationIdentifier": "eli/bund/bgbl-1/1993/s463/1993-04-22/1/deu",
@@ -8298,22 +8121,22 @@
        "encoding": [
         {
          "@type": "LegislationObject",
-         "@id": "/v1/legislation/eli/bund/bgbl-1/1979/s2359/2025-12-19/2/deu/2026-02-12/regelungstext-1/html",
-         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/1979/s2359/2025-12-19/2/deu/2026-02-12/regelungstext-1.html",
+         "@id": "/v1/legislation/eli/bund/bgbl-1/1979/s2359/2025-12-19/2/deu/2026-11-23/regelungstext-1/html",
+         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/1979/s2359/2025-12-19/2/deu/2026-11-23/regelungstext-1.html",
          "encodingFormat": "text/html",
          "inLanguage": "de"
         },
         {
          "@type": "LegislationObject",
-         "@id": "/v1/legislation/eli/bund/bgbl-1/1979/s2359/2025-12-19/2/deu/2026-02-12/regelungstext-1/xml",
-         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/1979/s2359/2025-12-19/2/deu/2026-02-12/regelungstext-1.xml",
+         "@id": "/v1/legislation/eli/bund/bgbl-1/1979/s2359/2025-12-19/2/deu/2026-11-23/regelungstext-1/xml",
+         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/1979/s2359/2025-12-19/2/deu/2026-11-23/regelungstext-1.xml",
          "encodingFormat": "application/xml",
          "inLanguage": "de"
         },
         {
          "@type": "LegislationObject",
-         "@id": "/v1/legislation/eli/bund/bgbl-1/1979/s2359/2025-12-19/2/deu/2026-02-12/zip",
-         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/1979/s2359/2025-12-19/2/deu/2026-02-12.zip",
+         "@id": "/v1/legislation/eli/bund/bgbl-1/1979/s2359/2025-12-19/2/deu/2026-11-23/zip",
+         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/1979/s2359/2025-12-19/2/deu/2026-11-23.zip",
          "encodingFormat": "application/zip",
          "inLanguage": "de"
         }
@@ -8411,6 +8234,67 @@
       "@type": "SearchResult",
       "item": {
        "@type": "Legislation",
+       "@id": "/v1/legislation/eli/bund/bgbl-1/2005/s931/2025-10-28/1/deu",
+       "name": "Berufsbildungsgesetz",
+       "legislationIdentifier": "eli/bund/bgbl-1/2005/s931/2025-10-28/1/deu",
+       "exampleOfWork": {
+        "@type": "Legislation",
+        "@id": "/v1/legislation/eli/bund/bgbl-1/2005/s931",
+        "legislationIdentifier": "eli/bund/bgbl-1/2005/s931",
+        "legislationDate": "2005-03-23",
+        "datePublished": "2005-03-31",
+        "isPartOf": {
+         "@type": "PublicationIssue",
+         "name": "BGBl I, 2005 931"
+        }
+       },
+       "temporalCoverage": null,
+       "abbreviation": "BBiG",
+       "alternateName": null,
+       "legislationLegalForce": "InForce",
+       "encoding": [
+        {
+         "@type": "LegislationObject",
+         "@id": "/v1/legislation/eli/bund/bgbl-1/2005/s931/2025-10-28/1/deu/2026-10-07/regelungstext-1/html",
+         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/2005/s931/2025-10-28/1/deu/2026-10-07/regelungstext-1.html",
+         "encodingFormat": "text/html",
+         "inLanguage": "de"
+        },
+        {
+         "@type": "LegislationObject",
+         "@id": "/v1/legislation/eli/bund/bgbl-1/2005/s931/2025-10-28/1/deu/2026-10-07/regelungstext-1/xml",
+         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/2005/s931/2025-10-28/1/deu/2026-10-07/regelungstext-1.xml",
+         "encodingFormat": "application/xml",
+         "inLanguage": "de"
+        },
+        {
+         "@type": "LegislationObject",
+         "@id": "/v1/legislation/eli/bund/bgbl-1/2005/s931/2025-10-28/1/deu/2026-10-07/zip",
+         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/2005/s931/2025-10-28/1/deu/2026-10-07.zip",
+         "encodingFormat": "application/zip",
+         "inLanguage": "de"
+        }
+       ]
+      },
+      "textMatches": [
+       {
+        "@type": "SearchResultMatch",
+        "name": "§ 34 Einrichten, Führen",
+        "text": "Nummer 1 nach dem Wort „Anschrift,” die Wörter „Identifikationsnummer nach dem Identifikationsnummerngesetz und” eingefügt an dem Tag, an dem das Bundesministerium des Innern und für Heimat im Bundesgesetzblatt bekannt gibt, dass die technischen Voraussetzungen für die Verarbeitung der Identifikationsnummer nach § 139b der <mark>Abgabenordnung</mark>",
+        "location": "art-z34"
+       },
+       {
+        "@type": "SearchResultMatch",
+        "name": "§ 36 Antrag und Mitteilungspflichten",
+        "text": "Wort „Tatsachen” die Wörter „mit Ausnahme der Identifikationsnummer nach dem Identifikationsnummerngesetz” eingefügt an dem Tag, an dem das Bundesministerium des Innern und für Heimat im Bundesgesetzblatt bekannt gibt, dass die technischen Voraussetzungen für die Verarbeitung der Identifikationsnummer nach § 139b der <mark>Abgabenordnung</mark>",
+        "location": "art-z36"
+       }
+      ]
+     },
+     {
+      "@type": "SearchResult",
+      "item": {
+       "@type": "Legislation",
        "@id": "/v1/legislation/eli/bund/bgbl-1/2025/352/2025-12-22/1/deu",
        "name": "Gesetz über die Meldepflicht von Anbietern und den automatischen Austausch von Informationen in Steuersachen bei Kryptowerte-Dienstleistungen",
        "legislationIdentifier": "eli/bund/bgbl-1/2025/352/2025-12-22/1/deu",
@@ -8432,22 +8316,22 @@
        "encoding": [
         {
          "@type": "LegislationObject",
-         "@id": "/v1/legislation/eli/bund/bgbl-1/2025/352/2025-12-22/1/deu/2026-03-25/regelungstext-1/html",
-         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/2025/352/2025-12-22/1/deu/2026-03-25/regelungstext-1.html",
+         "@id": "/v1/legislation/eli/bund/bgbl-1/2025/352/2025-12-22/1/deu/2026-11-27/regelungstext-1/html",
+         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/2025/352/2025-12-22/1/deu/2026-11-27/regelungstext-1.html",
          "encodingFormat": "text/html",
          "inLanguage": "de"
         },
         {
          "@type": "LegislationObject",
-         "@id": "/v1/legislation/eli/bund/bgbl-1/2025/352/2025-12-22/1/deu/2026-03-25/regelungstext-1/xml",
-         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/2025/352/2025-12-22/1/deu/2026-03-25/regelungstext-1.xml",
+         "@id": "/v1/legislation/eli/bund/bgbl-1/2025/352/2025-12-22/1/deu/2026-11-27/regelungstext-1/xml",
+         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/2025/352/2025-12-22/1/deu/2026-11-27/regelungstext-1.xml",
          "encodingFormat": "application/xml",
          "inLanguage": "de"
         },
         {
          "@type": "LegislationObject",
-         "@id": "/v1/legislation/eli/bund/bgbl-1/2025/352/2025-12-22/1/deu/2026-03-25/zip",
-         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/2025/352/2025-12-22/1/deu/2026-03-25.zip",
+         "@id": "/v1/legislation/eli/bund/bgbl-1/2025/352/2025-12-22/1/deu/2026-11-27/zip",
+         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/2025/352/2025-12-22/1/deu/2026-11-27.zip",
          "encodingFormat": "application/zip",
          "inLanguage": "de"
         }
@@ -9392,19 +9276,19 @@
      "last": "/v1/legislation?pageIndex=2&size=100"
     }
    },
-   "gestalt": "{ @type: \"hydra:Collection\", @context: string, @id: \"/v1/legislation?pageIndex=0&size=100\", totalItems: 275, member: Array(100) von { @type: \"SearchResult\", item: { @type, @id, name, legislationIdentifier, exampleOfWork, temporalCoverage, abbreviation, alternateName, legislationLegalForce, encoding }, textMatches: Array(4) }, view: { @type: \"hydra:PartialCollectionView\", first: \"/v1/legislation?pageIndex=0&size=100\", previous: null, next: \"/v1/legislation?pageIndex=1&size=100\", last: \"/v1/legislation?pageIndex=2&size=100\" } }"
+   "gestalt": "{ @type: \"hydra:Collection\", @context: string, @id: \"/v1/legislation?pageIndex=0&size=100\", totalItems: 278, member: Array(100) von { @type: \"SearchResult\", item: { @type, @id, name, legislationIdentifier, exampleOfWork, temporalCoverage, abbreviation, alternateName, legislationLegalForce, encoding }, textMatches: Array(4) }, view: { @type: \"hydra:PartialCollectionView\", first: \"/v1/legislation?pageIndex=0&size=100\", previous: null, next: \"/v1/legislation?pageIndex=1&size=100\", last: \"/v1/legislation?pageIndex=2&size=100\" } }"
   },
   {
    "zweck": "Wie viele Fassungen führt das Portal zum UStG?",
    "url": "https://testphase.rechtsinformationen.bund.de/v1/legislation?searchTerm=Umsatzsteuergesetz&size=100",
    "status": 200,
    "typ": "application/json",
-   "laenge": 99281,
+   "laenge": 95366,
    "daten": {
     "@type": "hydra:Collection",
     "@context": "https://testphase.rechtsinformationen.bund.de/v1/context.jsonld",
     "@id": "/v1/legislation?pageIndex=0&size=100",
-    "totalItems": 48,
+    "totalItems": 46,
     "member": [
      {
       "@type": "SearchResult",
@@ -9431,22 +9315,22 @@
        "encoding": [
         {
          "@type": "LegislationObject",
-         "@id": "/v1/legislation/eli/bund/bgbl-1/1979/s1953/2026-06-29/1/deu/2026-08-07/regelungstext-1/html",
-         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/1979/s1953/2026-06-29/1/deu/2026-08-07/regelungstext-1.html",
+         "@id": "/v1/legislation/eli/bund/bgbl-1/1979/s1953/2026-06-29/1/deu/2026-11-23/regelungstext-1/html",
+         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/1979/s1953/2026-06-29/1/deu/2026-11-23/regelungstext-1.html",
          "encodingFormat": "text/html",
          "inLanguage": "de"
         },
         {
          "@type": "LegislationObject",
-         "@id": "/v1/legislation/eli/bund/bgbl-1/1979/s1953/2026-06-29/1/deu/2026-08-07/regelungstext-1/xml",
-         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/1979/s1953/2026-06-29/1/deu/2026-08-07/regelungstext-1.xml",
+         "@id": "/v1/legislation/eli/bund/bgbl-1/1979/s1953/2026-06-29/1/deu/2026-11-23/regelungstext-1/xml",
+         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/1979/s1953/2026-06-29/1/deu/2026-11-23/regelungstext-1.xml",
          "encodingFormat": "application/xml",
          "inLanguage": "de"
         },
         {
          "@type": "LegislationObject",
-         "@id": "/v1/legislation/eli/bund/bgbl-1/1979/s1953/2026-06-29/1/deu/2026-08-07/zip",
-         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/1979/s1953/2026-06-29/1/deu/2026-08-07.zip",
+         "@id": "/v1/legislation/eli/bund/bgbl-1/1979/s1953/2026-06-29/1/deu/2026-11-23/zip",
+         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/1979/s1953/2026-06-29/1/deu/2026-11-23.zip",
          "encodingFormat": "application/zip",
          "inLanguage": "de"
         }
@@ -11181,67 +11065,6 @@
       "@type": "SearchResult",
       "item": {
        "@type": "Legislation",
-       "@id": "/v1/legislation/eli/bund/bgbl-1/2009/s1870/2026-10-19/1/deu",
-       "name": "Tabaksteuergesetz",
-       "legislationIdentifier": "eli/bund/bgbl-1/2009/s1870/2026-10-19/1/deu",
-       "exampleOfWork": {
-        "@type": "Legislation",
-        "@id": "/v1/legislation/eli/bund/bgbl-1/2009/s1870",
-        "legislationIdentifier": "eli/bund/bgbl-1/2009/s1870",
-        "legislationDate": "2009-07-15",
-        "datePublished": "2009-07-21",
-        "isPartOf": {
-         "@type": "PublicationIssue",
-         "name": "BGBl I, 2009 1870"
-        }
-       },
-       "temporalCoverage": null,
-       "abbreviation": "TabStG",
-       "alternateName": null,
-       "legislationLegalForce": "InForce",
-       "encoding": [
-        {
-         "@type": "LegislationObject",
-         "@id": "/v1/legislation/eli/bund/bgbl-1/2009/s1870/2026-10-19/1/deu/2026-10-20/regelungstext-1/html",
-         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/2009/s1870/2026-10-19/1/deu/2026-10-20/regelungstext-1.html",
-         "encodingFormat": "text/html",
-         "inLanguage": "de"
-        },
-        {
-         "@type": "LegislationObject",
-         "@id": "/v1/legislation/eli/bund/bgbl-1/2009/s1870/2026-10-19/1/deu/2026-10-20/regelungstext-1/xml",
-         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/2009/s1870/2026-10-19/1/deu/2026-10-20/regelungstext-1.xml",
-         "encodingFormat": "application/xml",
-         "inLanguage": "de"
-        },
-        {
-         "@type": "LegislationObject",
-         "@id": "/v1/legislation/eli/bund/bgbl-1/2009/s1870/2026-10-19/1/deu/2026-10-20/zip",
-         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/2009/s1870/2026-10-19/1/deu/2026-10-20.zip",
-         "encodingFormat": "application/zip",
-         "inLanguage": "de"
-        }
-       ]
-      },
-      "textMatches": [
-       {
-        "@type": "SearchResultMatch",
-        "name": "§ 23d Versandhandel",
-        "text": "Als Privatpersonen gelten alle Erwerber, die sich gegenüber dem Versandhändler nicht als solche Abnehmer ausweisen, deren innergemeinschaftliche Erwerbe nach den Vorschriften des <mark>Umsatzsteuergesetzes</mark> der Umsatzsteuer unterliegen. (2) Wer als Versandhändler mit Sitz im Steuergebiet Tabakwaren des steuerrechtlich freien Verkehrs",
-        "location": "art-z23d"
-       },
-       {
-        "@type": "SearchResultMatch",
-        "name": "§ 2 Steuertarif",
-        "text": "Januar 2020 gültige Umsatzsteuersatz nach § 12 des <mark>Umsatzsteuergesetzes</mark>. (4) Das Bundesministerium der Finanzen macht im Bundesanzeiger jeweils im Monat Januar eines Jahres mit Wirkung vom 15.",
-        "location": "art-z2"
-       }
-      ]
-     },
-     {
-      "@type": "SearchResult",
-      "item": {
-       "@type": "Legislation",
        "@id": "/v1/legislation/eli/bund/bgbl-1/2019/s1929/2019-11-30/1/deu",
        "name": "Gaststaatgesetz",
        "legislationIdentifier": "eli/bund/bgbl-1/2019/s1929/2019-11-30/1/deu",
@@ -11769,22 +11592,22 @@
        "encoding": [
         {
          "@type": "LegislationObject",
-         "@id": "/v1/legislation/eli/bund/bgbl-1/2024/149/2026-05-12/1/deu/2026-05-18/regelungstext-1/html",
-         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/2024/149/2026-05-12/1/deu/2026-05-18/regelungstext-1.html",
+         "@id": "/v1/legislation/eli/bund/bgbl-1/2024/149/2026-05-12/1/deu/2026-12-01/regelungstext-1/html",
+         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/2024/149/2026-05-12/1/deu/2026-12-01/regelungstext-1.html",
          "encodingFormat": "text/html",
          "inLanguage": "de"
         },
         {
          "@type": "LegislationObject",
-         "@id": "/v1/legislation/eli/bund/bgbl-1/2024/149/2026-05-12/1/deu/2026-05-18/regelungstext-1/xml",
-         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/2024/149/2026-05-12/1/deu/2026-05-18/regelungstext-1.xml",
+         "@id": "/v1/legislation/eli/bund/bgbl-1/2024/149/2026-05-12/1/deu/2026-12-01/regelungstext-1/xml",
+         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/2024/149/2026-05-12/1/deu/2026-12-01/regelungstext-1.xml",
          "encodingFormat": "application/xml",
          "inLanguage": "de"
         },
         {
          "@type": "LegislationObject",
-         "@id": "/v1/legislation/eli/bund/bgbl-1/2024/149/2026-05-12/1/deu/2026-05-18/zip",
-         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/2024/149/2026-05-12/1/deu/2026-05-18.zip",
+         "@id": "/v1/legislation/eli/bund/bgbl-1/2024/149/2026-05-12/1/deu/2026-12-01/zip",
+         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/2024/149/2026-05-12/1/deu/2026-12-01.zip",
          "encodingFormat": "application/zip",
          "inLanguage": "de"
         }
@@ -11879,22 +11702,22 @@
        "encoding": [
         {
          "@type": "LegislationObject",
-         "@id": "/v1/legislation/eli/bund/bgbl-1/1976/s3341/2026-06-29/1/deu/2026-08-04/regelungstext-1/html",
-         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/1976/s3341/2026-06-29/1/deu/2026-08-04/regelungstext-1.html",
+         "@id": "/v1/legislation/eli/bund/bgbl-1/1976/s3341/2026-06-29/1/deu/2026-11-23/regelungstext-1/html",
+         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/1976/s3341/2026-06-29/1/deu/2026-11-23/regelungstext-1.html",
          "encodingFormat": "text/html",
          "inLanguage": "de"
         },
         {
          "@type": "LegislationObject",
-         "@id": "/v1/legislation/eli/bund/bgbl-1/1976/s3341/2026-06-29/1/deu/2026-08-04/regelungstext-1/xml",
-         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/1976/s3341/2026-06-29/1/deu/2026-08-04/regelungstext-1.xml",
+         "@id": "/v1/legislation/eli/bund/bgbl-1/1976/s3341/2026-06-29/1/deu/2026-11-23/regelungstext-1/xml",
+         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/1976/s3341/2026-06-29/1/deu/2026-11-23/regelungstext-1.xml",
          "encodingFormat": "application/xml",
          "inLanguage": "de"
         },
         {
          "@type": "LegislationObject",
-         "@id": "/v1/legislation/eli/bund/bgbl-1/1976/s3341/2026-06-29/1/deu/2026-08-04/zip",
-         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/1976/s3341/2026-06-29/1/deu/2026-08-04.zip",
+         "@id": "/v1/legislation/eli/bund/bgbl-1/1976/s3341/2026-06-29/1/deu/2026-11-23/zip",
+         "contentUrl": "/v1/legislation/eli/bund/bgbl-1/1976/s3341/2026-06-29/1/deu/2026-11-23.zip",
          "encodingFormat": "application/zip",
          "inLanguage": "de"
         }
@@ -12023,61 +11846,6 @@
       "@type": "SearchResult",
       "item": {
        "@type": "Legislation",
-       "@id": "/v1/legislation/eli/bund/hist/1922/0801-96-1/2026-10-06/1/deu",
-       "name": "Luftverkehrsgesetz",
-       "legislationIdentifier": "eli/bund/hist/1922/0801-96-1/2026-10-06/1/deu",
-       "exampleOfWork": {
-        "@type": "Legislation",
-        "@id": "/v1/legislation/eli/bund/hist/1922/0801-96-1",
-        "legislationIdentifier": "eli/bund/hist/1922/0801-96-1",
-        "legislationDate": "1922-08-01",
-        "datePublished": "1922-08-01",
-        "isPartOf": {
-         "@type": "PublicationIssue",
-         "name": "1922 0801-96-1"
-        }
-       },
-       "temporalCoverage": null,
-       "abbreviation": "LuftVG",
-       "alternateName": null,
-       "legislationLegalForce": "InForce",
-       "encoding": [
-        {
-         "@type": "LegislationObject",
-         "@id": "/v1/legislation/eli/bund/hist/1922/0801-96-1/2026-10-06/1/deu/2026-10-30/regelungstext-1/html",
-         "contentUrl": "/v1/legislation/eli/bund/hist/1922/0801-96-1/2026-10-06/1/deu/2026-10-30/regelungstext-1.html",
-         "encodingFormat": "text/html",
-         "inLanguage": "de"
-        },
-        {
-         "@type": "LegislationObject",
-         "@id": "/v1/legislation/eli/bund/hist/1922/0801-96-1/2026-10-06/1/deu/2026-10-30/regelungstext-1/xml",
-         "contentUrl": "/v1/legislation/eli/bund/hist/1922/0801-96-1/2026-10-06/1/deu/2026-10-30/regelungstext-1.xml",
-         "encodingFormat": "application/xml",
-         "inLanguage": "de"
-        },
-        {
-         "@type": "LegislationObject",
-         "@id": "/v1/legislation/eli/bund/hist/1922/0801-96-1/2026-10-06/1/deu/2026-10-30/zip",
-         "contentUrl": "/v1/legislation/eli/bund/hist/1922/0801-96-1/2026-10-06/1/deu/2026-10-30.zip",
-         "encodingFormat": "application/zip",
-         "inLanguage": "de"
-        }
-       ]
-      },
-      "textMatches": [
-       {
-        "@type": "SearchResultMatch",
-        "name": "§ 32",
-        "text": "August 2013 geltenden Fassung zu erhebenden Auslagen ist eine für die Amtshandlungen nach § 32 Abs. 4 Satz 1 Nr. 7 nach dem <mark>Umsatzsteuergesetz</mark> geschuldete Umsatzsteuer hinzuzurechnen.",
-        "location": "art-z32"
-       }
-      ]
-     },
-     {
-      "@type": "SearchResult",
-      "item": {
-       "@type": "Legislation",
        "@id": "/v1/legislation/eli/bund/bgbl-2/1990/s889/2022-08-15/1/deu",
        "name": "Vertrag zwischen der Bundesrepublik Deutschland und der Deutschen Demokratischen Republik über die Herstellung der Einheit Deutschlands",
        "legislationIdentifier": "eli/bund/bgbl-2/1990/s889/2022-08-15/1/deu",
@@ -12138,7 +11906,7 @@
      "last": "/v1/legislation?pageIndex=0&size=100"
     }
    },
-   "gestalt": "{ @type: \"hydra:Collection\", @context: string, @id: \"/v1/legislation?pageIndex=0&size=100\", totalItems: 48, member: Array(48) von { @type: \"SearchResult\", item: { @type, @id, name, legislationIdentifier, exampleOfWork, temporalCoverage, abbreviation, alternateName, legislationLegalForce, encoding }, textMatches: Array(1) }, view: { @type: \"hydra:PartialCollectionView\", first: \"/v1/legislation?pageIndex=0&size=100\", previous: null, next: null, last: \"/v1/legislation?pageIndex=0&size=100\" } }"
+   "gestalt": "{ @type: \"hydra:Collection\", @context: string, @id: \"/v1/legislation?pageIndex=0&size=100\", totalItems: 46, member: Array(46) von { @type: \"SearchResult\", item: { @type, @id, name, legislationIdentifier, exampleOfWork, temporalCoverage, abbreviation, alternateName, legislationLegalForce, encoding }, textMatches: Array(1) }, view: { @type: \"hydra:PartialCollectionView\", first: \"/v1/legislation?pageIndex=0&size=100\", previous: null, next: null, last: \"/v1/legislation?pageIndex=0&size=100\" } }"
   },
   {
    "zweck": "Stehen die Änderungsgesetze darin?",
@@ -12223,11 +11991,16 @@
    "url": "https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/1991/s1318/1992-02-25/1/deu",
    "status": 200,
    "typ": "application/json",
-   "laenge": 2837,
+   "laenge": 3113,
    "daten": {
     "@type": "Legislation",
     "@context": "https://testphase.rechtsinformationen.bund.de/v1/context.jsonld",
     "@id": "/v1/legislation/eli/bund/bgbl-1/1991/s1318/1992-02-25/1/deu",
+    "fullCitation": "Solidaritätszuschlaggesetz vom 24. Juni 1991 (BGBl. I S. 1318), das durch Artikel 19 des Gesetzes vom 25. Februar 1992 (BGBl. I S. 297) geändert worden ist",
+    "standangabe": [
+     "Geändert durch Art. 19 G v. 25.2.1992 I 297"
+    ],
+    "standDerDokumentarischenBearbeitung": [],
     "name": "Solidaritätszuschlaggesetz",
     "abbreviation": "SolZG",
     "risAbbreviation": "SolZG",
@@ -12332,7 +12105,7 @@
      }
     ]
    },
-   "gestalt": "{ @type: \"Legislation\", @context: string, @id: \"/v1/legislation/eli/bund/bgbl-1/1991/s1318/1992-02-25/1/deu\", name: \"Solidaritätszuschlaggesetz\", abbreviation: \"SolZG\", risAbbreviation: \"SolZG\", alternateName: null, exampleOfWork: { @type: \"Legislation\", @id: \"/v1/legislation/eli/bund/bgbl-1/1991/s1318\", legislationIdentifier: \"eli/bund/bgbl-1/1991/s1318\", legislationDate: \"1991-06-24\", datePublished: \"1991-06-24\", isPartOf: { @type: \"PublicationIssue\", name: \"BGBl I, 1991 1318\" } }, legislationIdentifier: \"eli/bund/bgbl-1/1991/s1318/1992-02-25/1/deu\", temporalCoverage: null, legislationLegalForce: \"InForce\", hasPart: Array(5) von { @type: \"Legislation\", @id: string, eId: \"art-z1\", name: \"§ 1\", headline: \"Erhebung eines Solidaritätszuschlags\", temporalCoverage: \"1001-01-01/..\", partType: \"article\", revision: null, encoding: Array(0), hasPart: Array(0) }, encoding: Array(3) von { @type: \"LegislationObject\", @id: string, contentUrl: string, encodingFormat: \"text/html\", inLanguage: \"de\" } }"
+   "gestalt": "{ @type: \"Legislation\", @context: string, @id: \"/v1/legislation/eli/bund/bgbl-1/1991/s1318/1992-02-25/1/deu\", fullCitation: string, standangabe: Array(1) von \"Geändert durch Art. 19 G v. 25.2.1992 I 297\", standDerDokumentarischenBearbeitung: Array(0), name: \"Solidaritätszuschlaggesetz\", abbreviation: \"SolZG\", risAbbreviation: \"SolZG\", alternateName: null, exampleOfWork: { @type: \"Legislation\", @id: \"/v1/legislation/eli/bund/bgbl-1/1991/s1318\", legislationIdentifier: \"eli/bund/bgbl-1/1991/s1318\", legislationDate: \"1991-06-24\", datePublished: \"1991-06-24\", isPartOf: { @type: \"PublicationIssue\", name: \"BGBl I, 1991 1318\" } }, legislationIdentifier: \"eli/bund/bgbl-1/1991/s1318/1992-02-25/1/deu\", temporalCoverage: null, legislationLegalForce: \"InForce\", … }"
   },
   {
    "zweck": "Verweis aus dem Treffer",
@@ -12373,7 +12146,7 @@
    "url": "https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/1991/s1318/1992-02-25/1/deu/2005-12-19/regelungstext-1.html",
    "status": 200,
    "typ": "text/html;charset=UTF-8",
-   "laenge": 12415,
+   "laenge": 12133,
    "gestalt": "kein JSON (text/html)"
   },
   {
@@ -12398,9 +12171,9 @@
    "url": "https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/1991/s1318/1992-02-25/1/deu/2005-12-19/regelungstext-1.xml",
    "status": 200,
    "typ": "application/xml",
-   "laenge": 23755,
+   "laenge": 23509,
    "xml": {
-    "elemente": 51,
+    "elemente": 49,
     "haeufigste": {
      "akn:p": 34,
      "akn:num": 22,
@@ -12435,10 +12208,10 @@
      "akn:paragraph": 6
     }
    },
-   "gestalt": "XML · 51 Elementarten · gesucht gefunden: akn:meta, akn:FRBRdate, akn:FRBRExpression, akn:lifecycle, akn:eventRef, akn:temporalData, akn:temporalGroup, akn:timeInterval, akn:body, akn:article, akn:paragraph",
+   "gestalt": "XML · 49 Elementarten · gesucht gefunden: akn:meta, akn:FRBRdate, akn:FRBRExpression, akn:lifecycle, akn:eventRef, akn:temporalData, akn:temporalGroup, akn:timeInterval, akn:body, akn:article, akn:paragraph",
    "auszuege": {
-    "lifecycle": "<akn:lifecycle GUID=\"385d2e8d-c6d8-4d87-86dc-a7be948a57cf\" eId=\"meta-n1_lebzykl-n1\" source=\"attributsemantik-noch-undefiniert\"><akn:eventRef GUID=\"6ef2c0a2-591c-41d7-b861-2367aee09941\" date=\"1001-01-01\" eId=\"meta-n1_lebzykl-n1_ereignis-n1\" refersTo=\"verkuendung\" source=\"attributsemantik-noch-undefiniert\" type=\"generation\"/><akn:eventRef GUID=\"2f4855a5-4cd8-4c28-b87a-25af5cae9d29\" date=\"1001-01-01\" eId=\"meta-n1_lebzykl-n1_ereignis-n2\" refersTo=\"ausfertigung\" source=\"attributsemantik-noch-undefiniert\" type=\"generation\"/><akn:eventRef GUID=\"002587da-fcdc-433f-a442-e01170f42ecc\" date=\"1001-01-01\" eId=\"meta-n1_lebzykl-n1_ereignis-n3\" refersTo=\"inkrafttreten\" source=\"attributsemantik-noch-undefiniert\" type=\"generation\"/><akn:eventRef GUID=\"eb0c2192-51fa-4553-858a-39489ea7f3e1\" date=\"1001-01-01\" eId=\"meta-n1_lebzykl-n1_ereignis-n4\" refersTo=\"ausfertigung\" source=\"attributsemantik-noch-undefiniert\" type=\"amendment\"/><akn:eventRef GUID=\"e821f5a2-0e2d-4188-9b2c-562b45c54b7c\" date=\"1001-01-01\" eId=\"meta-n1_lebzykl-n1_ereignis-n5\" refersTo=\"inkrafttreten\" source=\"attributsemantik-noch-undefiniert\" type=\"amendment\"/></akn:lifecycle>",
-    "temporalData": "<akn:temporalData GUID=\"7f4a2d44-ed80-4885-9256-e62cb439f1eb\" eId=\"meta-n1_geltzeiten-n1\" source=\"attributsemantik-noch-undefiniert\"><akn:temporalGroup GUID=\"0a19699e-02f7-489b-8be3-6ae6d04d1699\" eId=\"meta-n1_geltzeiten-n1_geltungszeitgr-n1\"><akn:timeInterval GUID=\"db17cf78-836d-4820-8c5a-fcee74ce82d5\" eId=\"meta-n1_geltzeiten-n1_geltungszeitgr-n1_gelzeitintervall-n1\" refersTo=\"geltungszeit\" start=\"#meta-n1_lebzykl-n1_ereignis-n3\"/></akn:temporalGroup><akn:temporalGroup GUID=\"f134b54f-8d13-407e-9634-5d891fa2a802\" eId=\"meta-n1_geltzeiten-n1_geltungszeitgr-n2\"><akn:timeInterval GUID=\"e71078e0-2c49-4f6c-bd3c-86ff7c38ce05\" eId=\"meta-n1_geltzeiten-n1_geltungszeitgr-n2_gelzeitintervall-n1\" refersTo=\"geltungszeit\" start=\"#meta-n1_lebzykl-n1_ereignis-n5\"/></akn:temporalGroup></akn:temporalData>"
+    "lifecycle": "<akn:lifecycle GUID=\"f390d9d7-4cee-4fb6-9682-996bf97176e6\" eId=\"meta-n1_lebzykl-n1\" source=\"attributsemantik-noch-undefiniert\"><akn:eventRef GUID=\"3c62fa91-1ee3-4c32-89b2-3cea2b885c44\" date=\"1001-01-01\" eId=\"meta-n1_lebzykl-n1_ereignis-n1\" refersTo=\"verkuendung\" source=\"attributsemantik-noch-undefiniert\" type=\"generation\"/><akn:eventRef GUID=\"f577a702-ab08-4d2b-a131-c4f123e90982\" date=\"1001-01-01\" eId=\"meta-n1_lebzykl-n1_ereignis-n2\" refersTo=\"ausfertigung\" source=\"attributsemantik-noch-undefiniert\" type=\"generation\"/><akn:eventRef GUID=\"675d9ad5-92d2-48eb-ad3d-36bcd54f04a0\" date=\"1001-01-01\" eId=\"meta-n1_lebzykl-n1_ereignis-n3\" refersTo=\"inkrafttreten\" source=\"attributsemantik-noch-undefiniert\" type=\"generation\"/><akn:eventRef GUID=\"27e3011d-dd42-4e96-b05a-b38401b7b4f0\" date=\"1001-01-01\" eId=\"meta-n1_lebzykl-n1_ereignis-n4\" refersTo=\"ausfertigung\" source=\"attributsemantik-noch-undefiniert\" type=\"amendment\"/><akn:eventRef GUID=\"31d5919c-7a51-42bb-ac7b-1c4412c6f11e\" date=\"1001-01-01\" eId=\"meta-n1_lebzykl-n1_ereignis-n5\" refersTo=\"inkrafttreten\" source=\"attributsemantik-noch-undefiniert\" type=\"amendment\"/></akn:lifecycle>",
+    "temporalData": "<akn:temporalData GUID=\"4931850c-e666-4400-93f0-b9eb9c1d338e\" eId=\"meta-n1_geltzeiten-n1\" source=\"attributsemantik-noch-undefiniert\"><akn:temporalGroup GUID=\"d4b8933c-e992-46ea-b918-af513c86b941\" eId=\"meta-n1_geltzeiten-n1_geltungszeitgr-n1\"><akn:timeInterval GUID=\"e01ff6c8-392b-45e5-bf95-c6099f96aeb7\" eId=\"meta-n1_geltzeiten-n1_geltungszeitgr-n1_gelzeitintervall-n1\" refersTo=\"geltungszeit\" start=\"#meta-n1_lebzykl-n1_ereignis-n3\"/></akn:temporalGroup><akn:temporalGroup GUID=\"cc8f7ce6-a6ec-425a-8cb9-0cc226f0633b\" eId=\"meta-n1_geltzeiten-n1_geltungszeitgr-n2\"><akn:timeInterval GUID=\"4d01accb-2b6e-48f5-8689-0dbf669419c6\" eId=\"meta-n1_geltzeiten-n1_geltungszeitgr-n2_gelzeitintervall-n1\" refersTo=\"geltungszeit\" start=\"#meta-n1_lebzykl-n1_ereignis-n5\"/></akn:temporalGroup></akn:temporalData>"
    },
    "perioden": {
     "zahl": 5,
@@ -12448,11 +12221,11 @@
     ]
    },
    "ereignisse": [
-    "<akn:eventRef GUID=\"6ef2c0a2-591c-41d7-b861-2367aee09941\" date=\"1001-01-01\" eId=\"meta-n1_lebzykl-n1_ereignis-n1\" refersTo=\"verkuendung\" source=\"attributsemantik-noch-undefiniert\" type=\"generation\"/>",
-    "<akn:eventRef GUID=\"2f4855a5-4cd8-4c28-b87a-25af5cae9d29\" date=\"1001-01-01\" eId=\"meta-n1_lebzykl-n1_ereignis-n2\" refersTo=\"ausfertigung\" source=\"attributsemantik-noch-undefiniert\" type=\"generation\"/>",
-    "<akn:eventRef GUID=\"002587da-fcdc-433f-a442-e01170f42ecc\" date=\"1001-01-01\" eId=\"meta-n1_lebzykl-n1_ereignis-n3\" refersTo=\"inkrafttreten\" source=\"attributsemantik-noch-undefiniert\" type=\"generation\"/>",
-    "<akn:eventRef GUID=\"eb0c2192-51fa-4553-858a-39489ea7f3e1\" date=\"1001-01-01\" eId=\"meta-n1_lebzykl-n1_ereignis-n4\" refersTo=\"ausfertigung\" source=\"attributsemantik-noch-undefiniert\" type=\"amendment\"/>",
-    "<akn:eventRef GUID=\"e821f5a2-0e2d-4188-9b2c-562b45c54b7c\" date=\"1001-01-01\" eId=\"meta-n1_lebzykl-n1_ereignis-n5\" refersTo=\"inkrafttreten\" source=\"attributsemantik-noch-undefiniert\" type=\"amendment\"/>"
+    "<akn:eventRef GUID=\"3c62fa91-1ee3-4c32-89b2-3cea2b885c44\" date=\"1001-01-01\" eId=\"meta-n1_lebzykl-n1_ereignis-n1\" refersTo=\"verkuendung\" source=\"attributsemantik-noch-undefiniert\" type=\"generation\"/>",
+    "<akn:eventRef GUID=\"f577a702-ab08-4d2b-a131-c4f123e90982\" date=\"1001-01-01\" eId=\"meta-n1_lebzykl-n1_ereignis-n2\" refersTo=\"ausfertigung\" source=\"attributsemantik-noch-undefiniert\" type=\"generation\"/>",
+    "<akn:eventRef GUID=\"675d9ad5-92d2-48eb-ad3d-36bcd54f04a0\" date=\"1001-01-01\" eId=\"meta-n1_lebzykl-n1_ereignis-n3\" refersTo=\"inkrafttreten\" source=\"attributsemantik-noch-undefiniert\" type=\"generation\"/>",
+    "<akn:eventRef GUID=\"27e3011d-dd42-4e96-b05a-b38401b7b4f0\" date=\"1001-01-01\" eId=\"meta-n1_lebzykl-n1_ereignis-n4\" refersTo=\"ausfertigung\" source=\"attributsemantik-noch-undefiniert\" type=\"amendment\"/>",
+    "<akn:eventRef GUID=\"31d5919c-7a51-42bb-ac7b-1c4412c6f11e\" date=\"1001-01-01\" eId=\"meta-n1_lebzykl-n1_ereignis-n5\" refersTo=\"inkrafttreten\" source=\"attributsemantik-noch-undefiniert\" type=\"amendment\"/>"
    ]
   },
   {
@@ -12477,7 +12250,7 @@
    "url": "https://testphase.rechtsinformationen.bund.de/v1/legislation/eli/bund/bgbl-1/1991/s1318/1992-02-25/1/deu/2005-12-19.zip",
    "status": 200,
    "typ": "application/zip",
-   "laenge": 9230,
+   "laenge": 16617,
    "gestalt": "kein JSON (application/zip)"
   },
   {
@@ -12485,7 +12258,7 @@
    "url": "https://testphase.rechtsinformationen.bund.de/v1/context.jsonld",
    "status": 200,
    "typ": "application/ld+json",
-   "laenge": 9334,
+   "laenge": 11785,
    "daten": {
     "@context": {
      "@version": 1.1,
@@ -12520,6 +12293,7 @@
      "PublicationIssue": "schema:PublicationIssue",
      "MediaObject": "schema:MediaObject",
      "documentNumber": "schema:identifier",
+     "dokumentnummer": "schema:identifier",
      "Legislation": {
       "@id": "schema:Legislation",
       "@context": {
@@ -12537,7 +12311,10 @@
        "hasPart": "schema:hasPart",
        "partType": "ris:legislationPartType",
        "revision": "ris:revision",
-       "headline": "schema:headline"
+       "headline": "schema:headline",
+       "fullCitation": "ris:fullCitation",
+       "standangabe": "ris:standangabe",
+       "standDerDokumentarischenBearbeitung": "ris:standDerDokumentarischenBearbeitung"
       }
      },
      "Decision": {
@@ -12595,14 +12372,10 @@
        "mitwirkendeRichter": "ris:mitwirkendeRichter",
        "vorgehendeEntscheidungen": "ris:vorgehendeEntscheidungen",
        "nachgehendeEntscheidungen": "ris:nachgehendeEntscheidungen",
-       "aktivzitierungLiteraturUnselbstaendig": "ris:aktivzitierungLiteraturUnselbstaendig",
-       "passivzitierungLiteraturUnselbstaendig": "ris:passivzitierungLiteraturUnselbstaendig",
-       "aktivzitierungLiteraturSelbstaendig": "ris:aktivzitierungLiteraturSelbstaendig",
-       "passivzitierungLiteraturSelbstaendig": "ris:passivzitierungLiteraturSelbstaendig",
-       "aktivzitierungRechtsprechung": "ris:aktivzitierungRechtsprechung",
-       "passivzitierungRechtsprechung": "ris:passivzitierungRechtsprechung",
-       "aktivzitierungVerwaltungsvorschriften": "ris:aktivzitierungVerwaltungsvorschriften",
-       "passivzitierungVerwaltungsvorschriften": "ris:passivzitierungVerwaltungsvorschriften",
+       "zitierungenLiteraturUnselbststaendig": "ris:zitierungenLiteraturUnselbststaendig",
+       "zitierungenLiteraturSelbststaendig": "ris:zitierungenLiteraturSelbststaendig",
+       "zitierungenRechtsprechung": "ris:zitierungenRechtsprechung",
+       "zitierungenVerwaltungsvorschriften": "ris:zitierungenVerwaltungsvorschriften",
        "amtlicheFundstellen": "ris:amtlicheFundstellen",
        "nichtamtlicheFundstellen": "ris:nichtamtlicheFundstellen",
        "gesetzeskraft": "ris:gesetzeskraft",
@@ -12630,6 +12403,7 @@
        "schlagwoerter": "ris:schlagwoerter",
        "courtName": "ris:courtName",
        "entscheidungsnamen": "ris:entscheidungsnamen",
+       "entscheidungsdatum": "ris:entscheidungsdatum",
        "abweichendeDokumentnummern": "ris:abweichendeDokumentnummern",
        "vorabdokument": "ris:vorabdokument"
       }
@@ -12638,16 +12412,20 @@
       "@id": "ris:Literature",
       "@context": {
        "yearsOfPublication": "ris:yearsOfPublication",
+       "veroeffentlichungsjahr": "ris:yearsOfPublication",
        "documentTypes": "ris:documentTypes",
+       "dokumenttyp": "ris:documentTypes",
        "dependentReferences": "ris:dependentReferences",
        "independentReferences": "ris:independentReferences",
        "normReferences": "ris:normReferences",
        "headline": "schema:headline",
+       "titel": "schema:headline",
        "headlineAdditions": "ris:headlineAdditions",
        "alternativeHeadline": "schema:alternativeHeadline",
        "edition": "ris:edition",
        "internationalIdentifiers": "ris:internationalIdentifiers",
        "authors": "schema:author",
+       "autor": "schema:author",
        "collaborators": "schema:contributor",
        "editors": "schema:editor",
        "founder": "ris:founder",
@@ -12662,6 +12440,33 @@
        "universityNotes": "ris:universityNotes",
        "volumes": "ris:volumes",
        "literatureType": "ris:literatureType"
+      }
+     },
+     "Literaturnachweis": {
+      "@id": "ris:Literaturnachweis",
+      "@context": {
+       "veroeffentlichungsJahre": "ris:veroeffentlichungsJahr",
+       "dokumenttypen": "ris:dokumenttyp",
+       "fundstellenUnselbstaendig": "ris:fundstelle",
+       "fundstellenSelbstaendig": "ris:fundstelleSelbstaendig",
+       "referenzenNorm": "ris:referenzNorm",
+       "haupttitel": "schema:headline",
+       "haupttitelzusatz": "ris:haupttitelzusatz",
+       "dokumentarischerTitel": "schema:alternativeHeadline",
+       "ausgabe": "ris:ausgabe",
+       "bestellnummern": "ris:bestellnummer",
+       "verfasser": "schema:author",
+       "mitarbeiter": "schema:contributor",
+       "bearbeiter": "schema:editor",
+       "begruender": "ris:begruender",
+       "herausgeberPersonen": "schema:publisher",
+       "herausgeberInstitutionen": "ris:herausgeberInstitution",
+       "verlagsangaben": "ris:verlagsangabe",
+       "urheber": "schema:creator",
+       "kongressvermerke": "ris:kongressvermerk",
+       "hochschulschriftenvermerke": "ris:hochschulschriftenvermerk",
+       "teilbaende": "ris:teilband",
+       "literaturtyp": "ris:literaturtyp"
       }
      },
      "AdministrativeDirective": {
@@ -12686,6 +12491,43 @@
       "@context": {
        "item": "ris:item",
        "textMatches": "ris:SearchResultMatch"
+      }
+     },
+     "Verweis": {
+      "@id": "ris:Verweis",
+      "@context": {
+       "referenzUri": "ris:referenzURI",
+       "richtung": "ris:richtung",
+       "jurisAbkuerzung": "ris:jurisAbkuerzung",
+       "art": "ris:art",
+       "artDerZitierung": "ris:artDerZitierung",
+       "vermerk": "ris:vermerk",
+       "fundstelle": "ris:fundstelle"
+      }
+     },
+     "Gericht": {
+      "@id": "ris:Gericht",
+      "@context": {
+       "gerichtstyp": "ris:gerichtstyp",
+       "gerichtsort": "ris:gerichtsort",
+       "gerichtsbarkeit": "ris:gerichtsbarkeit",
+       "spruchkoerper": "ris:spruchkoerper",
+       "sitzDerAussenstelle": "ris:sitzDerAussenstelle"
+      }
+     },
+     "Fundstelle": {
+      "@id": "ris:Fundstelle",
+      "@context": {
+       "periodikum": "ris:periodikum",
+       "zitatstelle": "ris:zitatstelle",
+       "fundstellenTyp": "ris:fundstellenTyp"
+      }
+     },
+     "Periodikum": {
+      "@id": "ris:Periodikum",
+      "@context": {
+       "abkuerzung": "ris:periodikumAbkuerzung",
+       "titel": "ris:periodikumTitel"
       }
      },
      "SearchResultMatch": {
@@ -12719,7 +12561,7 @@
  ],
  "bestand": {
   "Umsatzsteuergesetz": {
-   "gefunden": 48,
+   "gefunden": 46,
    "erste": [
     "UStG — Umsatzsteuergesetz",
     "UStBMG — Gesetz zur Anpassung des Umsatzsteuergesetzes und anderer Rechtsvorschriften an den EG-Binnenmarkt",
@@ -12730,7 +12572,7 @@
    ]
   },
   "Abgabenordnung": {
-   "gefunden": 275,
+   "gefunden": 278,
    "erste": [
     "EGAO — Einführungsgesetz zur Abgabenordnung",
     "StAuskV — Verordnung zur Durchführung von § 89 Abs. 2 der Abgabenordnung",
@@ -12765,22 +12607,22 @@
    "encoding": [
     {
      "@type": "LegislationObject",
-     "@id": "/v1/legislation/eli/bund/bgbl-1/1979/s1953/2026-06-29/1/deu/2026-08-07/regelungstext-1/html",
-     "contentUrl": "/v1/legislation/eli/bund/bgbl-1/1979/s1953/2026-06-29/1/deu/2026-08-07/regelungstext-1.html",
+     "@id": "/v1/legislation/eli/bund/bgbl-1/1979/s1953/2026-06-29/1/deu/2026-11-23/regelungstext-1/html",
+     "contentUrl": "/v1/legislation/eli/bund/bgbl-1/1979/s1953/2026-06-29/1/deu/2026-11-23/regelungstext-1.html",
      "encodingFormat": "text/html",
      "inLanguage": "de"
     },
     {
      "@type": "LegislationObject",
-     "@id": "/v1/legislation/eli/bund/bgbl-1/1979/s1953/2026-06-29/1/deu/2026-08-07/regelungstext-1/xml",
-     "contentUrl": "/v1/legislation/eli/bund/bgbl-1/1979/s1953/2026-06-29/1/deu/2026-08-07/regelungstext-1.xml",
+     "@id": "/v1/legislation/eli/bund/bgbl-1/1979/s1953/2026-06-29/1/deu/2026-11-23/regelungstext-1/xml",
+     "contentUrl": "/v1/legislation/eli/bund/bgbl-1/1979/s1953/2026-06-29/1/deu/2026-11-23/regelungstext-1.xml",
      "encodingFormat": "application/xml",
      "inLanguage": "de"
     },
     {
      "@type": "LegislationObject",
-     "@id": "/v1/legislation/eli/bund/bgbl-1/1979/s1953/2026-06-29/1/deu/2026-08-07/zip",
-     "contentUrl": "/v1/legislation/eli/bund/bgbl-1/1979/s1953/2026-06-29/1/deu/2026-08-07.zip",
+     "@id": "/v1/legislation/eli/bund/bgbl-1/1979/s1953/2026-06-29/1/deu/2026-11-23/zip",
+     "contentUrl": "/v1/legislation/eli/bund/bgbl-1/1979/s1953/2026-06-29/1/deu/2026-11-23.zip",
      "encodingFormat": "application/zip",
      "inLanguage": "de"
     }
