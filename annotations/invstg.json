@@ -8,12 +8,16 @@
     "nur-syntax"
   ],
   "laeufe": 0,
-  "aktualisiert": "2026-12-30T12:47:21.970Z",
+  "aktualisiert": "2026-12-31T12:20:33.062Z",
   "quelle": "https://www.gesetze-im-internet.de/invstg_2018/",
   "stand": [
     {
       "typ": "Stand",
       "text": "Zuletzt geändert durch Art. 4 G v. 8.12.2026 I Nr. 371"
+    },
+    {
+      "typ": "Hinweis",
+      "text": "Änderung durch Art. 8 G v. 21.12.2026 I Nr. 408 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet"
     },
     {
       "typ": "Sonst",
@@ -4325,48 +4329,48 @@
         {
           "pfad": "Abs. 3 Satz 1",
           "von": 795,
-          "bis": 976,
+          "bis": 1074,
           "typ": "konditional",
           "junktor": null,
           "elemente": [
             {
               "art": "tb",
-              "text": "Während der Abwicklung eines inländischen Investmentfonds",
+              "text": "Erlischt oder endet das Recht der Kapitalverwaltungsgesellschaft, den inländischen Investmentfonds zu verwalten",
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 3 Satz 1",
               "von": 795,
-              "laenge": 57,
+              "laenge": 111,
               "konfidenz": 0.6,
               "stimmen": 0,
               "laeufe": 0,
               "syntax": true,
               "gegenprobe": null,
               "beleg": null,
-              "grund": "Konditionales Adverbial im Vorfeld → Anwendungsfall"
+              "grund": "Verberststellung: uneingeleiteter Bedingungssatz"
             },
             {
               "art": "rf",
-              "text": "ist die inländische Verwahrstelle oder der an ihrer Stelle bestellte Liquidator gesetzlicher Vertreter des Investmentfonds",
+              "text": "ist während der Abwicklung des Investmentfonds die inländische Verwahrstelle oder der an ihrer Stelle bestellte Liquidator gesetzlicher Vertreter des Investmentfonds",
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 3 Satz 1",
-              "von": 853,
-              "laenge": 122,
+              "von": 908,
+              "laenge": 165,
               "konfidenz": 0.6,
               "stimmen": 0,
               "laeufe": 0,
               "syntax": true,
               "gegenprobe": null,
               "beleg": null,
-              "grund": "Hauptsatzprädikat → Rechtsfolge"
+              "grund": "Nachfolgender Hauptsatz"
             }
           ]
         },
         {
           "pfad": "Abs. 4 Satz 1",
-          "von": 977,
-          "bis": 1146,
+          "von": 1075,
+          "bis": 1244,
           "typ": "fiktion",
           "junktor": null,
           "elemente": [
@@ -4376,7 +4380,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4 Satz 1",
-              "von": 977,
+              "von": 1075,
               "laenge": 63,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -4392,7 +4396,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4 Satz 1",
-              "von": 1041,
+              "von": 1139,
               "laenge": 31,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -4408,7 +4412,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4 Satz 1",
-              "von": 1074,
+              "von": 1172,
               "laenge": 71,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -4543,7 +4547,7 @@
               "sub": [
                 {
                   "n": "1.",
-                  "t": "Während der Abwicklung eines inländischen Investmentfonds",
+                  "t": "Erlischt oder endet das Recht der Kapitalverwaltungsgesellschaft, den inländischen Investmentfonds zu verwalten",
                   "pfad": "Abs. 3 Satz 1",
                   "konfidenz": 0.6,
                   "beleg": null,
@@ -4558,7 +4562,7 @@
               "sub": [
                 {
                   "n": "1.",
-                  "t": "ist die inländische Verwahrstelle oder der an ihrer Stelle bestellte Liquidator gesetzlicher Vertreter des Investmentfonds",
+                  "t": "ist während der Abwicklung des Investmentfonds die inländische Verwahrstelle oder der an ihrer Stelle bestellte Liquidator gesetzlicher Vertreter des Investmentfonds",
                   "pfad": "Abs. 3 Satz 1",
                   "konfidenz": 0.6,
                   "beleg": null,
@@ -4620,7 +4624,7 @@
         "Die Rechte und Pflichten gegenüber einem Investmentfonds nach diesem Gesetz",
         "Als gesetzlicher Vertreter von inländischen Investmentfonds",
         "Wird der inländische Investmentfonds von einer ausländischen Verwaltungsgesellschaft verwaltet, die über keine inländische Betriebsstätte oder Zweigniederlassung verfügt",
-        "Während der Abwicklung eines inländischen Investmentfonds",
+        "Erlischt oder endet das Recht der Kapitalverwaltungsgesellschaft, den inländischen Investmentfonds zu verwalten",
         "Die Verwaltungsgesellschaft eines ausländischen Investmentfonds",
         "sofern kein davon abweichender gesetzlicher Vertreter nachgewiesen wird"
       ],
@@ -4629,7 +4633,7 @@
         "sind gegenüber dem gesetzlichen Vertreter des Investmentfonds wahrzunehmen",
         "gilt für die Zwecke dieses Gesetzes die Kapitalverwaltungsgesellschaft oder die inländische Betriebsstätte oder Zweigniederlassung einer ausländischen",
         "gilt die inländische Verwahrstelle als gesetzlicher Vertreter",
-        "ist die inländische Verwahrstelle oder der an ihrer Stelle bestellte Liquidator gesetzlicher Vertreter des Investmentfonds",
+        "ist während der Abwicklung des Investmentfonds die inländische Verwahrstelle oder der an ihrer Stelle bestellte Liquidator gesetzlicher Vertreter des Investmentfonds",
         "gilt als gesetzlicher Vertreter"
       ],
       "ausnahmen": [],
@@ -4644,9 +4648,9 @@
       "laeufe": 0,
       "verfahren": "syntaxanalyse",
       "hinweis": "Rein syntaktisch erzeugt, ohne Modelllauf. Automatisch erzeugt und nicht redaktionell geprüft. Keine Rechtsberatung.",
-      "text_hash": "03397224999090dfda847e28fd040730b5983e00ae1dd4a4adc980f8d48206fd",
+      "text_hash": "65a69ee1d22477d6fb8d0ff77fd682271839a4839b0b3e981a51d76c935431c8",
       "format": 5,
-      "aktualisiert": "2026-08-18T10:33:53.333Z"
+      "aktualisiert": "2026-12-31T12:20:33.034Z"
     },
     "4": {
       "typ": "gemischt",
@@ -14660,7 +14664,7 @@
         {
           "pfad": "Abs. 2 Satz 1",
           "von": 597,
-          "bis": 774,
+          "bis": 677,
           "typ": "aussage",
           "junktor": null,
           "elemente": [
@@ -14682,26 +14686,108 @@
             },
             {
               "art": "rf",
-              "text": "gilt der Zeitpunkt, zu dem das Recht der Kapitalverwaltungsgesellschaft zur Verwaltung des Investmentfonds",
+              "text": "gilt der Zeitpunkt",
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Satz 1",
               "von": 658,
-              "laenge": 106,
+              "laenge": 18,
               "konfidenz": 0.6,
               "stimmen": 0,
               "laeufe": 0,
               "syntax": true,
               "gegenprobe": null,
               "beleg": null,
-              "grund": "Hauptsatzprädikat"
+              "grund": "Hauptsatzprädikat → Rechtsfolge"
+            }
+          ]
+        },
+        {
+          "pfad": "Abs. 2 Nr. 1",
+          "von": 681,
+          "bis": 929,
+          "typ": "aussage",
+          "junktor": "oder",
+          "elemente": [
+            {
+              "art": "tb",
+              "text": "zu dem die Kapitalverwaltungsgesellschaft die Kündigung der Verwaltung des Sondervermögens nach § 99 Absatz 1 Satz 3 des Kapitalanlagegesetzbuchs",
+              "anzeige": null,
+              "teile": null,
+              "pfad": "Abs. 2 Nr. 1",
+              "von": 681,
+              "laenge": 145,
+              "konfidenz": 0.6,
+              "stimmen": 0,
+              "laeufe": 0,
+              "syntax": true,
+              "gegenprobe": null,
+              "beleg": null,
+              "grund": "Konditionales Adverbial im Vorfeld → Anwendungsfall"
+            },
+            {
+              "art": "rf",
+              "text": "bekannt macht oder im Fall von Spezialsondervermögen die Anleger über die Kündigung unterrichtet",
+              "anzeige": null,
+              "teile": null,
+              "pfad": "Abs. 2 Nr. 1",
+              "von": 827,
+              "laenge": 96,
+              "konfidenz": 0.6,
+              "stimmen": 0,
+              "laeufe": 0,
+              "syntax": true,
+              "gegenprobe": null,
+              "beleg": null,
+              "grund": "Hauptsatzprädikat → Rechtsfolge"
+            }
+          ]
+        },
+        {
+          "pfad": "Abs. 2 Nr. 2",
+          "von": 933,
+          "bis": 1136,
+          "typ": "aussage",
+          "junktor": "oder",
+          "elemente": [
+            {
+              "art": "tb",
+              "text": "zu dem das Recht der Kapitalverwaltungsgesellschaft zur Verwaltung des Investmentfonds nach § 99 Absatz 3 des Kapitalanlagegesetzbuchs",
+              "anzeige": null,
+              "teile": null,
+              "pfad": "Abs. 2 Nr. 2",
+              "von": 933,
+              "laenge": 134,
+              "konfidenz": 0.6,
+              "stimmen": 0,
+              "laeufe": 0,
+              "syntax": true,
+              "gegenprobe": null,
+              "beleg": null,
+              "grund": "Konditionales Adverbial im Vorfeld → Anwendungsfall"
+            },
+            {
+              "art": "rf",
+              "text": "erlischt oder nach § 99 Absatz 4 des Kapitalanlagegesetzbuchs endet",
+              "anzeige": null,
+              "teile": null,
+              "pfad": "Abs. 2 Nr. 2",
+              "von": 1068,
+              "laenge": 67,
+              "konfidenz": 0.6,
+              "stimmen": 0,
+              "laeufe": 0,
+              "syntax": true,
+              "gegenprobe": null,
+              "beleg": null,
+              "grund": "Hauptsatzprädikat → Rechtsfolge"
             }
           ]
         },
         {
           "pfad": "Abs. 2 Satz 2",
-          "von": 775,
-          "bis": 1072,
+          "von": 1137,
+          "bis": 1508,
           "typ": "aussage",
           "junktor": null,
           "elemente": [
@@ -14711,7 +14797,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Satz 2",
-              "von": 775,
+              "von": 1137,
               "laenge": 61,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -14723,12 +14809,12 @@
             },
             {
               "art": "rf",
-              "text": "gilt der Zeitpunkt, zu dem das Recht der Verwaltungsstelle zur Verwaltung des Investmentfonds erlischt",
+              "text": "gilt der Zeitpunkt, zu dem die Verwaltungsgesellschaft die Kündigung der Verwaltung des Investmentfonds bekannt macht oder ihr Recht zur Verwaltung des Investmentfonds erlischt",
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Satz 2",
-              "von": 837,
-              "laenge": 102,
+              "von": 1199,
+              "laenge": 176,
               "konfidenz": 0.6,
               "stimmen": 0,
               "laeufe": 0,
@@ -14741,8 +14827,8 @@
         },
         {
           "pfad": "Abs. 3 Satz 1",
-          "von": 1073,
-          "bis": 1208,
+          "von": 1509,
+          "bis": 1644,
           "typ": "aussage",
           "junktor": null,
           "elemente": [
@@ -14752,7 +14838,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 3 Satz 1",
-              "von": 1073,
+              "von": 1509,
               "laenge": 46,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -14768,7 +14854,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 3 Satz 1",
-              "von": 1120,
+              "von": 1556,
               "laenge": 87,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -14868,8 +14954,8 @@
             {
               "n": "I.",
               "art": "tb",
-              "t": "Voraussetzungen (kumulativ)",
-              "junktor": "und",
+              "t": "Voraussetzungen (eine genügt)",
+              "junktor": "oder",
               "sub": [
                 {
                   "n": "1.",
@@ -14881,6 +14967,22 @@
                 },
                 {
                   "n": "2.",
+                  "t": "zu dem die Kapitalverwaltungsgesellschaft die Kündigung der Verwaltung des Sondervermögens nach § 99 Absatz 1 Satz 3 des Kapitalanlagegesetzbuchs",
+                  "pfad": "Abs. 2 Nr. 1",
+                  "konfidenz": 0.6,
+                  "beleg": null,
+                  "mehrteilig": false
+                },
+                {
+                  "n": "3.",
+                  "t": "zu dem das Recht der Kapitalverwaltungsgesellschaft zur Verwaltung des Investmentfonds nach § 99 Absatz 3 des Kapitalanlagegesetzbuchs",
+                  "pfad": "Abs. 2 Nr. 2",
+                  "konfidenz": 0.6,
+                  "beleg": null,
+                  "mehrteilig": false
+                },
+                {
+                  "n": "4.",
                   "t": "Als Beginn der Abwicklung eines ausländischen Investmentfonds",
                   "pfad": "Abs. 2 Satz 2",
                   "konfidenz": 0.6,
@@ -14896,7 +14998,7 @@
               "sub": [
                 {
                   "n": "1.",
-                  "t": "gilt der Zeitpunkt, zu dem das Recht der Kapitalverwaltungsgesellschaft zur Verwaltung des Investmentfonds",
+                  "t": "gilt der Zeitpunkt",
                   "pfad": "Abs. 2 Satz 1",
                   "konfidenz": 0.6,
                   "beleg": null,
@@ -14904,7 +15006,23 @@
                 },
                 {
                   "n": "2.",
-                  "t": "gilt der Zeitpunkt, zu dem das Recht der Verwaltungsstelle zur Verwaltung des Investmentfonds erlischt",
+                  "t": "bekannt macht oder im Fall von Spezialsondervermögen die Anleger über die Kündigung unterrichtet",
+                  "pfad": "Abs. 2 Nr. 1",
+                  "konfidenz": 0.6,
+                  "beleg": null,
+                  "mehrteilig": false
+                },
+                {
+                  "n": "3.",
+                  "t": "erlischt oder nach § 99 Absatz 4 des Kapitalanlagegesetzbuchs endet",
+                  "pfad": "Abs. 2 Nr. 2",
+                  "konfidenz": 0.6,
+                  "beleg": null,
+                  "mehrteilig": false
+                },
+                {
+                  "n": "4.",
+                  "t": "gilt der Zeitpunkt, zu dem die Verwaltungsgesellschaft die Kündigung der Verwaltung des Investmentfonds bekannt macht oder ihr Recht zur Verwaltung des Investmentfonds erlischt",
                   "pfad": "Abs. 2 Satz 2",
                   "konfidenz": 0.6,
                   "beleg": null,
@@ -14958,6 +15076,8 @@
         "bei bestandsgeschützten Alt-Anteilen die fiktiven Anschaffungskosten nach § 56 Absatz 2 Satz 2 und 3",
         "auf die tatsächlichen Anschaffungskosten abzustellen",
         "Als Beginn der Abwicklung eines inländischen Investmentfonds",
+        "zu dem die Kapitalverwaltungsgesellschaft die Kündigung der Verwaltung des Sondervermögens nach § 99 Absatz 1 Satz 3 des Kapitalanlagegesetzbuchs",
+        "zu dem das Recht der Kapitalverwaltungsgesellschaft zur Verwaltung des Investmentfonds nach § 99 Absatz 3 des Kapitalanlagegesetzbuchs",
         "Als Beginn der Abwicklung eines ausländischen Investmentfonds",
         "Die Anschaffungskosten eines Investmentanteils"
       ],
@@ -14966,15 +15086,17 @@
         "Maßgeblich für die Zwecke des Satzes 1",
         "Im Übrigen",
         "ist höchstens für einen Zeitraum von zehn Kalenderjahren nach dem Kalenderjahr, in dem die Abwicklung beginnt",
-        "gilt der Zeitpunkt, zu dem das Recht der Kapitalverwaltungsgesellschaft zur Verwaltung des Investmentfonds",
-        "gilt der Zeitpunkt, zu dem das Recht der Verwaltungsstelle zur Verwaltung des Investmentfonds erlischt",
+        "gilt der Zeitpunkt",
+        "bekannt macht oder im Fall von Spezialsondervermögen die Anleger über die Kündigung unterrichtet",
+        "erlischt oder nach § 99 Absatz 4 des Kapitalanlagegesetzbuchs endet",
+        "gilt der Zeitpunkt, zu dem die Verwaltungsgesellschaft die Kündigung der Verwaltung des Investmentfonds bekannt macht oder ihr Recht zur Verwaltung des Investmentfonds erlischt",
         "sind um die Ausschüttungen, die nach Absatz 1 nicht zu den Erträgen gehören, zu mindern"
       ],
       "ausnahmen": [],
       "definitionen": [],
       "status": "syntaktisch",
       "markierbar": true,
-      "konfidenz": 0.588,
+      "konfidenz": 0.591,
       "belegquote": 0,
       "belege": [],
       "strittig": false,
@@ -14982,9 +15104,9 @@
       "laeufe": 0,
       "verfahren": "syntaxanalyse",
       "hinweis": "Rein syntaktisch erzeugt, ohne Modelllauf. Automatisch erzeugt und nicht redaktionell geprüft. Keine Rechtsberatung.",
-      "text_hash": "1b205379aea619a7db452ce419d055903133d9a121287a3fc4bb8db6ab4bf23d",
+      "text_hash": "9cb8f016b6e4da844d42f275479cd8e439a3927f3bc3947786d35c8f99e510b0",
       "format": 5,
-      "aktualisiert": "2026-08-18T10:33:53.366Z"
+      "aktualisiert": "2026-12-31T12:20:33.039Z"
     },
     "18": {
       "typ": "gemischt",
@@ -43460,9 +43582,205 @@
           ]
         },
         {
-          "pfad": "Abs. 4 Satz 1",
+          "pfad": "Abs. 3b Satz 1",
           "von": 5501,
-          "bis": 5673,
+          "bis": 5700,
+          "typ": "konditional",
+          "junktor": null,
+          "elemente": [
+            {
+              "art": "tb",
+              "text": "Werden Alt-Anteile in ein anderes Betriebsvermögen überführt oder übertragen",
+              "anzeige": null,
+              "teile": null,
+              "pfad": "Abs. 3b Satz 1",
+              "von": 5501,
+              "laenge": 76,
+              "konfidenz": 0.6,
+              "stimmen": 0,
+              "laeufe": 0,
+              "syntax": true,
+              "gegenprobe": null,
+              "beleg": null,
+              "grund": "Verberststellung: uneingeleiteter Bedingungssatz"
+            },
+            {
+              "art": "rf",
+              "text": "gilt dies für die Zwecke des Satzes 3 und der Absätze 2 und 3",
+              "anzeige": null,
+              "teile": null,
+              "pfad": "Abs. 3b Satz 1",
+              "von": 5582,
+              "laenge": 61,
+              "konfidenz": 0.6,
+              "stimmen": 0,
+              "laeufe": 0,
+              "syntax": true,
+              "gegenprobe": null,
+              "beleg": null,
+              "grund": "Nachfolgender Hauptsatz (um Ausnahme gekürzt)"
+            },
+            {
+              "art": "ausn",
+              "text": "vorbehaltlich des Satzes 2 als tatsächliche Veräußerung",
+              "anzeige": null,
+              "teile": null,
+              "pfad": "Abs. 3b Satz 1",
+              "von": 5644,
+              "laenge": 55,
+              "konfidenz": 0.6,
+              "stimmen": 0,
+              "laeufe": 0,
+              "syntax": true,
+              "gegenprobe": null,
+              "beleg": null,
+              "grund": "Vorbehalt mit „vorbehaltlich\""
+            }
+          ]
+        },
+        {
+          "pfad": "Abs. 3b Satz 2",
+          "von": 5701,
+          "bis": 5829,
+          "typ": "aussage",
+          "junktor": null,
+          "elemente": [
+            {
+              "art": "tb",
+              "text": "Eine Überführung oder Übertragung nach Satz 1 zum Buchwert",
+              "anzeige": null,
+              "teile": null,
+              "pfad": "Abs. 3b Satz 2",
+              "von": 5701,
+              "laenge": 58,
+              "konfidenz": 0.6,
+              "stimmen": 0,
+              "laeufe": 0,
+              "syntax": true,
+              "gegenprobe": null,
+              "beleg": null,
+              "grund": "Konditionales Adverbial im Vorfeld → Anwendungsfall"
+            },
+            {
+              "art": "rf",
+              "text": "gilt nicht als tatsächliche Veräußerung im Sinne der Absätze 2 und 3",
+              "anzeige": null,
+              "teile": null,
+              "pfad": "Abs. 3b Satz 2",
+              "von": 5760,
+              "laenge": 68,
+              "konfidenz": 0.6,
+              "stimmen": 0,
+              "laeufe": 0,
+              "syntax": true,
+              "gegenprobe": null,
+              "beleg": null,
+              "grund": "Hauptsatzprädikat → Rechtsfolge"
+            }
+          ]
+        },
+        {
+          "pfad": "Abs. 3b Satz 3",
+          "von": 5830,
+          "bis": 6074,
+          "typ": "konditional",
+          "junktor": null,
+          "elemente": [
+            {
+              "art": "tb",
+              "text": "In den Fällen des Satzes 2",
+              "anzeige": null,
+              "teile": null,
+              "pfad": "Abs. 3b Satz 3",
+              "von": 5830,
+              "laenge": 26,
+              "konfidenz": 0.6,
+              "stimmen": 0,
+              "laeufe": 0,
+              "syntax": true,
+              "gegenprobe": null,
+              "beleg": null,
+              "grund": "Konditionales Adverbial im Vorfeld → Anwendungsfall"
+            },
+            {
+              "art": "rf",
+              "text": "ist der Gewinn nach Absatz 3 Satz 1 von dem übernehmenden Rechtsträger in dem Zeitpunkt zu berücksichtigen, in dem dieser die Alt-Anteile tatsächlich veräußert oder die Alt-Anteile nach Absatz 3a als veräußert",
+              "anzeige": null,
+              "teile": null,
+              "pfad": "Abs. 3b Satz 3",
+              "von": 5857,
+              "laenge": 209,
+              "konfidenz": 0.48,
+              "stimmen": 0,
+              "laeufe": 0,
+              "syntax": true,
+              "gegenprobe": null,
+              "beleg": null,
+              "grund": "Hauptsatzprädikat"
+            }
+          ]
+        },
+        {
+          "pfad": "Abs. 3b Satz 4",
+          "von": 6075,
+          "bis": 6277,
+          "typ": "konditional",
+          "junktor": null,
+          "elemente": [
+            {
+              "art": "tb",
+              "text": "Die Sätze 2 und 3",
+              "anzeige": null,
+              "teile": null,
+              "pfad": "Abs. 3b Satz 4",
+              "von": 6075,
+              "laenge": 17,
+              "konfidenz": 0.6,
+              "stimmen": 0,
+              "laeufe": 0,
+              "syntax": true,
+              "gegenprobe": null,
+              "beleg": null,
+              "grund": "Konditionales Adverbial im Vorfeld"
+            },
+            {
+              "art": "rf",
+              "text": "sind nicht anzuwenden",
+              "anzeige": null,
+              "teile": null,
+              "pfad": "Abs. 3b Satz 4",
+              "von": 6093,
+              "laenge": 21,
+              "konfidenz": 0.6,
+              "stimmen": 0,
+              "laeufe": 0,
+              "syntax": true,
+              "gegenprobe": null,
+              "beleg": null,
+              "grund": "Hauptsatzprädikat"
+            },
+            {
+              "art": "tb",
+              "text": "wenn der übertragende Rechtsträger für die Übertragung der Alt-Anteile rückwirkend einen Einbringungsgewinn zu versteuern oder einen höheren Wert anzusetzen hat",
+              "anzeige": null,
+              "teile": null,
+              "pfad": "Abs. 3b Satz 4",
+              "von": 6116,
+              "laenge": 160,
+              "konfidenz": 0.6,
+              "stimmen": 0,
+              "laeufe": 0,
+              "syntax": true,
+              "gegenprobe": null,
+              "beleg": null,
+              "grund": "Konditionalsatz mit „wenn\""
+            }
+          ]
+        },
+        {
+          "pfad": "Abs. 4 Satz 1",
+          "von": 6278,
+          "bis": 6450,
           "typ": "aussage",
           "junktor": null,
           "elemente": [
@@ -43472,7 +43790,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4 Satz 1",
-              "von": 5501,
+              "von": 6278,
               "laenge": 67,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -43488,7 +43806,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4 Satz 1",
-              "von": 5570,
+              "von": 6347,
               "laenge": 102,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -43502,8 +43820,8 @@
         },
         {
           "pfad": "Abs. 4 Nr. 1",
-          "von": 5677,
-          "bis": 5741,
+          "von": 6454,
+          "bis": 6518,
           "typ": "aussage",
           "katalog": true,
           "junktor": "und",
@@ -43514,7 +43832,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4 Nr. 1",
-              "von": 5677,
+              "von": 6454,
               "laenge": 60,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -43528,8 +43846,8 @@
         },
         {
           "pfad": "Abs. 4 Nr. 2",
-          "von": 5745,
-          "bis": 5877,
+          "von": 6522,
+          "bis": 6654,
           "typ": "aussage",
           "katalog": true,
           "junktor": "und",
@@ -43540,7 +43858,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4 Nr. 2",
-              "von": 5745,
+              "von": 6522,
               "laenge": 131,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -43554,8 +43872,8 @@
         },
         {
           "pfad": "Abs. 4 Satz 2",
-          "von": 5878,
-          "bis": 5983,
+          "von": 6655,
+          "bis": 6760,
           "typ": "aussage",
           "junktor": null,
           "elemente": [
@@ -43565,7 +43883,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4 Satz 2",
-              "von": 5878,
+              "von": 6655,
               "laenge": 22,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -43581,7 +43899,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4 Satz 2",
-              "von": 5905,
+              "von": 6682,
               "laenge": 77,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -43595,8 +43913,8 @@
         },
         {
           "pfad": "Abs. 4 Satz 3",
-          "von": 5984,
-          "bis": 6159,
+          "von": 6761,
+          "bis": 6936,
           "typ": "aussage",
           "junktor": null,
           "elemente": [
@@ -43606,7 +43924,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4 Satz 3",
-              "von": 5984,
+              "von": 6761,
               "laenge": 174,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -43620,8 +43938,8 @@
         },
         {
           "pfad": "Abs. 5 Satz 1",
-          "von": 6160,
-          "bis": 6284,
+          "von": 6937,
+          "bis": 7061,
           "typ": "konditional",
           "junktor": null,
           "elemente": [
@@ -43631,7 +43949,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 5 Satz 1",
-              "von": 6192,
+              "von": 6969,
               "laenge": 27,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -43647,7 +43965,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 5 Satz 1",
-              "von": 6221,
+              "von": 6998,
               "laenge": 62,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -43661,8 +43979,8 @@
         },
         {
           "pfad": "Abs. 5 Satz 2",
-          "von": 6285,
-          "bis": 6356,
+          "von": 7062,
+          "bis": 7133,
           "typ": "konditional",
           "junktor": null,
           "elemente": [
@@ -43672,7 +43990,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 5 Satz 2",
-              "von": 6285,
+              "von": 7062,
               "laenge": 27,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -43688,7 +44006,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 5 Satz 2",
-              "von": 6313,
+              "von": 7090,
               "laenge": 42,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -43702,8 +44020,8 @@
         },
         {
           "pfad": "Abs. 5 Satz 3",
-          "von": 6357,
-          "bis": 6479,
+          "von": 7134,
+          "bis": 7256,
           "typ": "konditional",
           "junktor": null,
           "elemente": [
@@ -43713,7 +44031,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 5 Satz 3",
-              "von": 6357,
+              "von": 7134,
               "laenge": 56,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -43729,7 +44047,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 5 Satz 3",
-              "von": 6415,
+              "von": 7192,
               "laenge": 63,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -43743,8 +44061,8 @@
         },
         {
           "pfad": "Abs. 5 Satz 4",
-          "von": 6480,
-          "bis": 6734,
+          "von": 7257,
+          "bis": 7511,
           "typ": "aussage",
           "junktor": null,
           "elemente": [
@@ -43754,7 +44072,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 5 Satz 4",
-              "von": 6492,
+              "von": 7269,
               "laenge": 241,
               "konfidenz": 0.48,
               "stimmen": 0,
@@ -43768,8 +44086,8 @@
         },
         {
           "pfad": "Abs. 5 Satz 5",
-          "von": 6735,
-          "bis": 6833,
+          "von": 7512,
+          "bis": 7610,
           "typ": "aussage",
           "junktor": null,
           "elemente": [
@@ -43779,7 +44097,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 5 Satz 5",
-              "von": 6747,
+              "von": 7524,
               "laenge": 85,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -43793,8 +44111,8 @@
         },
         {
           "pfad": "Abs. 5 Satz 6",
-          "von": 6834,
-          "bis": 7011,
+          "von": 7611,
+          "bis": 7788,
           "typ": "gleichstellung",
           "junktor": null,
           "elemente": [
@@ -43805,17 +44123,17 @@
               "teile": [
                 {
                   "text": "Die Feststellungserklärung steht",
-                  "von": 6834,
+                  "von": 7611,
                   "laenge": 32
                 },
                 {
                   "text": "gleich",
-                  "von": 6934,
+                  "von": 7711,
                   "laenge": 6
                 }
               ],
               "pfad": "Abs. 5 Satz 6",
-              "von": 6834,
+              "von": 7611,
               "laenge": 32,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -43831,7 +44149,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 5 Satz 6",
-              "von": 6867,
+              "von": 7644,
               "laenge": 66,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -43847,7 +44165,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 5 Satz 6",
-              "von": 6942,
+              "von": 7719,
               "laenge": 39,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -43863,7 +44181,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 5 Satz 6",
-              "von": 6982,
+              "von": 7759,
               "laenge": 28,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -43877,8 +44195,8 @@
         },
         {
           "pfad": "Abs. 5 Satz 7",
-          "von": 7012,
-          "bis": 7100,
+          "von": 7789,
+          "bis": 7877,
           "typ": "verweisung",
           "junktor": null,
           "elemente": [
@@ -43888,7 +44206,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 5 Satz 7",
-              "von": 7012,
+              "von": 7789,
               "laenge": 67,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -43904,7 +44222,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 5 Satz 7",
-              "von": 7080,
+              "von": 7857,
               "laenge": 19,
               "konfidenz": 0.45,
               "stimmen": 0,
@@ -43918,8 +44236,8 @@
         },
         {
           "pfad": "Abs. 5 Satz 8",
-          "von": 7101,
-          "bis": 7373,
+          "von": 7878,
+          "bis": 8150,
           "typ": "konditional",
           "junktor": null,
           "elemente": [
@@ -43929,7 +44247,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 5 Satz 8",
-              "von": 7101,
+              "von": 7878,
               "laenge": 10,
               "konfidenz": 0.45,
               "stimmen": 0,
@@ -43946,17 +44264,17 @@
               "teile": [
                 {
                   "text": "kann die Finanzbehörde zur Vermeidung unbilliger Härten auf eine elektronische Übermittlung",
-                  "von": 7112,
+                  "von": 7889,
                   "laenge": 91
                 },
                 {
                   "text": "verzichten",
-                  "von": 7204,
+                  "von": 7981,
                   "laenge": 10
                 }
               ],
               "pfad": "Abs. 5 Satz 8",
-              "von": 7112,
+              "von": 7889,
               "laenge": 91,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -43972,7 +44290,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 5 Satz 8",
-              "von": 7216,
+              "von": 7993,
               "laenge": 14,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -43989,17 +44307,17 @@
               "teile": [
                 {
                   "text": "ist die Erklärung zur gesonderten Feststellung nach amtlich vorgeschriebenem Vordruck abzugeben und vom Anleger eigenhändig",
-                  "von": 7231,
+                  "von": 8008,
                   "laenge": 123
                 },
                 {
                   "text": "zu unterschreiben",
-                  "von": 7355,
+                  "von": 8132,
                   "laenge": 17
                 }
               ],
               "pfad": "Abs. 5 Satz 8",
-              "von": 7231,
+              "von": 8008,
               "laenge": 123,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -44013,8 +44331,8 @@
         },
         {
           "pfad": "Abs. 5 Satz 9",
-          "von": 7374,
-          "bis": 7538,
+          "von": 8151,
+          "bis": 8315,
           "typ": "konditional",
           "junktor": null,
           "elemente": [
@@ -44024,7 +44342,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 5 Satz 9",
-              "von": 7374,
+              "von": 8151,
               "laenge": 74,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -44040,7 +44358,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 5 Satz 9",
-              "von": 7449,
+              "von": 8226,
               "laenge": 17,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -44056,7 +44374,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 5 Satz 9",
-              "von": 7468,
+              "von": 8245,
               "laenge": 69,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -44070,8 +44388,8 @@
         },
         {
           "pfad": "Abs. 5 Satz 10",
-          "von": 7539,
-          "bis": 7780,
+          "von": 8316,
+          "bis": 8557,
           "typ": "konditional",
           "junktor": null,
           "elemente": [
@@ -44081,7 +44399,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 5 Satz 10",
-              "von": 7539,
+              "von": 8316,
               "laenge": 67,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -44097,7 +44415,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 5 Satz 10",
-              "von": 7607,
+              "von": 8384,
               "laenge": 172,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -44111,8 +44429,8 @@
         },
         {
           "pfad": "Abs. 5 Satz 11",
-          "von": 7781,
-          "bis": 7954,
+          "von": 8558,
+          "bis": 8731,
           "typ": "konditional",
           "junktor": null,
           "elemente": [
@@ -44122,7 +44440,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 5 Satz 11",
-              "von": 7781,
+              "von": 8558,
               "laenge": 106,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -44139,17 +44457,17 @@
               "teile": [
                 {
                   "text": "ist keine Erklärung abzugeben und keine Feststellung",
-                  "von": 7889,
+                  "von": 8666,
                   "laenge": 52
                 },
                 {
                   "text": "vorzunehmen",
-                  "von": 7942,
+                  "von": 8719,
                   "laenge": 11
                 }
               ],
               "pfad": "Abs. 5 Satz 11",
-              "von": 7889,
+              "von": 8666,
               "laenge": 52,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -44163,8 +44481,8 @@
         },
         {
           "pfad": "Abs. 5 Satz 12",
-          "von": 7955,
-          "bis": 8052,
+          "von": 8732,
+          "bis": 8829,
           "typ": "verweisung",
           "junktor": null,
           "elemente": [
@@ -44174,7 +44492,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 5 Satz 12",
-              "von": 7955,
+              "von": 8732,
               "laenge": 68,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -44191,17 +44509,17 @@
               "teile": [
                 {
                   "text": "ist entsprechend",
-                  "von": 8024,
+                  "von": 8801,
                   "laenge": 16
                 },
                 {
                   "text": "anzuwenden",
-                  "von": 8041,
+                  "von": 8818,
                   "laenge": 10
                 }
               ],
               "pfad": "Abs. 5 Satz 12",
-              "von": 8024,
+              "von": 8801,
               "laenge": 16,
               "konfidenz": 0.45,
               "stimmen": 0,
@@ -44215,16 +44533,16 @@
         },
         {
           "pfad": "Abs. 6 Satz 1",
-          "von": 8053,
-          "bis": 8219,
+          "von": 8830,
+          "bis": 8996,
           "typ": "konditional",
           "junktor": null,
           "elemente": []
         },
         {
           "pfad": "Abs. 6 Nr. 1",
-          "von": 8223,
-          "bis": 8339,
+          "von": 9000,
+          "bis": 9116,
           "typ": "aussage",
           "katalog": true,
           "junktor": "und",
@@ -44235,7 +44553,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 6 Nr. 1",
-              "von": 8223,
+              "von": 9000,
               "laenge": 112,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -44249,8 +44567,8 @@
         },
         {
           "pfad": "Abs. 6 Nr. 2",
-          "von": 8343,
-          "bis": 8522,
+          "von": 9120,
+          "bis": 9299,
           "typ": "konditional",
           "katalog": true,
           "junktor": "und",
@@ -44261,7 +44579,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 6 Nr. 2",
-              "von": 8343,
+              "von": 9120,
               "laenge": 178,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -44275,8 +44593,8 @@
         },
         {
           "pfad": "Abs. 6 Satz 2",
-          "von": 8523,
-          "bis": 8684,
+          "von": 9300,
+          "bis": 9461,
           "typ": "aussage",
           "junktor": null,
           "elemente": [
@@ -44286,7 +44604,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 6 Satz 2",
-              "von": 8523,
+              "von": 9300,
               "laenge": 85,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -44303,17 +44621,17 @@
               "teile": [
                 {
                   "text": "ist bis zu seinem vollständigen Verbrauch jährlich gesondert",
-                  "von": 8609,
+                  "von": 9386,
                   "laenge": 60
                 },
                 {
                   "text": "festzustellen",
-                  "von": 8670,
+                  "von": 9447,
                   "laenge": 13
                 }
               ],
               "pfad": "Abs. 6 Satz 2",
-              "von": 8609,
+              "von": 9386,
               "laenge": 60,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -44327,8 +44645,8 @@
         },
         {
           "pfad": "Abs. 6 Satz 3",
-          "von": 8685,
-          "bis": 9127,
+          "von": 9462,
+          "bis": 9904,
           "typ": "aussage",
           "junktor": null,
           "elemente": [
@@ -44338,7 +44656,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 6 Satz 3",
-              "von": 8685,
+              "von": 9462,
               "laenge": 24,
               "konfidenz": 0.45,
               "stimmen": 0,
@@ -44354,7 +44672,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 6 Satz 3",
-              "von": 8714,
+              "von": 9491,
               "laenge": 167,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -44370,7 +44688,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 6 Satz 3",
-              "von": 8908,
+              "von": 9685,
               "laenge": 218,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -44384,8 +44702,8 @@
         },
         {
           "pfad": "Abs. 6 Satz 4",
-          "von": 9128,
-          "bis": 9374,
+          "von": 9905,
+          "bis": 10151,
           "typ": "verweisung",
           "junktor": null,
           "elemente": [
@@ -44395,7 +44713,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 6 Satz 4",
-              "von": 9128,
+              "von": 9905,
               "laenge": 71,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -44411,7 +44729,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 6 Satz 4",
-              "von": 9200,
+              "von": 9977,
               "laenge": 17,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -44427,7 +44745,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 6 Satz 4",
-              "von": 9219,
+              "von": 9996,
               "laenge": 154,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -44441,8 +44759,8 @@
         },
         {
           "pfad": "Abs. 6 Satz 5",
-          "von": 9375,
-          "bis": 9568,
+          "von": 10152,
+          "bis": 10345,
           "typ": "aussage",
           "junktor": null,
           "elemente": [
@@ -44452,7 +44770,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 6 Satz 5",
-              "von": 9375,
+              "von": 10152,
               "laenge": 122,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -44468,7 +44786,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 6 Satz 5",
-              "von": 9498,
+              "von": 10275,
               "laenge": 69,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -44482,8 +44800,8 @@
         },
         {
           "pfad": "Abs. 7 Satz 1",
-          "von": 9569,
-          "bis": 9808,
+          "von": 10346,
+          "bis": 10585,
           "typ": "konditional",
           "junktor": null,
           "elemente": [
@@ -44493,7 +44811,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 7 Satz 1",
-              "von": 9569,
+              "von": 10346,
               "laenge": 22,
               "konfidenz": 0.45,
               "stimmen": 0,
@@ -44509,7 +44827,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 7 Satz 1",
-              "von": 9592,
+              "von": 10369,
               "laenge": 128,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -44525,7 +44843,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 7 Satz 1",
-              "von": 9722,
+              "von": 10499,
               "laenge": 85,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -44539,8 +44857,8 @@
         },
         {
           "pfad": "Abs. 7 Satz 2",
-          "von": 9809,
-          "bis": 10207,
+          "von": 10586,
+          "bis": 10984,
           "typ": "konditional",
           "junktor": null,
           "elemente": [
@@ -44550,7 +44868,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 7 Satz 2",
-              "von": 9809,
+              "von": 10586,
               "laenge": 76,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -44566,7 +44884,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 7 Satz 2",
-              "von": 9887,
+              "von": 10664,
               "laenge": 75,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -44582,7 +44900,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 7 Satz 2",
-              "von": 9963,
+              "von": 10740,
               "laenge": 243,
               "konfidenz": 0.48,
               "stimmen": 0,
@@ -44596,8 +44914,8 @@
         },
         {
           "pfad": "Abs. 7 Satz 3",
-          "von": 10208,
-          "bis": 10449,
+          "von": 10985,
+          "bis": 11226,
           "typ": "aussage",
           "junktor": null,
           "elemente": [
@@ -44607,7 +44925,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 7 Satz 3",
-              "von": 10208,
+              "von": 10985,
               "laenge": 57,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -44623,7 +44941,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 7 Satz 3",
-              "von": 10266,
+              "von": 11043,
               "laenge": 182,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -44637,8 +44955,8 @@
         },
         {
           "pfad": "Abs. 7 Satz 4",
-          "von": 10450,
-          "bis": 10597,
+          "von": 11227,
+          "bis": 11374,
           "typ": "aussage",
           "junktor": null,
           "elemente": [
@@ -44648,7 +44966,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 7 Satz 4",
-              "von": 10450,
+              "von": 11227,
               "laenge": 45,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -44664,7 +44982,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 7 Satz 4",
-              "von": 10496,
+              "von": 11273,
               "laenge": 100,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -44678,8 +44996,8 @@
         },
         {
           "pfad": "Abs. 7 Satz 5",
-          "von": 10598,
-          "bis": 10874,
+          "von": 11375,
+          "bis": 11651,
           "typ": "aussage",
           "junktor": null,
           "elemente": [
@@ -44689,7 +45007,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 7 Satz 5",
-              "von": 10598,
+              "von": 11375,
               "laenge": 22,
               "konfidenz": 0.45,
               "stimmen": 0,
@@ -44705,7 +45023,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 7 Satz 5",
-              "von": 10621,
+              "von": 11398,
               "laenge": 159,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -44721,7 +45039,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 7 Satz 5",
-              "von": 10782,
+              "von": 11559,
               "laenge": 91,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -44735,8 +45053,8 @@
         },
         {
           "pfad": "Abs. 8 Satz 1",
-          "von": 10875,
-          "bis": 11371,
+          "von": 11652,
+          "bis": 12148,
           "typ": "aussage",
           "junktor": null,
           "elemente": [
@@ -44747,17 +45065,17 @@
               "teile": [
                 {
                   "text": "ermittelte Werte sind für die Anwendung dieses Gesetzes in der am 1. Januar 2018 geltenden Fassung nicht",
-                  "von": 11247,
+                  "von": 12024,
                   "laenge": 104
                 },
                 {
                   "text": "zu berücksichtigen",
-                  "von": 11352,
+                  "von": 12129,
                   "laenge": 18
                 }
               ],
               "pfad": "Abs. 8 Satz 1",
-              "von": 11247,
+              "von": 12024,
               "laenge": 104,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -44771,8 +45089,8 @@
         },
         {
           "pfad": "Abs. 8 Satz 2",
-          "von": 11372,
-          "bis": 11668,
+          "von": 12149,
+          "bis": 12445,
           "typ": "aussage",
           "junktor": null,
           "elemente": [
@@ -44782,7 +45100,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 8 Satz 2",
-              "von": 11372,
+              "von": 12149,
               "laenge": 27,
               "konfidenz": 0.45,
               "stimmen": 0,
@@ -44798,7 +45116,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 8 Satz 2",
-              "von": 11400,
+              "von": 12177,
               "laenge": 12,
               "konfidenz": 0.45,
               "stimmen": 0,
@@ -44812,16 +45130,16 @@
         },
         {
           "pfad": "Abs. 8 Satz 3",
-          "von": 11669,
-          "bis": 11921,
+          "von": 12446,
+          "bis": 12698,
           "typ": "aussage",
           "junktor": null,
           "elemente": []
         },
         {
           "pfad": "Abs. 9 Satz 1",
-          "von": 11922,
-          "bis": 12083,
+          "von": 12699,
+          "bis": 12860,
           "typ": "fiktion",
           "junktor": null,
           "elemente": [
@@ -44831,7 +45149,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 9 Satz 1",
-              "von": 11922,
+              "von": 12699,
               "laenge": 15,
               "konfidenz": 0.45,
               "stimmen": 0,
@@ -44847,7 +45165,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 9 Satz 1",
-              "von": 11938,
+              "von": 12715,
               "laenge": 64,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -44863,7 +45181,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 9 Satz 1",
-              "von": 12004,
+              "von": 12781,
               "laenge": 78,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -44877,8 +45195,8 @@
         },
         {
           "pfad": "Abs. 9 Satz 2",
-          "von": 12084,
-          "bis": 12132,
+          "von": 12861,
+          "bis": 12909,
           "typ": "aussage",
           "junktor": null,
           "elemente": [
@@ -44888,7 +45206,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 9 Satz 2",
-              "von": 12088,
+              "von": 12865,
               "laenge": 43,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -45303,6 +45621,115 @@
                   "konfidenz": 0.6,
                   "beleg": null,
                   "mehrteilig": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "absatz": "Abs. 3b",
+          "typ": "konditional",
+          "rolle": "Voraussetzungen und Rechtsfolge",
+          "schritte": [
+            {
+              "n": "I.",
+              "art": "tb",
+              "t": "Voraussetzungen (kumulativ)",
+              "junktor": "und",
+              "sub": [
+                {
+                  "n": "1.",
+                  "t": "Werden Alt-Anteile in ein anderes Betriebsvermögen überführt oder übertragen",
+                  "pfad": "Abs. 3b Satz 1",
+                  "konfidenz": 0.6,
+                  "beleg": null,
+                  "mehrteilig": false
+                },
+                {
+                  "n": "2.",
+                  "t": "Eine Überführung oder Übertragung nach Satz 1 zum Buchwert",
+                  "pfad": "Abs. 3b Satz 2",
+                  "konfidenz": 0.6,
+                  "beleg": null,
+                  "mehrteilig": false
+                },
+                {
+                  "n": "3.",
+                  "t": "In den Fällen des Satzes 2",
+                  "pfad": "Abs. 3b Satz 3",
+                  "konfidenz": 0.6,
+                  "beleg": null,
+                  "mehrteilig": false
+                },
+                {
+                  "n": "4.",
+                  "t": "Die Sätze 2 und 3",
+                  "pfad": "Abs. 3b Satz 4",
+                  "konfidenz": 0.6,
+                  "beleg": null,
+                  "mehrteilig": false
+                },
+                {
+                  "n": "5.",
+                  "t": "wenn der übertragende Rechtsträger für die Übertragung der Alt-Anteile rückwirkend einen Einbringungsgewinn zu versteuern oder einen höheren Wert anzusetzen hat",
+                  "pfad": "Abs. 3b Satz 4",
+                  "konfidenz": 0.6,
+                  "beleg": null,
+                  "mehrteilig": false
+                }
+              ]
+            },
+            {
+              "n": "II.",
+              "art": "ausn",
+              "t": "Ausnahmen und Rückausnahmen",
+              "sub": [
+                {
+                  "n": "1.",
+                  "t": "vorbehaltlich des Satzes 2 als tatsächliche Veräußerung",
+                  "pfad": "Abs. 3b Satz 1",
+                  "konfidenz": 0.6,
+                  "beleg": null,
+                  "mehrteilig": false
+                }
+              ]
+            },
+            {
+              "n": "III.",
+              "art": "rf",
+              "t": "Rechtsfolge",
+              "sub": [
+                {
+                  "n": "1.",
+                  "t": "gilt dies für die Zwecke des Satzes 3 und der Absätze 2 und 3",
+                  "pfad": "Abs. 3b Satz 1",
+                  "konfidenz": 0.6,
+                  "beleg": null,
+                  "mehrteilig": false
+                },
+                {
+                  "n": "2.",
+                  "t": "gilt nicht als tatsächliche Veräußerung im Sinne der Absätze 2 und 3",
+                  "pfad": "Abs. 3b Satz 2",
+                  "konfidenz": 0.6,
+                  "beleg": null,
+                  "mehrteilig": false
+                },
+                {
+                  "n": "3.",
+                  "t": "ist der Gewinn nach Absatz 3 Satz 1 von dem übernehmenden Rechtsträger in dem Zeitpunkt zu berücksichtigen, in dem dieser die Alt-Anteile tatsächlich veräußert oder die Alt-Anteile nach Absatz 3a als veräußert",
+                  "pfad": "Abs. 3b Satz 3",
+                  "konfidenz": 0.48,
+                  "beleg": null,
+                  "mehrteilig": false
+                },
+                {
+                  "n": "4.",
+                  "t": "sind nicht anzuwenden",
+                  "pfad": "Abs. 3b Satz 4",
+                  "konfidenz": 0.6,
+                  "beleg": null,
+                  "mehrteilig": false
                 }
               ]
             }
@@ -45979,6 +46406,11 @@
         "Bei Ansatz der Ersatzbemessungsgrundlage",
         "wenn der Gewinn einem Investmentfonds oder einem Spezial-Investmentfonds zuzurechnen ist",
         "eine fiktive Veräußerung nach § 19 Absatz 2 oder 3, § 49 Absatz 5 oder § 52 Absatz 2 einer tatsächlichen Veräußerung",
+        "Werden Alt-Anteile in ein anderes Betriebsvermögen überführt oder übertragen",
+        "Eine Überführung oder Übertragung nach Satz 1 zum Buchwert",
+        "In den Fällen des Satzes 2",
+        "Die Sätze 2 und 3",
+        "wenn der übertragende Rechtsträger für die Übertragung der Alt-Anteile rückwirkend einen Einbringungsgewinn zu versteuern oder einen höheren Wert anzusetzen hat",
         "Die inländische Stelle, die die Alt-Anteile verwahrt oder verwaltet",
         "den Gewinn aus der fiktiven Veräußerung nach Absatz 2 Satz 1",
         "die Erträge nach § 7 Absatz 1 Satz 1 Nummer 3 und 4 des Investmentsteuergesetzes in der bis zum 31. Dezember 2017 geltenden Fassung",
@@ -46032,6 +46464,10 @@
         "unterliegen zum Zeitpunkt der tatsächlichen Veräußerung des Alt-Anteils dem Steuerabzug nach § 43 Absatz 1 Satz 1 Nummer 5 des Einkommensteuergesetzes",
         "Die vorstehenden Sätze",
         "Für die Zwecke der Absätze 2 und 3 steht",
+        "gilt dies für die Zwecke des Satzes 3 und der Absätze 2 und 3",
+        "gilt nicht als tatsächliche Veräußerung im Sinne der Absätze 2 und 3",
+        "ist der Gewinn nach Absatz 3 Satz 1 von dem übernehmenden Rechtsträger in dem Zeitpunkt zu berücksichtigen, in dem dieser die Alt-Anteile tatsächlich veräußert oder die Alt-Anteile nach Absatz 3a als veräußert",
+        "sind nicht anzuwenden",
         "hat bis zum 31. Dezember 2020 Folgendes zu ermitteln und bis zur tatsächlichen Veräußerung vorzuhalten",
         "Die inländische Stelle",
         "Überträgt der Anleger die Alt-Anteile auf ein anderes Depot, so hat die abgebende inländische Stelle der übernehmenden inländischen Stelle die Angaben nach Satz 1 mitzuteilen",
@@ -46068,11 +46504,13 @@
         "Substanzbeträge",
         "unterliegen nicht dem Steuerabzug nach § 50"
       ],
-      "ausnahmen": [],
+      "ausnahmen": [
+        "vorbehaltlich des Satzes 2 als tatsächliche Veräußerung"
+      ],
       "definitionen": [],
       "status": "syntaktisch",
       "markierbar": true,
-      "konfidenz": 0.578,
+      "konfidenz": 0.579,
       "belegquote": 0,
       "belege": [],
       "strittig": false,
@@ -46080,9 +46518,9 @@
       "laeufe": 0,
       "verfahren": "syntaxanalyse",
       "hinweis": "Rein syntaktisch erzeugt, ohne Modelllauf. Automatisch erzeugt und nicht redaktionell geprüft. Keine Rechtsberatung.",
-      "text_hash": "5918fa1620b9f66faac06271fea9ee993ce53925338437a919ce452a3348e042",
+      "text_hash": "88a8cbe0950969851cc4030d08552932300f20206cf5b33adfb0ab9ad31fe53b",
       "format": 5,
-      "aktualisiert": "2026-08-18T10:33:53.498Z"
+      "aktualisiert": "2026-12-31T12:20:33.060Z"
     },
     "57": {
       "typ": "anwendung",
@@ -46549,39 +46987,55 @@
         {
           "pfad": "Abs. 11 Satz 1",
           "von": 5486,
-          "bis": 5588,
+          "bis": 5679,
           "typ": "anwendung",
           "junktor": null,
           "elemente": []
         },
         {
-          "pfad": "Abs. 11 Nr. 1",
-          "von": 5592,
-          "bis": 5748,
+          "pfad": "Abs. 12 Satz 1",
+          "von": 5680,
+          "bis": 5782,
+          "typ": "anwendung",
+          "junktor": null,
+          "elemente": []
+        },
+        {
+          "pfad": "Abs. 12 Nr. 1",
+          "von": 5786,
+          "bis": 5942,
           "typ": "anwendung",
           "junktor": "und",
           "elemente": []
         },
         {
-          "pfad": "Abs. 11 Nr. 2",
-          "von": 5752,
-          "bis": 6190,
+          "pfad": "Abs. 12 Nr. 2",
+          "von": 5946,
+          "bis": 6384,
           "typ": "anwendung",
           "junktor": "und",
           "elemente": []
         },
         {
-          "pfad": "Abs. 11 Nr. 3",
-          "von": 6194,
-          "bis": 6676,
-          "typ": "anwendung",
-          "junktor": "und",
-          "elemente": []
-        },
-        {
-          "pfad": "Abs. 11 Satz 1 (Teil 2)",
-          "von": 6677,
+          "pfad": "Abs. 12 Nr. 3",
+          "von": 6388,
           "bis": 6870,
+          "typ": "anwendung",
+          "junktor": "und",
+          "elemente": []
+        },
+        {
+          "pfad": "Abs. 13 Satz 1",
+          "von": 6871,
+          "bis": 7031,
+          "typ": "anwendung",
+          "junktor": null,
+          "elemente": []
+        },
+        {
+          "pfad": "Abs. 13 Satz 2",
+          "von": 7032,
+          "bis": 7296,
           "typ": "anwendung",
           "junktor": null,
           "elemente": []
@@ -46602,9 +47056,9 @@
       "laeufe": 0,
       "verfahren": "syntaxanalyse",
       "hinweis": "Für diese Vorschrift wird keine Markierung erzeugt (Anwendungs- oder Verweisungsvorschrift ohne eigenständige Tatbestand-Rechtsfolge-Struktur).",
-      "text_hash": "c4ed9c2913164dcd83409431169f75fe674d4e1d2caccd0d0bd779f4ad6f52cc",
+      "text_hash": "92cd064e236b8ad3742f3b49fcf4ab3431e50f81992f9dbb3cbe9f3e6ff8703d",
       "format": 5,
-      "aktualisiert": "2026-08-18T10:33:53.501Z"
+      "aktualisiert": "2026-12-31T12:20:33.062Z"
     },
     "5a": {
       "typ": "gemischt",

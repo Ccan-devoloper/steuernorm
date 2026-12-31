@@ -8,12 +8,16 @@
     "nur-syntax"
   ],
   "laeufe": 0,
-  "aktualisiert": "2026-12-30T12:47:21.940Z",
+  "aktualisiert": "2026-12-31T12:20:33.002Z",
   "quelle": "https://www.gesetze-im-internet.de/astg/",
   "stand": [
     {
       "typ": "Stand",
       "text": "Zuletzt geändert durch Art. 6 G v. 22.12.2025 I Nr. 353"
+    },
+    {
+      "typ": "Hinweis",
+      "text": "Änderung durch Art. 9 G v. 21.12.2026 I Nr. 408 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet"
     }
   ],
   "normen": {
@@ -11487,7 +11491,7 @@
         {
           "pfad": "Abs. 3 Satz 5",
           "von": 2003,
-          "bis": 2277,
+          "bis": 2359,
           "typ": "konditional",
           "junktor": null,
           "elemente": [
@@ -11525,12 +11529,12 @@
             },
             {
               "art": "tb",
-              "text": "soweit sie die nach § 9 außer Ansatz zu lassenden Einkünfte übersteigen, abgezogen werden",
+              "text": "soweit sie die nach § 9 dieses Gesetzes außer Ansatz zu lassenden Einkünfte übersteigen, abgezogen werden",
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 3 Satz 5",
               "von": 2187,
-              "laenge": 89,
+              "laenge": 105,
               "konfidenz": 0.6,
               "stimmen": 0,
               "laeufe": 0,
@@ -11538,13 +11542,45 @@
               "gegenprobe": null,
               "beleg": null,
               "grund": "Konditionalsatz mit „soweit\""
+            },
+            {
+              "art": "tb",
+              "text": "die §§ 8c und 8d des Körperschaftsteuergesetzes",
+              "anzeige": null,
+              "teile": null,
+              "pfad": "Abs. 3 Satz 5",
+              "von": 2294,
+              "laenge": 47,
+              "konfidenz": 0.6,
+              "stimmen": 0,
+              "laeufe": 0,
+              "syntax": true,
+              "gegenprobe": null,
+              "beleg": null,
+              "grund": "Konditionales Adverbial im Vorfeld → Anwendungsfall"
+            },
+            {
+              "art": "rf",
+              "text": "gelten sinngemäß",
+              "anzeige": null,
+              "teile": null,
+              "pfad": "Abs. 3 Satz 5",
+              "von": 2342,
+              "laenge": 16,
+              "konfidenz": 0.45,
+              "stimmen": 0,
+              "laeufe": 0,
+              "syntax": true,
+              "gegenprobe": null,
+              "beleg": null,
+              "grund": "Hauptsatzprädikat → Rechtsfolge"
             }
           ]
         },
         {
           "pfad": "Abs. 3 Satz 6",
-          "von": 2278,
-          "bis": 2317,
+          "von": 2360,
+          "bis": 2399,
           "typ": "aussage",
           "junktor": null,
           "elemente": [
@@ -11554,7 +11590,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 3 Satz 6",
-              "von": 2298,
+              "von": 2380,
               "laenge": 18,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -11568,8 +11604,8 @@
         },
         {
           "pfad": "Abs. 4 Satz 1",
-          "von": 2318,
-          "bis": 2535,
+          "von": 2400,
+          "bis": 2617,
           "typ": "konditional",
           "junktor": null,
           "elemente": [
@@ -11579,7 +11615,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4 Satz 1",
-              "von": 2318,
+              "von": 2400,
               "laenge": 92,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -11595,7 +11631,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4 Satz 1",
-              "von": 2411,
+              "von": 2493,
               "laenge": 123,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -11609,8 +11645,8 @@
         },
         {
           "pfad": "Abs. 5 Satz 1",
-          "von": 2536,
-          "bis": 2821,
+          "von": 2618,
+          "bis": 2903,
           "typ": "konditional",
           "junktor": null,
           "elemente": [
@@ -11620,7 +11656,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 5 Satz 1",
-              "von": 2536,
+              "von": 2618,
               "laenge": 77,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -11636,7 +11672,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 5 Satz 1",
-              "von": 2615,
+              "von": 2697,
               "laenge": 34,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -11650,8 +11686,8 @@
         },
         {
           "pfad": "Abs. 5 Satz 2",
-          "von": 2822,
-          "bis": 3020,
+          "von": 2904,
+          "bis": 3102,
           "typ": "konditional",
           "junktor": null,
           "elemente": [
@@ -11661,7 +11697,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 5 Satz 2",
-              "von": 2822,
+              "von": 2904,
               "laenge": 39,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -11677,7 +11713,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 5 Satz 2",
-              "von": 2862,
+              "von": 2944,
               "laenge": 143,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -11691,8 +11727,8 @@
         },
         {
           "pfad": "Abs. 6 Satz 1",
-          "von": 3021,
-          "bis": 3487,
+          "von": 3103,
+          "bis": 3569,
           "typ": "konditional",
           "junktor": null,
           "elemente": [
@@ -11702,7 +11738,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 6 Satz 1",
-              "von": 3424,
+              "von": 3506,
               "laenge": 62,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -11893,7 +11929,15 @@
                 },
                 {
                   "n": "5.",
-                  "t": "soweit sie die nach § 9 außer Ansatz zu lassenden Einkünfte übersteigen, abgezogen werden",
+                  "t": "soweit sie die nach § 9 dieses Gesetzes außer Ansatz zu lassenden Einkünfte übersteigen, abgezogen werden",
+                  "pfad": "Abs. 3 Satz 5",
+                  "konfidenz": 0.6,
+                  "beleg": null,
+                  "mehrteilig": false
+                },
+                {
+                  "n": "6.",
+                  "t": "die §§ 8c und 8d des Körperschaftsteuergesetzes",
                   "pfad": "Abs. 3 Satz 5",
                   "konfidenz": 0.6,
                   "beleg": null,
@@ -11956,6 +12000,14 @@
                 },
                 {
                   "n": "7.",
+                  "t": "gelten sinngemäß",
+                  "pfad": "Abs. 3 Satz 5",
+                  "konfidenz": 0.45,
+                  "beleg": null,
+                  "mehrteilig": false
+                },
+                {
+                  "n": "8.",
                   "t": "ist nicht zulässig",
                   "pfad": "Abs. 3 Satz 6",
                   "konfidenz": 0.6,
@@ -12091,7 +12143,8 @@
         "Alle Einkünfte, für die die ausländische Gesellschaft Zwischengesellschaft",
         "ihre Ermittlung",
         "Verluste, die bei Einkünften entstanden sind, für die die ausländische Gesellschaft Zwischengesellschaft",
-        "soweit sie die nach § 9 außer Ansatz zu lassenden Einkünfte übersteigen, abgezogen werden",
+        "soweit sie die nach § 9 dieses Gesetzes außer Ansatz zu lassenden Einkünfte übersteigen, abgezogen werden",
+        "die §§ 8c und 8d des Körperschaftsteuergesetzes",
         "Bei der Ermittlung der Einkünfte, für die die ausländische Gesellschaft Zwischengesellschaft",
         "Soweit in Anwendung des Absatzes 3 Wirtschaftsgüter erstmals zu bewerten sind",
         "In den Fällen des § 8 Absatz 1 Nummer 9"
@@ -12109,6 +12162,7 @@
         "ist auf eine von der ausländischen Gesellschaft zu entrichtende Vermögensteuer nicht",
         "bleiben unberücksichtigt",
         "ist, können in entsprechender Anwendung des § 10d des Einkommensteuergesetzes",
+        "gelten sinngemäß",
         "ist nicht zulässig",
         "ist, dürfen nur solche Betriebsausgaben abgezogen werden, die mit diesen Einkünften in wirtschaftlichem Zusammenhang stehen",
         "sind sie mit den Werten anzusetzen",
@@ -12119,7 +12173,7 @@
       "definitionen": [],
       "status": "syntaktisch",
       "markierbar": true,
-      "konfidenz": 0.58,
+      "konfidenz": 0.577,
       "belegquote": 0,
       "belege": [],
       "strittig": false,
@@ -12127,9 +12181,9 @@
       "laeufe": 0,
       "verfahren": "syntaxanalyse",
       "hinweis": "Rein syntaktisch erzeugt, ohne Modelllauf. Automatisch erzeugt und nicht redaktionell geprüft. Keine Rechtsberatung.",
-      "text_hash": "82dd30ef6318d865dd51b9039cad216043a4a878c1b5f508d3b3ad3cc0ca9b3d",
+      "text_hash": "c70eef2cca339dca0ff3fc791b8af499a1a338fba065a6753b959ca7281e7209",
       "format": 5,
-      "aktualisiert": "2026-08-18T10:33:53.256Z"
+      "aktualisiert": "2026-12-31T12:20:32.997Z"
     },
     "11": {
       "typ": "gemischt",
@@ -18047,6 +18101,14 @@
           "typ": "anwendung",
           "junktor": null,
           "elemente": []
+        },
+        {
+          "pfad": "Abs. 10 Satz 1",
+          "von": 7927,
+          "bis": 8323,
+          "typ": "anwendung",
+          "junktor": null,
+          "elemente": []
         }
       ],
       "schema": [],
@@ -18064,9 +18126,9 @@
       "laeufe": 0,
       "verfahren": "syntaxanalyse",
       "hinweis": "Für diese Vorschrift wird keine Markierung erzeugt (Anwendungs- oder Verweisungsvorschrift ohne eigenständige Tatbestand-Rechtsfolge-Struktur).",
-      "text_hash": "3a4bc013a818b5f2585d3d58aae5259ea19b1d23b022aef3c717557a972c255c",
+      "text_hash": "433b5d77447f8f96ff6732c4ad00b959196ecf767ce1e6ecc2daccd0e41a45d3",
       "format": 5,
-      "aktualisiert": "2026-08-18T10:33:53.277Z"
+      "aktualisiert": "2026-12-31T12:20:33.002Z"
     },
     "22": {
       "typ": "aussage",

@@ -8,7 +8,7 @@
     "nur-syntax"
   ],
   "laeufe": 0,
-  "aktualisiert": "2026-12-30T12:47:21.451Z",
+  "aktualisiert": "2026-12-31T12:20:31.910Z",
   "quelle": "https://www.gesetze-im-internet.de/bewg/",
   "stand": [
     {
@@ -18,6 +18,14 @@
     {
       "typ": "Stand",
       "text": "zuletzt geändert durch Art. 19 G v. 22.6.2026 I Nr. 192"
+    },
+    {
+      "typ": "Hinweis",
+      "text": "Änderung durch Art. 19 G v. 21.12.2026 I Nr. 408 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet"
+    },
+    {
+      "typ": "Hinweis",
+      "text": "Änderung durch Art. 8 G v. 21.12.2026 I Nr. 436 ist berücksichtigt"
     }
   ],
   "normen": {
@@ -25755,7 +25763,7 @@
             },
             {
               "art": "rf",
-              "text": "sind die von den Gutachterausschüssen im Sinne der §§ 192 ff. des Baugesetzbuchs ermittelten sonstigen für die Wertermittlung erforderlichen Daten im Sinne des § 193 Absatz 5 Satz 2 des Baugesetzbuchs anzuwenden",
+              "text": "sind die von den Gutachterausschüssen im Sinne der §§ 192 ff. des Baugesetzbuchs ermittelten sonstigen für die Wertermittlung erforderlichen Daten im Sinne des § 193 Absatz 1 Satz 2 des Baugesetzbuchs anzuwenden",
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Satz 1",
@@ -26117,7 +26125,7 @@
               "sub": [
                 {
                   "n": "1.",
-                  "t": "sind die von den Gutachterausschüssen im Sinne der §§ 192 ff. des Baugesetzbuchs ermittelten sonstigen für die Wertermittlung erforderlichen Daten im Sinne des § 193 Absatz 5 Satz 2 des Baugesetzbuchs anzuwenden",
+                  "t": "sind die von den Gutachterausschüssen im Sinne der §§ 192 ff. des Baugesetzbuchs ermittelten sonstigen für die Wertermittlung erforderlichen Daten im Sinne des § 193 Absatz 1 Satz 2 des Baugesetzbuchs anzuwenden",
                   "pfad": "Abs. 2 Satz 1",
                   "konfidenz": 0.48,
                   "beleg": null,
@@ -26242,7 +26250,7 @@
       ],
       "rf": [
         "ist der gemeine Wert (§ 9) zu Grunde",
-        "sind die von den Gutachterausschüssen im Sinne der §§ 192 ff. des Baugesetzbuchs ermittelten sonstigen für die Wertermittlung erforderlichen Daten im Sinne des § 193 Absatz 5 Satz 2 des Baugesetzbuchs anzuwenden",
+        "sind die von den Gutachterausschüssen im Sinne der §§ 192 ff. des Baugesetzbuchs ermittelten sonstigen für die Wertermittlung erforderlichen Daten im Sinne des § 193 Absatz 1 Satz 2 des Baugesetzbuchs anzuwenden",
         "ist der letzte Stichtag vor dem Bewertungsstichtag maßgeblich, sofern dieser nicht mehr als drei Jahre vor dem Bewertungsstichtag liegt",
         "sind die sonstigen für die Wertermittlung erforderlichen Daten anzuwenden, die von den Gutachterausschüssen für den letzten Auswertungszeitraum abgeleitet werden, der vor dem Kalenderjahr endet, in dem der Bewertungsstichtag liegt",
         "sind für längstens drei Jahre ab dem Ende des Kalenderjahres maßgeblich, in dem der vom Gutachterausschuss zugrunde gelegte Auswertungszeitraum endet",
@@ -26261,9 +26269,9 @@
       "laeufe": 0,
       "verfahren": "syntaxanalyse",
       "hinweis": "Rein syntaktisch erzeugt, ohne Modelllauf. Automatisch erzeugt und nicht redaktionell geprüft. Keine Rechtsberatung.",
-      "text_hash": "258857db75f2134e770828f8c374734195a903c516f77c37c9c565a2bdee5825",
+      "text_hash": "b759e6eac809089679e7c6936ffd879fab04d9b185e99448fc130143034ad1d5",
       "format": 5,
-      "aktualisiert": "2026-08-18T10:33:49.394Z"
+      "aktualisiert": "2026-12-31T12:20:31.881Z"
     },
     "178": {
       "typ": "gemischt",

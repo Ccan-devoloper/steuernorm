@@ -8,7 +8,7 @@
     "nur-syntax"
   ],
   "laeufe": 0,
-  "aktualisiert": "2026-12-30T12:47:21.793Z",
+  "aktualisiert": "2026-12-31T12:20:32.767Z",
   "quelle": "https://www.gesetze-im-internet.de/ustg_1980/",
   "stand": [
     {
@@ -18,6 +18,22 @@
     {
       "typ": "Stand",
       "text": "zuletzt geändert durch Art. 5 G v. 29.6.2026 I Nr. 197"
+    },
+    {
+      "typ": "Hinweis",
+      "text": "Änderung durch Art. 13 G v. 21.12.2026 I Nr. 408 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet"
+    },
+    {
+      "typ": "Hinweis",
+      "text": "Änderung durch Art. 14 G v. 21.12.2026 I Nr. 408 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet"
+    },
+    {
+      "typ": "Hinweis",
+      "text": "Änderung durch Art. 15 G v. 21.12.2026 I Nr. 408 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet"
+    },
+    {
+      "typ": "Hinweis",
+      "text": "Änderung durch Art. 23 Abs. 30 G v. 21.12.2026 I Nr. 432 mWv 1.1.2027 noch nicht berücksichtigt"
     }
   ],
   "normen": {
@@ -17629,48 +17645,48 @@
         {
           "pfad": "Abs. 3a Satz 2",
           "von": 2417,
-          "bis": 2559,
+          "bis": 2484,
           "typ": "aussage",
           "junktor": null,
           "elemente": [
             {
-              "art": "rf",
-              "text": "Nummer 3",
+              "art": "tb",
+              "text": "Satz 1 Nummer 3",
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 3a Satz 2",
               "von": 2417,
-              "laenge": 8,
-              "konfidenz": 0.45,
-              "stimmen": 0,
-              "laeufe": 0,
-              "syntax": true,
-              "gegenprobe": null,
-              "beleg": null,
-              "grund": "Prädikativ im Vorfeld → Rechtsfolge vorangestellt"
-            },
-            {
-              "art": "tb",
-              "text": "zum Ende des Jahres außer Kraft, in dem die Ausfuhr- und Abnehmernachweise in Deutschland erstmals elektronisch erteilt werden",
-              "anzeige": null,
-              "teile": null,
-              "pfad": "Abs. 3a Satz 2",
-              "von": 2432,
-              "laenge": 126,
+              "laenge": 15,
               "konfidenz": 0.6,
               "stimmen": 0,
               "laeufe": 0,
               "syntax": true,
               "gegenprobe": null,
               "beleg": null,
-              "grund": "Nachfeld trägt die Voraussetzungen"
+              "grund": "Konditionales Adverbial im Vorfeld → Anwendungsfall"
+            },
+            {
+              "art": "rf",
+              "text": "tritt mit Ablauf des 31. Dezember 2028 außer Kraft",
+              "anzeige": null,
+              "teile": null,
+              "pfad": "Abs. 3a Satz 2",
+              "von": 2433,
+              "laenge": 50,
+              "konfidenz": 0.6,
+              "stimmen": 0,
+              "laeufe": 0,
+              "syntax": true,
+              "gegenprobe": null,
+              "beleg": null,
+              "grund": "Hauptsatzprädikat → Rechtsfolge"
             }
           ]
         },
         {
           "pfad": "Abs. 4 Satz 1",
-          "von": 2560,
-          "bis": 2716,
+          "von": 2485,
+          "bis": 2641,
           "typ": "aussage",
           "junktor": null,
           "elemente": [
@@ -17680,7 +17696,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4 Satz 1",
-              "von": 2560,
+              "von": 2485,
               "laenge": 114,
               "konfidenz": 0.54,
               "stimmen": 0,
@@ -17696,7 +17712,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4 Satz 1",
-              "von": 2675,
+              "von": 2600,
               "laenge": 40,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -17710,8 +17726,8 @@
         },
         {
           "pfad": "Abs. 4 Satz 2",
-          "von": 2717,
-          "bis": 2870,
+          "von": 2642,
+          "bis": 2795,
           "typ": "aussage",
           "junktor": null,
           "elemente": [
@@ -17721,7 +17737,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4 Satz 2",
-              "von": 2752,
+              "von": 2677,
               "laenge": 117,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -17735,8 +17751,8 @@
         },
         {
           "pfad": "Abs. 5 Satz 1",
-          "von": 2871,
-          "bis": 2949,
+          "von": 2796,
+          "bis": 2874,
           "typ": "aussage",
           "junktor": null,
           "elemente": [
@@ -17746,7 +17762,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 5 Satz 1",
-              "von": 2871,
+              "von": 2796,
               "laenge": 19,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -17762,7 +17778,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 5 Satz 1",
-              "von": 2891,
+              "von": 2816,
               "laenge": 57,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -18117,7 +18133,7 @@
                 },
                 {
                   "n": "5.",
-                  "t": "zum Ende des Jahres außer Kraft, in dem die Ausfuhr- und Abnehmernachweise in Deutschland erstmals elektronisch erteilt werden",
+                  "t": "Satz 1 Nummer 3",
                   "pfad": "Abs. 3a Satz 2",
                   "konfidenz": 0.6,
                   "beleg": null,
@@ -18148,9 +18164,9 @@
                 },
                 {
                   "n": "3.",
-                  "t": "Nummer 3",
+                  "t": "tritt mit Ablauf des 31. Dezember 2028 außer Kraft",
                   "pfad": "Abs. 3a Satz 2",
-                  "konfidenz": 0.45,
+                  "konfidenz": 0.6,
                   "beleg": null,
                   "mehrteilig": false
                 }
@@ -18262,7 +18278,7 @@
         "der Abnehmer seinen Wohnort oder Sitz im Drittlandsgebiet, ausgenommen Gebiete nach § 1 Abs. 3, hat",
         "der Gegenstand der Lieferung vor Ablauf des dritten Kalendermonats, der auf den Monat der Lieferung folgt",
         "der Gesamtwert der Lieferung einschließlich Umsatzsteuer 50 Euro übersteigt",
-        "zum Ende des Jahres außer Kraft, in dem die Ausfuhr- und Abnehmernachweise in Deutschland erstmals elektronisch erteilt werden",
+        "Satz 1 Nummer 3",
         "Die Voraussetzungen der Absätze 1, 3 und 3a sowie die Bearbeitung oder Verarbeitung im Sinne des Absatzes 1 Satz 2",
         "Die Absätze 1 bis 4"
       ],
@@ -18278,7 +18294,7 @@
         "liegt eine Ausfuhrlieferung nur vor",
         "liegt eine Ausfuhrlieferung nur vor",
         "ausgeführt wird",
-        "Nummer 3",
+        "tritt mit Ablauf des 31. Dezember 2028 außer Kraft",
         "müssen vom Unternehmer nachgewiesen sein",
         "kann mit Zustimmung des Bundesrates durch Rechtsverordnung bestimmen, wie der Unternehmer die Nachweise zu führen hat"
       ],
@@ -18292,7 +18308,7 @@
       "definitionen": [],
       "status": "syntaktisch",
       "markierbar": true,
-      "konfidenz": 0.585,
+      "konfidenz": 0.589,
       "belegquote": 0,
       "belege": [],
       "strittig": false,
@@ -18300,9 +18316,9 @@
       "laeufe": 0,
       "verfahren": "syntaxanalyse",
       "hinweis": "Rein syntaktisch erzeugt, ohne Modelllauf. Automatisch erzeugt und nicht redaktionell geprüft. Keine Rechtsberatung.",
-      "text_hash": "428a49ced7e93b4c64de5596c2407c3ee720d6d29c44a3dc4cd2433c6378a6cc",
+      "text_hash": "2a3d0470c7300a4fa8fb4daa2d638dde301c5fd039fb1db3fcd253cef31204bd",
       "format": 5,
-      "aktualisiert": "2026-08-18T10:33:52.078Z"
+      "aktualisiert": "2026-12-31T12:20:32.692Z"
     },
     "7": {
       "typ": "gemischt",
@@ -27294,7 +27310,7 @@
           "elemente": [
             {
               "art": "ausn",
-              "text": "Satz 1 gilt nicht, wenn eine Gutschrift gemäß Absatz 2 Satz 2 vereinbart worden ist",
+              "text": "Satz 1 gilt nicht, wenn eine Gutschrift gemäß Absatz 2 Satz 5 vereinbart worden ist",
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 7 Satz 2",
@@ -28230,7 +28246,7 @@
               "sub": [
                 {
                   "n": "1.",
-                  "t": "Satz 1 gilt nicht, wenn eine Gutschrift gemäß Absatz 2 Satz 2 vereinbart worden ist",
+                  "t": "Satz 1 gilt nicht, wenn eine Gutschrift gemäß Absatz 2 Satz 5 vereinbart worden ist",
                   "pfad": "Abs. 7 Satz 2",
                   "konfidenz": 0.6,
                   "beleg": null,
@@ -28354,7 +28370,7 @@
         "vorbehaltlich des Absatzes 2 als sonstige Rechnung übermittelt werden",
         "Unbeschadet der Verpflichtungen nach Satz 2",
         "Unbeschadet anderer zulässiger Verfahren",
-        "Satz 1 gilt nicht, wenn eine Gutschrift gemäß Absatz 2 Satz 2 vereinbart worden ist"
+        "Satz 1 gilt nicht, wenn eine Gutschrift gemäß Absatz 2 Satz 5 vereinbart worden ist"
       ],
       "definitionen": [
         "Rechnung"
@@ -28369,9 +28385,9 @@
       "laeufe": 0,
       "verfahren": "syntaxanalyse",
       "hinweis": "Rein syntaktisch erzeugt, ohne Modelllauf. Automatisch erzeugt und nicht redaktionell geprüft. Keine Rechtsberatung.",
-      "text_hash": "c2df2a2d5fc8d69e4bd3c0631a470eccd7b9051ac13d6f21715e62eaabcf41b3",
+      "text_hash": "3289d935f9b7af7e04cd29416350009c1a0568e02d65d56b98101be547008670",
       "format": 5,
-      "aktualisiert": "2026-08-18T10:33:52.149Z"
+      "aktualisiert": "2026-12-31T12:20:32.709Z"
     },
     "15": {
       "typ": "gemischt",
@@ -29691,7 +29707,7 @@
         {
           "pfad": "Abs. 5 Nr. 2",
           "von": 6228,
-          "bis": 6526,
+          "bis": 6528,
           "typ": "konditional",
           "junktor": "und",
           "elemente": [
@@ -29713,12 +29729,12 @@
             },
             {
               "art": "rf",
-              "text": "gewährt (§ 10 Abs. 1 Satz 3), der andere den Vorsteuerabzug in Anspruch nehmen kann",
+              "text": "gewährt (§ 10 Absatz 1 Satz 2), der andere den Vorsteuerabzug in Anspruch nehmen kann",
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 5 Nr. 2",
               "von": 6438,
-              "laenge": 83,
+              "laenge": 85,
               "konfidenz": 0.6,
               "stimmen": 0,
               "laeufe": 0,
@@ -29731,8 +29747,8 @@
         },
         {
           "pfad": "Abs. 5 Nr. 3",
-          "von": 6530,
-          "bis": 6845,
+          "von": 6532,
+          "bis": 6847,
           "typ": "aussage",
           "junktor": "und",
           "elemente": [
@@ -29742,7 +29758,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 5 Nr. 3",
-              "von": 6530,
+              "von": 6532,
               "laenge": 314,
               "konfidenz": 0.48,
               "stimmen": 0,
@@ -30452,7 +30468,7 @@
                 },
                 {
                   "n": "3.",
-                  "t": "gewährt (§ 10 Abs. 1 Satz 3), der andere den Vorsteuerabzug in Anspruch nehmen kann",
+                  "t": "gewährt (§ 10 Absatz 1 Satz 2), der andere den Vorsteuerabzug in Anspruch nehmen kann",
                   "pfad": "Abs. 5 Nr. 2",
                   "konfidenz": 0.6,
                   "beleg": null,
@@ -30530,7 +30546,7 @@
         "gelten die Einschränkungen des § 18 Absatz 9 Satz 5 und 6 entsprechend",
         "kann mit Zustimmung des Bundesrates durch Rechtsverordnung nähere Bestimmungen darüber treffen",
         "verzichtet werden kann",
-        "gewährt (§ 10 Abs. 1 Satz 3), der andere den Vorsteuerabzug in Anspruch nehmen kann",
+        "gewährt (§ 10 Absatz 1 Satz 2), der andere den Vorsteuerabzug in Anspruch nehmen kann",
         "wann in Fällen von geringer steuerlicher Bedeutung zur Vereinfachung oder zur Vermeidung von Härten bei der Aufteilung der Vorsteuerbeträge (Absatz 4) Umsätze, die den Vorsteuerabzug ausschließen, unberücksichtigt bleiben können oder von der Zuordnung von Vorsteuerbeträgen zu diesen Umsätzen abgesehen werden kann"
       ],
       "ausnahmen": [
@@ -30551,9 +30567,9 @@
       "laeufe": 0,
       "verfahren": "syntaxanalyse",
       "hinweis": "Rein syntaktisch erzeugt, ohne Modelllauf. Automatisch erzeugt und nicht redaktionell geprüft. Keine Rechtsberatung.",
-      "text_hash": "ef188aa0b407810d7bc7ccefbf69d1510512e62dcb058ae49363e018ce46cfa4",
+      "text_hash": "594f14462be57125ce7b64339a00980d91a7eff70734a5629f4e8634508098c1",
       "format": 5,
-      "aktualisiert": "2026-08-18T10:33:52.165Z"
+      "aktualisiert": "2026-12-31T12:20:32.717Z"
     },
     "16": {
       "typ": "gemischt",
@@ -30674,29 +30690,29 @@
         {
           "pfad": "Abs. 1 Satz 4",
           "von": 333,
-          "bis": 461,
+          "bis": 463,
           "typ": "aussage",
           "junktor": null,
           "elemente": [
             {
               "art": "rf",
-              "text": "sind die nach § 6a Abs. 4 Satz 2, nach § 14c sowie nach § 17 Abs. 1 Satz 6 geschuldeten Steuerbeträge",
-              "anzeige": "sind die nach § 6a Abs. 4 Satz 2, nach § 14c sowie nach § 17 Abs. 1 Satz 6 geschuldeten Steuerbeträge … hinzuzurechnen",
+              "text": "sind die nach § 6a Abs. 4 Satz 2, nach § 14c sowie nach § 17 Absatz 1 Satz 7 geschuldeten Steuerbeträge",
+              "anzeige": "sind die nach § 6a Abs. 4 Satz 2, nach § 14c sowie nach § 17 Absatz 1 Satz 7 geschuldeten Steuerbeträge … hinzuzurechnen",
               "teile": [
                 {
-                  "text": "sind die nach § 6a Abs. 4 Satz 2, nach § 14c sowie nach § 17 Abs. 1 Satz 6 geschuldeten Steuerbeträge",
+                  "text": "sind die nach § 6a Abs. 4 Satz 2, nach § 14c sowie nach § 17 Absatz 1 Satz 7 geschuldeten Steuerbeträge",
                   "von": 344,
-                  "laenge": 101
+                  "laenge": 103
                 },
                 {
                   "text": "hinzuzurechnen",
-                  "von": 446,
+                  "von": 448,
                   "laenge": 14
                 }
               ],
               "pfad": "Abs. 1 Satz 4",
               "von": 344,
-              "laenge": 101,
+              "laenge": 103,
               "konfidenz": 0.6,
               "stimmen": 0,
               "laeufe": 0,
@@ -30709,8 +30725,8 @@
         },
         {
           "pfad": "Abs. 1a Satz 1",
-          "von": 462,
-          "bis": 600,
+          "von": 464,
+          "bis": 602,
           "typ": "aussage",
           "junktor": null,
           "elemente": [
@@ -30720,7 +30736,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 1a Satz 1",
-              "von": 462,
+              "von": 464,
               "laenge": 137,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -30734,8 +30750,8 @@
         },
         {
           "pfad": "Abs. 1a Satz 2",
-          "von": 601,
-          "bis": 840,
+          "von": 603,
+          "bis": 842,
           "typ": "konditional",
           "junktor": null,
           "elemente": [
@@ -30745,7 +30761,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 1a Satz 2",
-              "von": 601,
+              "von": 603,
               "laenge": 29,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -30761,7 +30777,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 1a Satz 2",
-              "von": 631,
+              "von": 633,
               "laenge": 57,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -30777,7 +30793,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 1a Satz 2",
-              "von": 733,
+              "von": 735,
               "laenge": 106,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -30791,8 +30807,8 @@
         },
         {
           "pfad": "Abs. 1a Satz 3",
-          "von": 841,
-          "bis": 871,
+          "von": 843,
+          "bis": 873,
           "typ": "verweisung",
           "junktor": null,
           "elemente": [
@@ -30802,7 +30818,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 1a Satz 3",
-              "von": 841,
+              "von": 843,
               "laenge": 29,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -30816,8 +30832,8 @@
         },
         {
           "pfad": "Abs. 1b Satz 1",
-          "von": 872,
-          "bis": 1038,
+          "von": 874,
+          "bis": 1040,
           "typ": "aussage",
           "junktor": null,
           "elemente": [
@@ -30827,7 +30843,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 1b Satz 1",
-              "von": 872,
+              "von": 874,
               "laenge": 165,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -30841,8 +30857,8 @@
         },
         {
           "pfad": "Abs. 1b Satz 2",
-          "von": 1039,
-          "bis": 1267,
+          "von": 1041,
+          "bis": 1269,
           "typ": "konditional",
           "junktor": null,
           "elemente": [
@@ -30852,7 +30868,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 1b Satz 2",
-              "von": 1039,
+              "von": 1041,
               "laenge": 29,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -30868,7 +30884,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 1b Satz 2",
-              "von": 1069,
+              "von": 1071,
               "laenge": 59,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -30884,7 +30900,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 1b Satz 2",
-              "von": 1160,
+              "von": 1162,
               "laenge": 106,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -30898,8 +30914,8 @@
         },
         {
           "pfad": "Abs. 1b Satz 3",
-          "von": 1268,
-          "bis": 1298,
+          "von": 1270,
+          "bis": 1300,
           "typ": "verweisung",
           "junktor": null,
           "elemente": [
@@ -30909,7 +30925,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 1b Satz 3",
-              "von": 1268,
+              "von": 1270,
               "laenge": 29,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -30923,8 +30939,8 @@
         },
         {
           "pfad": "Abs. 1c Satz 1",
-          "von": 1299,
-          "bis": 1430,
+          "von": 1301,
+          "bis": 1432,
           "typ": "aussage",
           "junktor": null,
           "elemente": [
@@ -30934,7 +30950,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 1c Satz 1",
-              "von": 1299,
+              "von": 1301,
               "laenge": 130,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -30948,8 +30964,8 @@
         },
         {
           "pfad": "Abs. 1c Satz 2",
-          "von": 1431,
-          "bis": 1781,
+          "von": 1433,
+          "bis": 1783,
           "typ": "konditional",
           "junktor": null,
           "elemente": [
@@ -30959,7 +30975,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 1c Satz 2",
-              "von": 1431,
+              "von": 1433,
               "laenge": 74,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -30975,7 +30991,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 1c Satz 2",
-              "von": 1507,
+              "von": 1509,
               "laenge": 122,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -30989,8 +31005,8 @@
         },
         {
           "pfad": "Abs. 1c Satz 3",
-          "von": 1782,
-          "bis": 2163,
+          "von": 1784,
+          "bis": 2165,
           "typ": "konditional",
           "junktor": null,
           "elemente": [
@@ -31000,7 +31016,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 1c Satz 3",
-              "von": 1782,
+              "von": 1784,
               "laenge": 118,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -31016,7 +31032,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 1c Satz 3",
-              "von": 1902,
+              "von": 1904,
               "laenge": 122,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -31030,8 +31046,8 @@
         },
         {
           "pfad": "Abs. 1c Satz 4",
-          "von": 2164,
-          "bis": 2194,
+          "von": 2166,
+          "bis": 2196,
           "typ": "verweisung",
           "junktor": null,
           "elemente": [
@@ -31041,7 +31057,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 1c Satz 4",
-              "von": 2164,
+              "von": 2166,
               "laenge": 29,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -31055,8 +31071,8 @@
         },
         {
           "pfad": "Abs. 1d Satz 1",
-          "von": 2195,
-          "bis": 2286,
+          "von": 2197,
+          "bis": 2288,
           "typ": "aussage",
           "junktor": null,
           "elemente": [
@@ -31066,7 +31082,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 1d Satz 1",
-              "von": 2195,
+              "von": 2197,
               "laenge": 90,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -31080,8 +31096,8 @@
         },
         {
           "pfad": "Abs. 1d Satz 2",
-          "von": 2287,
-          "bis": 2870,
+          "von": 2289,
+          "bis": 2872,
           "typ": "konditional",
           "junktor": null,
           "elemente": [
@@ -31091,7 +31107,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 1d Satz 2",
-              "von": 2287,
+              "von": 2289,
               "laenge": 74,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -31107,7 +31123,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 1d Satz 2",
-              "von": 2363,
+              "von": 2365,
               "laenge": 398,
               "konfidenz": 0.48,
               "stimmen": 0,
@@ -31121,8 +31137,8 @@
         },
         {
           "pfad": "Abs. 1d Satz 3",
-          "von": 2871,
-          "bis": 3404,
+          "von": 2873,
+          "bis": 3406,
           "typ": "konditional",
           "junktor": null,
           "elemente": [
@@ -31132,7 +31148,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 1d Satz 3",
-              "von": 2871,
+              "von": 2873,
               "laenge": 118,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -31148,7 +31164,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 1d Satz 3",
-              "von": 2991,
+              "von": 2993,
               "laenge": 412,
               "konfidenz": 0.48,
               "stimmen": 0,
@@ -31162,8 +31178,8 @@
         },
         {
           "pfad": "Abs. 1d Satz 4",
-          "von": 3405,
-          "bis": 3435,
+          "von": 3407,
+          "bis": 3437,
           "typ": "verweisung",
           "junktor": null,
           "elemente": [
@@ -31173,7 +31189,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 1d Satz 4",
-              "von": 3405,
+              "von": 3407,
               "laenge": 29,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -31187,8 +31203,8 @@
         },
         {
           "pfad": "Abs. 1e Satz 1",
-          "von": 3436,
-          "bis": 3569,
+          "von": 3438,
+          "bis": 3571,
           "typ": "aussage",
           "junktor": null,
           "elemente": [
@@ -31198,7 +31214,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 1e Satz 1",
-              "von": 3436,
+              "von": 3438,
               "laenge": 132,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -31212,8 +31228,8 @@
         },
         {
           "pfad": "Abs. 1e Satz 2",
-          "von": 3570,
-          "bis": 3924,
+          "von": 3572,
+          "bis": 3926,
           "typ": "konditional",
           "junktor": null,
           "elemente": [
@@ -31223,7 +31239,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 1e Satz 2",
-              "von": 3570,
+              "von": 3572,
               "laenge": 74,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -31239,7 +31255,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 1e Satz 2",
-              "von": 3646,
+              "von": 3648,
               "laenge": 169,
               "konfidenz": 0.48,
               "stimmen": 0,
@@ -31253,8 +31269,8 @@
         },
         {
           "pfad": "Abs. 1e Satz 3",
-          "von": 3925,
-          "bis": 4309,
+          "von": 3927,
+          "bis": 4311,
           "typ": "konditional",
           "junktor": null,
           "elemente": [
@@ -31264,7 +31280,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 1e Satz 3",
-              "von": 3925,
+              "von": 3927,
               "laenge": 118,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -31280,7 +31296,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 1e Satz 3",
-              "von": 4045,
+              "von": 4047,
               "laenge": 125,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -31294,8 +31310,8 @@
         },
         {
           "pfad": "Abs. 1e Satz 4",
-          "von": 4310,
-          "bis": 4340,
+          "von": 4312,
+          "bis": 4342,
           "typ": "verweisung",
           "junktor": null,
           "elemente": [
@@ -31305,7 +31321,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 1e Satz 4",
-              "von": 4310,
+              "von": 4312,
               "laenge": 29,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -31319,8 +31335,8 @@
         },
         {
           "pfad": "Abs. 2 Satz 1",
-          "von": 4341,
-          "bis": 4549,
+          "von": 4343,
+          "bis": 4551,
           "typ": "konditional",
           "junktor": null,
           "elemente": [
@@ -31330,7 +31346,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Satz 1",
-              "von": 4341,
+              "von": 4343,
               "laenge": 21,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -31347,22 +31363,22 @@
               "teile": [
                 {
                   "text": "berechneten Steuer sind",
-                  "von": 4363,
+                  "von": 4365,
                   "laenge": 23
                 },
                 {
                   "text": "nach § 15 abziehbaren Vorsteuerbeträge abzusetzen. § 15a ist",
-                  "von": 4469,
+                  "von": 4471,
                   "laenge": 60
                 },
                 {
                   "text": "zu berücksichtigen",
-                  "von": 4530,
+                  "von": 4532,
                   "laenge": 18
                 }
               ],
               "pfad": "Abs. 2 Satz 1",
-              "von": 4363,
+              "von": 4365,
               "laenge": 23,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -31374,11 +31390,11 @@
             },
             {
               "art": "ausn",
-              "text": "vorbehaltlich des § 18 Absatz 9 Satz 3 die in den Besteuerungszeitraum fallenden",
+              "text": "vorbehaltlich des § 18 Absatz 9 Satz 4 die in den Besteuerungszeitraum fallenden",
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Satz 1",
-              "von": 4387,
+              "von": 4389,
               "laenge": 80,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -31392,8 +31408,8 @@
         },
         {
           "pfad": "Abs. 3 Satz 1",
-          "von": 4550,
-          "bis": 4715,
+          "von": 4552,
+          "bis": 4717,
           "typ": "konditional",
           "junktor": null,
           "elemente": [
@@ -31403,7 +31419,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 3 Satz 1",
-              "von": 4550,
+              "von": 4552,
               "laenge": 109,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -31419,7 +31435,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 3 Satz 1",
-              "von": 4664,
+              "von": 4666,
               "laenge": 50,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -31433,8 +31449,8 @@
         },
         {
           "pfad": "Abs. 4 Satz 1",
-          "von": 4716,
-          "bis": 4914,
+          "von": 4718,
+          "bis": 4916,
           "typ": "konditional",
           "junktor": null,
           "elemente": [
@@ -31444,7 +31460,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4 Satz 1",
-              "von": 4716,
+              "von": 4718,
               "laenge": 38,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -31460,7 +31476,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4 Satz 1",
-              "von": 4755,
+              "von": 4757,
               "laenge": 64,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -31476,7 +31492,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4 Satz 1",
-              "von": 4821,
+              "von": 4823,
               "laenge": 92,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -31490,8 +31506,8 @@
         },
         {
           "pfad": "Abs. 5 Satz 1",
-          "von": 4915,
-          "bis": 5252,
+          "von": 4917,
+          "bis": 5254,
           "typ": "konditional",
           "junktor": null,
           "elemente": [
@@ -31501,7 +31517,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 5 Satz 1",
-              "von": 4915,
+              "von": 4917,
               "laenge": 110,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -31517,7 +31533,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 5 Satz 1",
-              "von": 5027,
+              "von": 5029,
               "laenge": 134,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -31533,7 +31549,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 5 Satz 1",
-              "von": 5195,
+              "von": 5197,
               "laenge": 56,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -31547,8 +31563,8 @@
         },
         {
           "pfad": "Abs. 5 Satz 2",
-          "von": 5253,
-          "bis": 5405,
+          "von": 5255,
+          "bis": 5407,
           "typ": "aussage",
           "junktor": null,
           "elemente": [
@@ -31558,7 +31574,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 5 Satz 2",
-              "von": 5253,
+              "von": 5255,
               "laenge": 27,
               "konfidenz": 0.45,
               "stimmen": 0,
@@ -31574,7 +31590,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 5 Satz 2",
-              "von": 5285,
+              "von": 5287,
               "laenge": 119,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -31588,8 +31604,8 @@
         },
         {
           "pfad": "Abs. 5 Satz 3",
-          "von": 5406,
-          "bis": 5554,
+          "von": 5408,
+          "bis": 5556,
           "typ": "aussage",
           "junktor": null,
           "elemente": [
@@ -31599,7 +31615,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 5 Satz 3",
-              "von": 5406,
+              "von": 5408,
               "laenge": 31,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -31615,7 +31631,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 5 Satz 3",
-              "von": 5438,
+              "von": 5440,
               "laenge": 115,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -31629,8 +31645,8 @@
         },
         {
           "pfad": "Abs. 5 Satz 4",
-          "von": 5555,
-          "bis": 5640,
+          "von": 5557,
+          "bis": 5642,
           "typ": "aussage",
           "junktor": null,
           "elemente": [
@@ -31640,7 +31656,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 5 Satz 4",
-              "von": 5555,
+              "von": 5557,
               "laenge": 24,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -31657,17 +31673,17 @@
               "teile": [
                 {
                   "text": "sind bei der Beförderungseinzelbesteuerung nicht",
-                  "von": 5580,
+                  "von": 5582,
                   "laenge": 48
                 },
                 {
                   "text": "anzuwenden",
-                  "von": 5629,
+                  "von": 5631,
                   "laenge": 10
                 }
               ],
               "pfad": "Abs. 5 Satz 4",
-              "von": 5580,
+              "von": 5582,
               "laenge": 48,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -31681,8 +31697,8 @@
         },
         {
           "pfad": "Abs. 5a Satz 1",
-          "von": 5641,
-          "bis": 5888,
+          "von": 5643,
+          "bis": 5890,
           "typ": "konditional",
           "junktor": null,
           "elemente": [
@@ -31692,7 +31708,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 5a Satz 1",
-              "von": 5641,
+              "von": 5643,
               "laenge": 102,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -31709,17 +31725,17 @@
               "teile": [
                 {
                   "text": "genannten Personen ist die Steuer abweichend von Absatz 1 für jeden einzelnen steuerpflichtigen Erwerb",
-                  "von": 5744,
+                  "von": 5746,
                   "laenge": 102
                 },
                 {
                   "text": "zu berechnen",
-                  "von": 5847,
+                  "von": 5849,
                   "laenge": 12
                 }
               ],
               "pfad": "Abs. 5a Satz 1",
-              "von": 5744,
+              "von": 5746,
               "laenge": 102,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -31733,8 +31749,8 @@
         },
         {
           "pfad": "Abs. 5b Satz 1",
-          "von": 5889,
-          "bis": 6064,
+          "von": 5891,
+          "bis": 6066,
           "typ": "konditional",
           "junktor": null,
           "elemente": [
@@ -31744,7 +31760,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 5b Satz 1",
-              "von": 5889,
+              "von": 5891,
               "laenge": 27,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -31761,17 +31777,17 @@
               "teile": [
                 {
                   "text": "ist nach Ablauf des Besteuerungszeitraums an Stelle der Beförderungseinzelbesteuerung (Absatz 5) die Steuer nach den Absätzen 1 und 2",
-                  "von": 5917,
+                  "von": 5919,
                   "laenge": 133
                 },
                 {
                   "text": "zu berechnen",
-                  "von": 6051,
+                  "von": 6053,
                   "laenge": 12
                 }
               ],
               "pfad": "Abs. 5b Satz 1",
-              "von": 5917,
+              "von": 5919,
               "laenge": 133,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -31785,8 +31801,8 @@
         },
         {
           "pfad": "Abs. 5b Satz 2",
-          "von": 6065,
-          "bis": 6105,
+          "von": 6067,
+          "bis": 6107,
           "typ": "verweisung",
           "junktor": null,
           "elemente": [
@@ -31796,7 +31812,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 5b Satz 2",
-              "von": 6065,
+              "von": 6067,
               "laenge": 19,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -31812,7 +31828,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 5b Satz 2",
-              "von": 6085,
+              "von": 6087,
               "laenge": 19,
               "konfidenz": 0.45,
               "stimmen": 0,
@@ -31826,8 +31842,8 @@
         },
         {
           "pfad": "Abs. 5c Satz 1",
-          "von": 6106,
-          "bis": 6633,
+          "von": 6108,
+          "bis": 6635,
           "typ": "konditional",
           "junktor": null,
           "elemente": [
@@ -31837,7 +31853,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 5c Satz 1",
-              "von": 6106,
+              "von": 6108,
               "laenge": 56,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -31853,7 +31869,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 5c Satz 1",
-              "von": 6163,
+              "von": 6165,
               "laenge": 469,
               "konfidenz": 0.48,
               "stimmen": 0,
@@ -31867,8 +31883,8 @@
         },
         {
           "pfad": "Abs. 5c Satz 2",
-          "von": 6634,
-          "bis": 6678,
+          "von": 6636,
+          "bis": 6680,
           "typ": "aussage",
           "junktor": null,
           "elemente": [
@@ -31878,7 +31894,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 5c Satz 2",
-              "von": 6634,
+              "von": 6636,
               "laenge": 36,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -31894,7 +31910,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 5c Satz 2",
-              "von": 6671,
+              "von": 6673,
               "laenge": 6,
               "konfidenz": 0.45,
               "stimmen": 0,
@@ -31908,8 +31924,8 @@
         },
         {
           "pfad": "Abs. 6 Satz 1",
-          "von": 6679,
-          "bis": 7059,
+          "von": 6681,
+          "bis": 7061,
           "typ": "aussage",
           "junktor": null,
           "elemente": [
@@ -31919,7 +31935,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 6 Satz 1",
-              "von": 6679,
+              "von": 6681,
               "laenge": 24,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -31935,7 +31951,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 6 Satz 1",
-              "von": 6704,
+              "von": 6706,
               "laenge": 354,
               "konfidenz": 0.42,
               "stimmen": 0,
@@ -31949,8 +31965,8 @@
         },
         {
           "pfad": "Abs. 6 Satz 2",
-          "von": 7060,
-          "bis": 7268,
+          "von": 7062,
+          "bis": 7270,
           "typ": "konditional",
           "junktor": null,
           "elemente": [
@@ -31960,7 +31976,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 6 Satz 2",
-              "von": 7060,
+              "von": 7062,
               "laenge": 102,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -31976,7 +31992,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 6 Satz 2",
-              "von": 7167,
+              "von": 7169,
               "laenge": 100,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -31990,8 +32006,8 @@
         },
         {
           "pfad": "Abs. 6 Satz 3",
-          "von": 7269,
-          "bis": 7392,
+          "von": 7271,
+          "bis": 7394,
           "typ": "aussage",
           "junktor": null,
           "elemente": [
@@ -32002,17 +32018,17 @@
               "teile": [
                 {
                   "text": "kann die Umrechnung nach dem Tageskurs, der durch Bankmitteilung oder Kurszettel nachzuweisen ist",
-                  "von": 7283,
+                  "von": 7285,
                   "laenge": 97
                 },
                 {
                   "text": "gestatten",
-                  "von": 7382,
+                  "von": 7384,
                   "laenge": 9
                 }
               ],
               "pfad": "Abs. 6 Satz 3",
-              "von": 7283,
+              "von": 7285,
               "laenge": 97,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -32026,8 +32042,8 @@
         },
         {
           "pfad": "Abs. 6 Satz 4",
-          "von": 7393,
-          "bis": 7775,
+          "von": 7395,
+          "bis": 7777,
           "typ": "aussage",
           "junktor": null,
           "elemente": [
@@ -32037,7 +32053,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 6 Satz 4",
-              "von": 7393,
+              "von": 7395,
               "laenge": 381,
               "konfidenz": 0.48,
               "stimmen": 0,
@@ -32051,8 +32067,8 @@
         },
         {
           "pfad": "Abs. 6 Satz 5",
-          "von": 7776,
-          "bis": 8133,
+          "von": 7778,
+          "bis": 8135,
           "typ": "konditional",
           "junktor": null,
           "elemente": [
@@ -32062,7 +32078,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 6 Satz 5",
-              "von": 7776,
+              "von": 7778,
               "laenge": 80,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -32078,7 +32094,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 6 Satz 5",
-              "von": 7858,
+              "von": 7860,
               "laenge": 274,
               "konfidenz": 0.48,
               "stimmen": 0,
@@ -32092,8 +32108,8 @@
         },
         {
           "pfad": "Abs. 7 Satz 1",
-          "von": 8134,
-          "bis": 8197,
+          "von": 8136,
+          "bis": 8199,
           "typ": "konditional",
           "junktor": null,
           "elemente": [
@@ -32103,7 +32119,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 7 Satz 1",
-              "von": 8134,
+              "von": 8136,
               "laenge": 27,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -32191,7 +32207,7 @@
                 },
                 {
                   "n": "2.",
-                  "t": "sind die nach § 6a Abs. 4 Satz 2, nach § 14c sowie nach § 17 Abs. 1 Satz 6 geschuldeten Steuerbeträge … hinzuzurechnen",
+                  "t": "sind die nach § 6a Abs. 4 Satz 2, nach § 14c sowie nach § 17 Absatz 1 Satz 7 geschuldeten Steuerbeträge … hinzuzurechnen",
                   "pfad": "Abs. 1 Satz 4",
                   "konfidenz": 0.6,
                   "beleg": null,
@@ -32598,7 +32614,7 @@
               "sub": [
                 {
                   "n": "1.",
-                  "t": "vorbehaltlich des § 18 Absatz 9 Satz 3 die in den Besteuerungszeitraum fallenden",
+                  "t": "vorbehaltlich des § 18 Absatz 9 Satz 4 die in den Besteuerungszeitraum fallenden",
                   "pfad": "Abs. 2 Satz 1",
                   "konfidenz": 0.6,
                   "beleg": null,
@@ -33091,7 +33107,7 @@
       ],
       "rf": [
         "ist von der Summe der Umsätze nach § 1 Abs. 1 Nr. 1 und 5 auszugehen",
-        "sind die nach § 6a Abs. 4 Satz 2, nach § 14c sowie nach § 17 Abs. 1 Satz 6 geschuldeten Steuerbeträge",
+        "sind die nach § 6a Abs. 4 Satz 2, nach § 14c sowie nach § 17 Absatz 1 Satz 7 geschuldeten Steuerbeträge",
         "Macht ein nicht im Gemeinschaftsgebiet ansässiger Unternehmer von § 18 Abs. 4c Gebrauch, ist Besteuerungszeitraum das Kalendervierteljahr",
         "ist von der Summe der Umsätze nach § 3a Abs. 5 auszugehen",
         "Macht ein im übrigen Gemeinschaftsgebiet ansässiger Unternehmer (§ 13b Absatz 7 Satz 2) von § 18 Absatz 4e Gebrauch, ist Besteuerungszeitraum das Kalendervierteljahr",
@@ -33130,7 +33146,7 @@
         "Absatz 2 ist nicht anzuwenden",
         "Absatz 2 ist nicht anzuwenden",
         "Absatz 2 ist nicht anzuwenden",
-        "vorbehaltlich des § 18 Absatz 9 Satz 3 die in den Besteuerungszeitraum fallenden"
+        "vorbehaltlich des § 18 Absatz 9 Satz 4 die in den Besteuerungszeitraum fallenden"
       ],
       "definitionen": [
         "Besteuerungszeitraum"
@@ -33145,9 +33161,9 @@
       "laeufe": 0,
       "verfahren": "syntaxanalyse",
       "hinweis": "Rein syntaktisch erzeugt, ohne Modelllauf. Automatisch erzeugt und nicht redaktionell geprüft. Keine Rechtsberatung.",
-      "text_hash": "f3f9e51baca4a0e248a1d0032b873aa736dfb9ad8d61ccf2900dee25030af387",
+      "text_hash": "7d83f888e1bd63d831aff4f1046ac58df70481b348db6313d94dc8cc32977b17",
       "format": 5,
-      "aktualisiert": "2026-08-18T10:33:52.179Z"
+      "aktualisiert": "2026-12-31T12:20:32.724Z"
     },
     "17": {
       "typ": "gemischt",
@@ -45060,18 +45076,18 @@
         {
           "pfad": "Abs. 2 Nr. 1 Satz 6",
           "von": 2334,
-          "bis": 2531,
+          "bis": 2533,
           "typ": "konditional",
           "junktor": "oder",
           "elemente": [
             {
               "art": "tb",
-              "text": "Im Falle des § 17 Abs. 1 Satz 6",
+              "text": "Im Falle des § 17 Absatz 1 Satz 7",
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Nr. 1 Satz 6",
               "von": 2334,
-              "laenge": 31,
+              "laenge": 33,
               "konfidenz": 0.6,
               "stimmen": 0,
               "laeufe": 0,
@@ -45086,7 +45102,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Nr. 1 Satz 6",
-              "von": 2366,
+              "von": 2368,
               "laenge": 164,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -45100,8 +45116,8 @@
         },
         {
           "pfad": "Abs. 2 Nr. 2 Satz 1",
-          "von": 2535,
-          "bis": 2642,
+          "von": 2537,
+          "bis": 2644,
           "typ": "aussage",
           "junktor": "oder",
           "elemente": [
@@ -45111,7 +45127,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Nr. 2 Satz 1",
-              "von": 2535,
+              "von": 2537,
               "laenge": 58,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -45127,7 +45143,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Nr. 2 Satz 1",
-              "von": 2594,
+              "von": 2596,
               "laenge": 47,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -45141,16 +45157,16 @@
         },
         {
           "pfad": "Abs. 2 Nr. 2 Satz 2",
-          "von": 2643,
-          "bis": 2821,
+          "von": 2645,
+          "bis": 2823,
           "typ": "definition",
           "junktor": "oder",
           "elemente": []
         },
         {
           "pfad": "Abs. 2 Nr. 2 Satz 3",
-          "von": 2822,
-          "bis": 2856,
+          "von": 2824,
+          "bis": 2858,
           "typ": "verweisung",
           "junktor": "oder",
           "elemente": [
@@ -45160,7 +45176,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Nr. 2 Satz 3",
-              "von": 2822,
+              "von": 2824,
               "laenge": 15,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -45176,7 +45192,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Nr. 2 Satz 3",
-              "von": 2838,
+              "von": 2840,
               "laenge": 17,
               "konfidenz": 0.45,
               "stimmen": 0,
@@ -45190,8 +45206,8 @@
         },
         {
           "pfad": "Abs. 2 Nr. 3 Satz 1",
-          "von": 2860,
-          "bis": 2984,
+          "von": 2862,
+          "bis": 2986,
           "typ": "aussage",
           "katalog": true,
           "junktor": "oder",
@@ -45202,7 +45218,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Nr. 3 Satz 1",
-              "von": 2860,
+              "von": 2862,
               "laenge": 123,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -45216,8 +45232,8 @@
         },
         {
           "pfad": "Abs. 2 Nr. 3 Satz 2",
-          "von": 2985,
-          "bis": 3019,
+          "von": 2987,
+          "bis": 3021,
           "typ": "verweisung",
           "junktor": "oder",
           "elemente": [
@@ -45227,7 +45243,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Nr. 3 Satz 2",
-              "von": 2985,
+              "von": 2987,
               "laenge": 15,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -45243,7 +45259,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Nr. 3 Satz 2",
-              "von": 3001,
+              "von": 3003,
               "laenge": 17,
               "konfidenz": 0.45,
               "stimmen": 0,
@@ -45257,8 +45273,8 @@
         },
         {
           "pfad": "Abs. 2 Nr. 4",
-          "von": 3023,
-          "bis": 3165,
+          "von": 3025,
+          "bis": 3167,
           "typ": "aussage",
           "junktor": "oder",
           "elemente": [
@@ -45268,7 +45284,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Nr. 4",
-              "von": 3023,
+              "von": 3025,
               "laenge": 114,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -45284,7 +45300,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Nr. 4",
-              "von": 3138,
+              "von": 3140,
               "laenge": 26,
               "konfidenz": 0.45,
               "stimmen": 0,
@@ -45298,8 +45314,8 @@
         },
         {
           "pfad": "Abs. 2 Nr. 5",
-          "von": 3169,
-          "bis": 3542,
+          "von": 3171,
+          "bis": 3544,
           "typ": "konditional",
           "junktor": "oder",
           "elemente": [
@@ -45309,7 +45325,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Nr. 5",
-              "von": 3169,
+              "von": 3171,
               "laenge": 176,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -45326,17 +45342,17 @@
               "teile": [
                 {
                   "text": "gezahlten Entgelte und Teilentgelte",
-                  "von": 3346,
+                  "von": 3348,
                   "laenge": 35
                 },
                 {
                   "text": "sowie die auf die Entgelte und Teilentgelte entfallenden Steuerbeträge",
-                  "von": 3471,
+                  "von": 3473,
                   "laenge": 70
                 }
               ],
               "pfad": "Abs. 2 Nr. 5",
-              "von": 3346,
+              "von": 3348,
               "laenge": 35,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -45352,7 +45368,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Nr. 5",
-              "von": 3383,
+              "von": 3385,
               "laenge": 86,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -45366,8 +45382,8 @@
         },
         {
           "pfad": "Abs. 2 Nr. 6",
-          "von": 3546,
-          "bis": 3725,
+          "von": 3548,
+          "bis": 3727,
           "typ": "aussage",
           "katalog": true,
           "junktor": "oder",
@@ -45378,7 +45394,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Nr. 6",
-              "von": 3546,
+              "von": 3548,
               "laenge": 178,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -45392,8 +45408,8 @@
         },
         {
           "pfad": "Abs. 2 Nr. 7",
-          "von": 3729,
-          "bis": 3855,
+          "von": 3731,
+          "bis": 3857,
           "typ": "aussage",
           "katalog": true,
           "junktor": "oder",
@@ -45404,7 +45420,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Nr. 7",
-              "von": 3729,
+              "von": 3731,
               "laenge": 125,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -45418,8 +45434,8 @@
         },
         {
           "pfad": "Abs. 2 Nr. 8 Satz 1",
-          "von": 3859,
-          "bis": 3967,
+          "von": 3861,
+          "bis": 3969,
           "typ": "aussage",
           "katalog": true,
           "junktor": "oder",
@@ -45430,7 +45446,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Nr. 8 Satz 1",
-              "von": 3859,
+              "von": 3861,
               "laenge": 107,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -45444,8 +45460,8 @@
         },
         {
           "pfad": "Abs. 2 Nr. 8 Satz 2",
-          "von": 3968,
-          "bis": 4047,
+          "von": 3970,
+          "bis": 4049,
           "typ": "aussage",
           "junktor": "oder",
           "elemente": [
@@ -45456,17 +45472,17 @@
               "teile": [
                 {
                   "text": "hat die Angaben nach den Nummern 1 und 2 gesondert",
-                  "von": 3982,
+                  "von": 3984,
                   "laenge": 50
                 },
                 {
                   "text": "aufzuzeichnen",
-                  "von": 4033,
+                  "von": 4035,
                   "laenge": 13
                 }
               ],
               "pfad": "Abs. 2 Nr. 8 Satz 2",
-              "von": 3982,
+              "von": 3984,
               "laenge": 50,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -45480,8 +45496,8 @@
         },
         {
           "pfad": "Abs. 2 Nr. 9",
-          "von": 4051,
-          "bis": 4064,
+          "von": 4053,
+          "bis": 4066,
           "typ": "aussage",
           "katalog": true,
           "junktor": "oder",
@@ -45492,7 +45508,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Nr. 9",
-              "von": 4051,
+              "von": 4053,
               "laenge": 13,
               "konfidenz": 0.45,
               "stimmen": 0,
@@ -45506,8 +45522,8 @@
         },
         {
           "pfad": "Abs. 2 Nr. 10",
-          "von": 4069,
-          "bis": 4735,
+          "von": 4071,
+          "bis": 4737,
           "typ": "aussage",
           "katalog": true,
           "junktor": "oder",
@@ -45515,8 +45531,8 @@
         },
         {
           "pfad": "Abs. 3 Satz 1",
-          "von": 4736,
-          "bis": 4863,
+          "von": 4738,
+          "bis": 4865,
           "typ": "konditional",
           "junktor": null,
           "elemente": [
@@ -45526,7 +45542,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 3 Satz 1",
-              "von": 4789,
+              "von": 4791,
               "laenge": 9,
               "konfidenz": 0.45,
               "stimmen": 0,
@@ -45542,7 +45558,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 3 Satz 1",
-              "von": 4800,
+              "von": 4802,
               "laenge": 62,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -45556,8 +45572,8 @@
         },
         {
           "pfad": "Abs. 3 Satz 2",
-          "von": 4864,
-          "bis": 5120,
+          "von": 4866,
+          "bis": 5122,
           "typ": "konditional",
           "junktor": null,
           "elemente": [
@@ -45567,7 +45583,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 3 Satz 2",
-              "von": 4864,
+              "von": 4866,
               "laenge": 63,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -45583,7 +45599,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 3 Satz 2",
-              "von": 4932,
+              "von": 4934,
               "laenge": 187,
               "konfidenz": 0.54,
               "stimmen": 0,
@@ -45597,8 +45613,8 @@
         },
         {
           "pfad": "Abs. 3 Satz 3",
-          "von": 5121,
-          "bis": 5409,
+          "von": 5123,
+          "bis": 5411,
           "typ": "aussage",
           "junktor": null,
           "elemente": [
@@ -45608,7 +45624,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 3 Satz 3",
-              "von": 5121,
+              "von": 5123,
               "laenge": 8,
               "konfidenz": 0.45,
               "stimmen": 0,
@@ -45624,7 +45640,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 3 Satz 3",
-              "von": 5130,
+              "von": 5132,
               "laenge": 77,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -45640,7 +45656,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 3 Satz 3",
-              "von": 5209,
+              "von": 5211,
               "laenge": 117,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -45656,7 +45672,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 3 Satz 3",
-              "von": 5328,
+              "von": 5330,
               "laenge": 65,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -45670,8 +45686,8 @@
         },
         {
           "pfad": "Abs. 3 Satz 4",
-          "von": 5410,
-          "bis": 5541,
+          "von": 5412,
+          "bis": 5543,
           "typ": "verweisung",
           "junktor": null,
           "elemente": [
@@ -45681,7 +45697,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 3 Satz 4",
-              "von": 5531,
+              "von": 5533,
               "laenge": 9,
               "konfidenz": 0.45,
               "stimmen": 0,
@@ -45695,8 +45711,8 @@
         },
         {
           "pfad": "Abs. 4 Satz 1",
-          "von": 5542,
-          "bis": 5717,
+          "von": 5544,
+          "bis": 5719,
           "typ": "konditional",
           "junktor": null,
           "elemente": [
@@ -45706,7 +45722,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4 Satz 1",
-              "von": 5542,
+              "von": 5544,
               "laenge": 23,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -45723,17 +45739,17 @@
               "teile": [
                 {
                   "text": "hat der Unternehmer die Berechnungsgrundlagen für den Ausgleich",
-                  "von": 5566,
+                  "von": 5568,
                   "laenge": 63
                 },
                 {
                   "text": "aufzuzeichnen",
-                  "von": 5630,
+                  "von": 5632,
                   "laenge": 13
                 }
               ],
               "pfad": "Abs. 4 Satz 1",
-              "von": 5566,
+              "von": 5568,
               "laenge": 63,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -45747,8 +45763,8 @@
         },
         {
           "pfad": "Abs. 4a Satz 1",
-          "von": 5718,
-          "bis": 5860,
+          "von": 5720,
+          "bis": 5862,
           "typ": "konditional",
           "junktor": null,
           "elemente": [
@@ -45758,7 +45774,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4a Satz 1",
-              "von": 5718,
+              "von": 5720,
               "laenge": 107,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -45774,7 +45790,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4a Satz 1",
-              "von": 5827,
+              "von": 5829,
               "laenge": 27,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -45788,8 +45804,8 @@
         },
         {
           "pfad": "Abs. 4a Nr. 1",
-          "von": 5864,
-          "bis": 5942,
+          "von": 5866,
+          "bis": 5944,
           "typ": "aussage",
           "junktor": "oder",
           "elemente": [
@@ -45799,7 +45815,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4a Nr. 1",
-              "von": 5864,
+              "von": 5866,
               "laenge": 59,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -45815,7 +45831,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4a Nr. 1",
-              "von": 5924,
+              "von": 5926,
               "laenge": 17,
               "konfidenz": 0.45,
               "stimmen": 0,
@@ -45829,8 +45845,8 @@
         },
         {
           "pfad": "Abs. 4a Nr. 2",
-          "von": 5946,
-          "bis": 6174,
+          "von": 5948,
+          "bis": 6176,
           "typ": "aussage",
           "junktor": "oder",
           "elemente": [
@@ -45840,7 +45856,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4a Nr. 2",
-              "von": 5946,
+              "von": 5948,
               "laenge": 41,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -45856,7 +45872,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4a Nr. 2",
-              "von": 5988,
+              "von": 5990,
               "laenge": 181,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -45870,8 +45886,8 @@
         },
         {
           "pfad": "Abs. 4a Nr. 3",
-          "von": 6178,
-          "bis": 6369,
+          "von": 6180,
+          "bis": 6371,
           "typ": "aussage",
           "junktor": "oder",
           "elemente": [
@@ -45881,7 +45897,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4a Nr. 3",
-              "von": 6178,
+              "von": 6180,
               "laenge": 72,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -45897,7 +45913,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4a Nr. 3",
-              "von": 6251,
+              "von": 6253,
               "laenge": 117,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -45911,8 +45927,8 @@
         },
         {
           "pfad": "Abs. 4b Satz 1",
-          "von": 6370,
-          "bis": 6631,
+          "von": 6372,
+          "bis": 6633,
           "typ": "aussage",
           "junktor": null,
           "elemente": [
@@ -45922,7 +45938,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4b Satz 1",
-              "von": 6603,
+              "von": 6605,
               "laenge": 27,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -45936,8 +45952,8 @@
         },
         {
           "pfad": "Abs. 4c Satz 1",
-          "von": 6632,
-          "bis": 6645,
+          "von": 6634,
+          "bis": 6647,
           "typ": "aussage",
           "junktor": null,
           "elemente": [
@@ -45947,7 +45963,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4c Satz 1",
-              "von": 6632,
+              "von": 6634,
               "laenge": 13,
               "konfidenz": 0.45,
               "stimmen": 0,
@@ -45961,8 +45977,8 @@
         },
         {
           "pfad": "Abs. 4d Satz 1",
-          "von": 6646,
-          "bis": 6781,
+          "von": 6648,
+          "bis": 6783,
           "typ": "konditional",
           "junktor": null,
           "elemente": [
@@ -45972,7 +45988,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4d Satz 1",
-              "von": 6646,
+              "von": 6648,
               "laenge": 131,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -45986,8 +46002,8 @@
         },
         {
           "pfad": "Abs. 4d Nr. 1",
-          "von": 6785,
-          "bis": 6942,
+          "von": 6787,
+          "bis": 6944,
           "typ": "aussage",
           "katalog": true,
           "junktor": "oder",
@@ -45998,7 +46014,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4d Nr. 1",
-              "von": 6785,
+              "von": 6787,
               "laenge": 156,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -46012,8 +46028,8 @@
         },
         {
           "pfad": "Abs. 4d Nr. 2 Satz 1",
-          "von": 6946,
-          "bis": 7170,
+          "von": 6948,
+          "bis": 7172,
           "typ": "aussage",
           "katalog": true,
           "junktor": "oder",
@@ -46024,7 +46040,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4d Nr. 2 Satz 1",
-              "von": 6946,
+              "von": 6948,
               "laenge": 223,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -46038,8 +46054,8 @@
         },
         {
           "pfad": "Abs. 4d Nr. 2 Satz 2",
-          "von": 7171,
-          "bis": 7344,
+          "von": 7173,
+          "bis": 7346,
           "typ": "konditional",
           "junktor": "oder",
           "elemente": [
@@ -46049,7 +46065,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4d Nr. 2 Satz 2",
-              "von": 7171,
+              "von": 7173,
               "laenge": 99,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -46065,7 +46081,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4d Nr. 2 Satz 2",
-              "von": 7272,
+              "von": 7274,
               "laenge": 71,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -46079,8 +46095,8 @@
         },
         {
           "pfad": "Abs. 4d Satz 2",
-          "von": 7345,
-          "bis": 7424,
+          "von": 7347,
+          "bis": 7426,
           "typ": "verweisung",
           "junktor": null,
           "elemente": [
@@ -46090,7 +46106,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4d Satz 2",
-              "von": 7352,
+              "von": 7354,
               "laenge": 71,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -46104,8 +46120,8 @@
         },
         {
           "pfad": "Abs. 4d Satz 3",
-          "von": 7425,
-          "bis": 7566,
+          "von": 7427,
+          "bis": 7568,
           "typ": "aussage",
           "junktor": null,
           "elemente": [
@@ -46115,7 +46131,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4d Satz 3",
-              "von": 7425,
+              "von": 7427,
               "laenge": 38,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -46131,7 +46147,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4d Satz 3",
-              "von": 7464,
+              "von": 7466,
               "laenge": 101,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -46145,8 +46161,8 @@
         },
         {
           "pfad": "Abs. 4e Satz 1",
-          "von": 7567,
-          "bis": 7702,
+          "von": 7569,
+          "bis": 7704,
           "typ": "aussage",
           "junktor": null,
           "elemente": [
@@ -46156,7 +46172,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4e Satz 1",
-              "von": 7567,
+              "von": 7569,
               "laenge": 66,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -46173,17 +46189,17 @@
               "teile": [
                 {
                   "text": "leistet, hat Aufzeichnungen über die entrichteten Beträge",
-                  "von": 7634,
+                  "von": 7636,
                   "laenge": 57
                 },
                 {
                   "text": "zu führen",
-                  "von": 7692,
+                  "von": 7694,
                   "laenge": 9
                 }
               ],
               "pfad": "Abs. 4e Satz 1",
-              "von": 7634,
+              "von": 7636,
               "laenge": 57,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -46197,8 +46213,8 @@
         },
         {
           "pfad": "Abs. 4e Satz 2",
-          "von": 7703,
-          "bis": 7802,
+          "von": 7705,
+          "bis": 7804,
           "typ": "definition",
           "junktor": null,
           "elemente": [
@@ -46208,7 +46224,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4e Satz 2",
-              "von": 7714,
+              "von": 7716,
               "laenge": 87,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -46222,8 +46238,8 @@
         },
         {
           "pfad": "Abs. 4f Satz 1",
-          "von": 7803,
-          "bis": 8048,
+          "von": 7805,
+          "bis": 8050,
           "typ": "verweisung",
           "junktor": null,
           "elemente": [
@@ -46233,7 +46249,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4f Satz 1",
-              "von": 7803,
+              "von": 7805,
               "laenge": 165,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -46250,17 +46266,17 @@
               "teile": [
                 {
                   "text": "hat über diese Beförderung oder Versendung gesondert Aufzeichnungen",
-                  "von": 7970,
+                  "von": 7972,
                   "laenge": 67
                 },
                 {
                   "text": "zu führen",
-                  "von": 8038,
+                  "von": 8040,
                   "laenge": 9
                 }
               ],
               "pfad": "Abs. 4f Satz 1",
-              "von": 7970,
+              "von": 7972,
               "laenge": 67,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -46274,8 +46290,8 @@
         },
         {
           "pfad": "Abs. 4f Satz 2",
-          "von": 8049,
-          "bis": 8104,
+          "von": 8051,
+          "bis": 8106,
           "typ": "aussage",
           "junktor": null,
           "elemente": [
@@ -46285,7 +46301,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4f Satz 2",
-              "von": 8070,
+              "von": 8072,
               "laenge": 33,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -46299,8 +46315,8 @@
         },
         {
           "pfad": "Abs. 4f Nr. 1",
-          "von": 8108,
-          "bis": 8236,
+          "von": 8110,
+          "bis": 8238,
           "typ": "aussage",
           "katalog": true,
           "junktor": "oder",
@@ -46311,7 +46327,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4f Nr. 1",
-              "von": 8108,
+              "von": 8110,
               "laenge": 127,
               "konfidenz": 0.54,
               "stimmen": 0,
@@ -46325,8 +46341,8 @@
         },
         {
           "pfad": "Abs. 4f Nr. 2",
-          "von": 8240,
-          "bis": 8265,
+          "von": 8242,
+          "bis": 8267,
           "typ": "aussage",
           "katalog": true,
           "junktor": "oder",
@@ -46337,7 +46353,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4f Nr. 2",
-              "von": 8240,
+              "von": 8242,
               "laenge": 24,
               "konfidenz": 0.45,
               "stimmen": 0,
@@ -46351,8 +46367,8 @@
         },
         {
           "pfad": "Abs. 4f Nr. 3",
-          "von": 8269,
-          "bis": 8298,
+          "von": 8271,
+          "bis": 8300,
           "typ": "aussage",
           "katalog": true,
           "junktor": "oder",
@@ -46363,7 +46379,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4f Nr. 3",
-              "von": 8269,
+              "von": 8271,
               "laenge": 28,
               "konfidenz": 0.45,
               "stimmen": 0,
@@ -46377,8 +46393,8 @@
         },
         {
           "pfad": "Abs. 4f Nr. 4",
-          "von": 8302,
-          "bis": 8378,
+          "von": 8304,
+          "bis": 8380,
           "typ": "aussage",
           "katalog": true,
           "junktor": "oder",
@@ -46389,7 +46405,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4f Nr. 4",
-              "von": 8302,
+              "von": 8304,
               "laenge": 75,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -46403,8 +46419,8 @@
         },
         {
           "pfad": "Abs. 4f Nr. 5",
-          "von": 8382,
-          "bis": 8499,
+          "von": 8384,
+          "bis": 8501,
           "typ": "aussage",
           "junktor": "oder",
           "elemente": [
@@ -46414,7 +46430,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4f Nr. 5",
-              "von": 8382,
+              "von": 8384,
               "laenge": 70,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -46430,7 +46446,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4f Nr. 5",
-              "von": 8453,
+              "von": 8455,
               "laenge": 45,
               "konfidenz": 0.45,
               "stimmen": 0,
@@ -46444,8 +46460,8 @@
         },
         {
           "pfad": "Abs. 4f Nr. 6",
-          "von": 8503,
-          "bis": 8674,
+          "von": 8505,
+          "bis": 8676,
           "typ": "aussage",
           "katalog": true,
           "junktor": "oder",
@@ -46456,7 +46472,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4f Nr. 6",
-              "von": 8503,
+              "von": 8505,
               "laenge": 170,
               "konfidenz": 0.54,
               "stimmen": 0,
@@ -46470,8 +46486,8 @@
         },
         {
           "pfad": "Abs. 4f Nr. 7",
-          "von": 8678,
-          "bis": 8756,
+          "von": 8680,
+          "bis": 8758,
           "typ": "aussage",
           "katalog": true,
           "junktor": "oder",
@@ -46482,7 +46498,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4f Nr. 7",
-              "von": 8678,
+              "von": 8680,
               "laenge": 77,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -46496,8 +46512,8 @@
         },
         {
           "pfad": "Abs. 4f Nr. 8",
-          "von": 8760,
-          "bis": 8829,
+          "von": 8762,
+          "bis": 8831,
           "typ": "aussage",
           "katalog": true,
           "junktor": "oder",
@@ -46508,7 +46524,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4f Nr. 8",
-              "von": 8760,
+              "von": 8762,
               "laenge": 68,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -46522,8 +46538,8 @@
         },
         {
           "pfad": "Abs. 4f Nr. 9",
-          "von": 8833,
-          "bis": 9015,
+          "von": 8835,
+          "bis": 9017,
           "typ": "aussage",
           "katalog": true,
           "junktor": "oder",
@@ -46534,7 +46550,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4f Nr. 9",
-              "von": 8833,
+              "von": 8835,
               "laenge": 181,
               "konfidenz": 0.54,
               "stimmen": 0,
@@ -46548,8 +46564,8 @@
         },
         {
           "pfad": "Abs. 4f Nr. 10",
-          "von": 9020,
-          "bis": 9069,
+          "von": 9022,
+          "bis": 9071,
           "typ": "aussage",
           "katalog": true,
           "junktor": "oder",
@@ -46560,7 +46576,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4f Nr. 10",
-              "von": 9020,
+              "von": 9022,
               "laenge": 48,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -46574,8 +46590,8 @@
         },
         {
           "pfad": "Abs. 4f Nr. 11",
-          "von": 9074,
-          "bis": 9194,
+          "von": 9076,
+          "bis": 9196,
           "typ": "aussage",
           "katalog": true,
           "junktor": "oder",
@@ -46586,7 +46602,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4f Nr. 11",
-              "von": 9074,
+              "von": 9076,
               "laenge": 119,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -46600,8 +46616,8 @@
         },
         {
           "pfad": "Abs. 4f Nr. 12",
-          "von": 9199,
-          "bis": 9299,
+          "von": 9201,
+          "bis": 9301,
           "typ": "aussage",
           "junktor": "oder",
           "elemente": [
@@ -46611,7 +46627,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4f Nr. 12",
-              "von": 9199,
+              "von": 9201,
               "laenge": 53,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -46627,7 +46643,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4f Nr. 12",
-              "von": 9253,
+              "von": 9255,
               "laenge": 45,
               "konfidenz": 0.45,
               "stimmen": 0,
@@ -46641,8 +46657,8 @@
         },
         {
           "pfad": "Abs. 4f Nr. 13",
-          "von": 9304,
-          "bis": 9487,
+          "von": 9306,
+          "bis": 9489,
           "typ": "gleichstellung",
           "junktor": "oder",
           "elemente": [
@@ -46652,7 +46668,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4f Nr. 13",
-              "von": 9304,
+              "von": 9306,
               "laenge": 143,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -46668,7 +46684,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4f Nr. 13",
-              "von": 9448,
+              "von": 9450,
               "laenge": 38,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -46682,8 +46698,8 @@
         },
         {
           "pfad": "Abs. 4f Nr. 14",
-          "von": 9492,
-          "bis": 9663,
+          "von": 9494,
+          "bis": 9665,
           "typ": "aussage",
           "junktor": "oder",
           "elemente": [
@@ -46693,7 +46709,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4f Nr. 14",
-              "von": 9492,
+              "von": 9494,
               "laenge": 83,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -46709,7 +46725,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4f Nr. 14",
-              "von": 9576,
+              "von": 9578,
               "laenge": 86,
               "konfidenz": 0.54,
               "stimmen": 0,
@@ -46723,8 +46739,8 @@
         },
         {
           "pfad": "Abs. 4g Satz 1",
-          "von": 9664,
-          "bis": 9808,
+          "von": 9666,
+          "bis": 9810,
           "typ": "verweisung",
           "junktor": null,
           "elemente": [
@@ -46734,7 +46750,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4g Satz 1",
-              "von": 9664,
+              "von": 9666,
               "laenge": 60,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -46751,17 +46767,17 @@
               "teile": [
                 {
                   "text": "geliefert werden soll, hat über diese Lieferung gesondert Aufzeichnungen",
-                  "von": 9725,
+                  "von": 9727,
                   "laenge": 72
                 },
                 {
                   "text": "zu führen",
-                  "von": 9798,
+                  "von": 9800,
                   "laenge": 9
                 }
               ],
               "pfad": "Abs. 4g Satz 1",
-              "von": 9725,
+              "von": 9727,
               "laenge": 72,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -46775,8 +46791,8 @@
         },
         {
           "pfad": "Abs. 4g Satz 2",
-          "von": 9809,
-          "bis": 9864,
+          "von": 9811,
+          "bis": 9866,
           "typ": "aussage",
           "junktor": null,
           "elemente": [
@@ -46786,7 +46802,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4g Satz 2",
-              "von": 9830,
+              "von": 9832,
               "laenge": 33,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -46800,8 +46816,8 @@
         },
         {
           "pfad": "Abs. 4g Nr. 1",
-          "von": 9868,
-          "bis": 9974,
+          "von": 9870,
+          "bis": 9976,
           "typ": "aussage",
           "junktor": "oder",
           "elemente": [
@@ -46811,7 +46827,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4g Nr. 1",
-              "von": 9868,
+              "von": 9870,
               "laenge": 59,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -46827,7 +46843,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4g Nr. 1",
-              "von": 9928,
+              "von": 9930,
               "laenge": 45,
               "konfidenz": 0.45,
               "stimmen": 0,
@@ -46841,8 +46857,8 @@
         },
         {
           "pfad": "Abs. 4g Nr. 2",
-          "von": 9978,
-          "bis": 10129,
+          "von": 9980,
+          "bis": 10131,
           "typ": "aussage",
           "junktor": "oder",
           "elemente": [
@@ -46852,7 +46868,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4g Nr. 2",
-              "von": 9978,
+              "von": 9980,
               "laenge": 127,
               "konfidenz": 0.54,
               "stimmen": 0,
@@ -46868,7 +46884,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4g Nr. 2",
-              "von": 10106,
+              "von": 10108,
               "laenge": 22,
               "konfidenz": 0.45,
               "stimmen": 0,
@@ -46882,8 +46898,8 @@
         },
         {
           "pfad": "Abs. 4g Nr. 3",
-          "von": 10133,
-          "bis": 10321,
+          "von": 10135,
+          "bis": 10323,
           "typ": "aussage",
           "junktor": "oder",
           "elemente": [
@@ -46893,7 +46909,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4g Nr. 3",
-              "von": 10133,
+              "von": 10135,
               "laenge": 136,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -46909,7 +46925,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4g Nr. 3",
-              "von": 10270,
+              "von": 10272,
               "laenge": 50,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -46923,8 +46939,8 @@
         },
         {
           "pfad": "Abs. 4g Nr. 4",
-          "von": 10325,
-          "bis": 10449,
+          "von": 10327,
+          "bis": 10451,
           "typ": "aussage",
           "katalog": true,
           "junktor": "oder",
@@ -46935,7 +46951,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4g Nr. 4",
-              "von": 10325,
+              "von": 10327,
               "laenge": 123,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -46949,8 +46965,8 @@
         },
         {
           "pfad": "Abs. 4g Nr. 5",
-          "von": 10453,
-          "bis": 10533,
+          "von": 10455,
+          "bis": 10535,
           "typ": "aussage",
           "katalog": true,
           "junktor": "oder",
@@ -46961,7 +46977,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4g Nr. 5",
-              "von": 10453,
+              "von": 10455,
               "laenge": 79,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -46975,8 +46991,8 @@
         },
         {
           "pfad": "Abs. 4g Nr. 6",
-          "von": 10537,
-          "bis": 10690,
+          "von": 10539,
+          "bis": 10692,
           "typ": "aussage",
           "katalog": true,
           "junktor": "oder",
@@ -46987,7 +47003,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4g Nr. 6",
-              "von": 10537,
+              "von": 10539,
               "laenge": 152,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -47001,8 +47017,8 @@
         },
         {
           "pfad": "Abs. 4g Nr. 7",
-          "von": 10694,
-          "bis": 10994,
+          "von": 10696,
+          "bis": 10996,
           "typ": "aussage",
           "junktor": "oder",
           "elemente": [
@@ -47012,7 +47028,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4g Nr. 7",
-              "von": 10694,
+              "von": 10696,
               "laenge": 68,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -47028,7 +47044,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4g Nr. 7",
-              "von": 10763,
+              "von": 10765,
               "laenge": 230,
               "konfidenz": 0.42,
               "stimmen": 0,
@@ -47042,8 +47058,8 @@
         },
         {
           "pfad": "Abs. 4g Satz 3",
-          "von": 10995,
-          "bis": 11293,
+          "von": 10997,
+          "bis": 11295,
           "typ": "konditional",
           "junktor": null,
           "elemente": [
@@ -47053,7 +47069,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4g Satz 3",
-              "von": 10995,
+              "von": 10997,
               "laenge": 27,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -47069,7 +47085,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4g Satz 3",
-              "von": 11024,
+              "von": 11026,
               "laenge": 57,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -47085,7 +47101,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4g Satz 3",
-              "von": 11082,
+              "von": 11084,
               "laenge": 210,
               "konfidenz": 0.48,
               "stimmen": 0,
@@ -47099,8 +47115,8 @@
         },
         {
           "pfad": "Abs. 5 Satz 1",
-          "von": 11294,
-          "bis": 11586,
+          "von": 11296,
+          "bis": 11588,
           "typ": "aussage",
           "junktor": null,
           "elemente": [
@@ -47110,7 +47126,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 5 Satz 1",
-              "von": 11294,
+              "von": 11296,
               "laenge": 222,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -47127,17 +47143,17 @@
               "teile": [
                 {
                   "text": "hat ein Steuerheft nach amtlich vorgeschriebenem Vordruck",
-                  "von": 11518,
+                  "von": 11520,
                   "laenge": 57
                 },
                 {
                   "text": "zu führen",
-                  "von": 11576,
+                  "von": 11578,
                   "laenge": 9
                 }
               ],
               "pfad": "Abs. 5 Satz 1",
-              "von": 11518,
+              "von": 11520,
               "laenge": 57,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -47151,8 +47167,8 @@
         },
         {
           "pfad": "Abs. 6 Satz 1",
-          "von": 11587,
-          "bis": 11680,
+          "von": 11589,
+          "bis": 11682,
           "typ": "aussage",
           "junktor": null,
           "elemente": [
@@ -47162,7 +47178,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 6 Satz 1",
-              "von": 11622,
+              "von": 11624,
               "laenge": 58,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -47176,8 +47192,8 @@
         },
         {
           "pfad": "Abs. 6 Nr. 1",
-          "von": 11684,
-          "bis": 11870,
+          "von": 11686,
+          "bis": 11872,
           "typ": "aussage",
           "junktor": "oder",
           "elemente": [
@@ -47187,7 +47203,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 6 Nr. 1",
-              "von": 11684,
+              "von": 11686,
               "laenge": 79,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -47203,7 +47219,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 6 Nr. 1",
-              "von": 11764,
+              "von": 11766,
               "laenge": 99,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -47217,8 +47233,8 @@
         },
         {
           "pfad": "Abs. 6 Nr. 2",
-          "von": 11874,
-          "bis": 12067,
+          "von": 11876,
+          "bis": 12069,
           "typ": "konditional",
           "junktor": "oder",
           "elemente": [
@@ -47228,7 +47244,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 6 Nr. 2",
-              "von": 11874,
+              "von": 11876,
               "laenge": 67,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -47245,17 +47261,17 @@
               "teile": [
                 {
                   "text": "befreien",
-                  "von": 11942,
+                  "von": 11944,
                   "laenge": 8
                 },
                 {
                   "text": "und diese Befreiung an Auflagen knüpfen",
-                  "von": 12027,
+                  "von": 12029,
                   "laenge": 39
                 }
               ],
               "pfad": "Abs. 6 Nr. 2",
-              "von": 11942,
+              "von": 11944,
               "laenge": 8,
               "konfidenz": 0.45,
               "stimmen": 0,
@@ -47271,7 +47287,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 6 Nr. 2",
-              "von": 11952,
+              "von": 11954,
               "laenge": 73,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -47448,7 +47464,7 @@
                 },
                 {
                   "n": "7.",
-                  "t": "Im Falle des § 17 Abs. 1 Satz 6",
+                  "t": "Im Falle des § 17 Absatz 1 Satz 7",
                   "pfad": "Abs. 2 Nr. 1 Satz 6",
                   "konfidenz": 0.6,
                   "beleg": null,
@@ -48527,7 +48543,7 @@
         "wenn Lieferungen im Sinne des § 3 Abs. 1b, sonstige Leistungen im Sinne des § 3 Abs. 9a sowie des § 10 Abs. 5 ausgeführt werden",
         "welche Umsätze der Unternehmer nach § 9 als steuerpflichtig behandelt",
         "Bei der Berechnung der Steuer nach vereinnahmten Entgelten (§ 20)",
-        "Im Falle des § 17 Abs. 1 Satz 6",
+        "Im Falle des § 17 Absatz 1 Satz 7",
         "die vereinnahmten Entgelte und Teilentgelte für noch nicht",
         "Nummer 1 Satz 4",
         "Nummer 1 Satz 2",
@@ -48652,9 +48668,9 @@
       "laeufe": 0,
       "verfahren": "syntaxanalyse",
       "hinweis": "Rein syntaktisch erzeugt, ohne Modelllauf. Automatisch erzeugt und nicht redaktionell geprüft. Keine Rechtsberatung.",
-      "text_hash": "b097121f77f48697e9972d65a42e9d0cd7921ab36e55b91c4e8158c74c941c84",
+      "text_hash": "1dcae3486ce609dfc6aa0fe01b447604ceb6b21b426dd2980083cc1c7b514562",
       "format": 5,
-      "aktualisiert": "2026-08-18T10:33:52.296Z"
+      "aktualisiert": "2026-12-31T12:20:32.746Z"
     },
     "23": {
       "typ": "gemischt",
@@ -105911,32 +105927,33 @@
         {
           "pfad": "Abs. 2 Nr. 4",
           "von": 853,
-          "bis": 954,
+          "bis": 866,
           "typ": "aussage",
+          "katalog": true,
           "junktor": "oder",
           "elemente": [
             {
-              "art": "rf",
-              "text": "entgegen § 18 Abs. 12 Satz 3 die dort bezeichnete Bescheinigung nicht oder nicht rechtzeitig vorlegt",
+              "art": "tb",
+              "text": "(weggefallen)",
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Nr. 4",
               "von": 853,
-              "laenge": 100,
-              "konfidenz": 0.6,
+              "laenge": 13,
+              "konfidenz": 0.45,
               "stimmen": 0,
               "laeufe": 0,
               "syntax": true,
               "gegenprobe": null,
               "beleg": null,
-              "grund": "Vorfeld ist Normgegenstand, kein Tatbestandsmerkmal"
+              "grund": "Aufzählungsglied Nr. 4 — Merkmalsvariante des Einleitungssatzes"
             }
           ]
         },
         {
           "pfad": "Abs. 2 Nr. 5",
-          "von": 958,
-          "bis": 1246,
+          "von": 870,
+          "bis": 1158,
           "typ": "aussage",
           "junktor": "oder",
           "elemente": [
@@ -105946,7 +105963,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Nr. 5",
-              "von": 958,
+              "von": 870,
               "laenge": 287,
               "konfidenz": 0.48,
               "stimmen": 0,
@@ -105960,8 +105977,8 @@
         },
         {
           "pfad": "Abs. 2 Nr. 6",
-          "von": 1250,
-          "bis": 1378,
+          "von": 1162,
+          "bis": 1290,
           "typ": "konditional",
           "junktor": "oder",
           "elemente": [
@@ -105971,7 +105988,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Nr. 6",
-              "von": 1250,
+              "von": 1162,
               "laenge": 33,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -105987,7 +106004,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Nr. 6",
-              "von": 1284,
+              "von": 1196,
               "laenge": 14,
               "konfidenz": 0.45,
               "stimmen": 0,
@@ -106003,7 +106020,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Nr. 6",
-              "von": 1300,
+              "von": 1212,
               "laenge": 77,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -106017,8 +106034,8 @@
         },
         {
           "pfad": "Abs. 2 Nr. 7",
-          "von": 1382,
-          "bis": 1493,
+          "von": 1294,
+          "bis": 1405,
           "typ": "aussage",
           "junktor": "oder",
           "elemente": [
@@ -106028,7 +106045,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Nr. 7",
-              "von": 1382,
+              "von": 1294,
               "laenge": 110,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -106042,8 +106059,8 @@
         },
         {
           "pfad": "Abs. 2 Nr. 8",
-          "von": 1497,
-          "bis": 1620,
+          "von": 1409,
+          "bis": 1532,
           "typ": "aussage",
           "junktor": "oder",
           "elemente": [
@@ -106053,7 +106070,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Nr. 8",
-              "von": 1497,
+              "von": 1409,
               "laenge": 122,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -106067,8 +106084,8 @@
         },
         {
           "pfad": "Abs. 2 Nr. 9",
-          "von": 1624,
-          "bis": 1753,
+          "von": 1536,
+          "bis": 1665,
           "typ": "aussage",
           "junktor": "oder",
           "elemente": [
@@ -106078,7 +106095,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Nr. 9",
-              "von": 1624,
+              "von": 1536,
               "laenge": 124,
               "konfidenz": 0.54,
               "stimmen": 0,
@@ -106092,8 +106109,8 @@
         },
         {
           "pfad": "Abs. 2 Nr. 10",
-          "von": 1758,
-          "bis": 1858,
+          "von": 1670,
+          "bis": 1770,
           "typ": "aussage",
           "junktor": "oder",
           "elemente": [
@@ -106103,7 +106120,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Nr. 10",
-              "von": 1758,
+              "von": 1670,
               "laenge": 99,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -106117,8 +106134,8 @@
         },
         {
           "pfad": "Abs. 3 Satz 1",
-          "von": 1859,
-          "bis": 2137,
+          "von": 1771,
+          "bis": 2049,
           "typ": "aussage",
           "junktor": null,
           "elemente": [
@@ -106128,7 +106145,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 3 Satz 1",
-              "von": 1882,
+              "von": 1794,
               "laenge": 254,
               "konfidenz": 0.48,
               "stimmen": 0,
@@ -106142,8 +106159,8 @@
         },
         {
           "pfad": "Abs. 4 Satz 1",
-          "von": 2138,
-          "bis": 2323,
+          "von": 2050,
+          "bis": 2235,
           "typ": "aussage",
           "junktor": null,
           "elemente": [
@@ -106153,7 +106170,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4 Satz 1",
-              "von": 2138,
+              "von": 2050,
               "laenge": 93,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -106169,7 +106186,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4 Satz 1",
-              "von": 2232,
+              "von": 2144,
               "laenge": 90,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -106226,6 +106243,14 @@
                 },
                 {
                   "n": "2.",
+                  "t": "(weggefallen)",
+                  "pfad": "Abs. 2 Nr. 4",
+                  "konfidenz": 0.45,
+                  "beleg": null,
+                  "mehrteilig": false
+                },
+                {
+                  "n": "3.",
                   "t": "einer Rechtsverordnung nach § 18c",
                   "pfad": "Abs. 2 Nr. 6",
                   "konfidenz": 0.6,
@@ -106233,7 +106258,7 @@
                   "mehrteilig": false
                 },
                 {
-                  "n": "3.",
+                  "n": "4.",
                   "t": "soweit sie für einen bestimmten Tatbestand auf die Bußgeldvorschrift verweist",
                   "pfad": "Abs. 2 Nr. 6",
                   "konfidenz": 0.6,
@@ -106281,14 +106306,6 @@
                 },
                 {
                   "n": "5.",
-                  "t": "entgegen § 18 Abs. 12 Satz 3 die dort bezeichnete Bescheinigung nicht oder nicht rechtzeitig vorlegt",
-                  "pfad": "Abs. 2 Nr. 4",
-                  "konfidenz": 0.6,
-                  "beleg": null,
-                  "mehrteilig": false
-                },
-                {
-                  "n": "6.",
                   "t": "entgegen § 18a Absatz 1 bis 3 in Verbindung mit Absatz 7 Satz 1, Absatz 8 oder Absatz 9 eine Zusammenfassende Meldung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig abgibt oder entgegen § 18a Absatz 10 eine Zusammenfassende Meldung nicht oder nicht rechtzeitig berichtigt",
                   "pfad": "Abs. 2 Nr. 5",
                   "konfidenz": 0.48,
@@ -106296,7 +106313,7 @@
                   "mehrteilig": false
                 },
                 {
-                  "n": "7.",
+                  "n": "6.",
                   "t": "zuwiderhandelt",
                   "pfad": "Abs. 2 Nr. 6",
                   "konfidenz": 0.45,
@@ -106304,7 +106321,7 @@
                   "mehrteilig": false
                 },
                 {
-                  "n": "8.",
+                  "n": "7.",
                   "t": "entgegen § 18d Satz 3 die dort bezeichneten Unterlagen nicht, nicht vollständig oder nicht rechtzeitig vorlegt",
                   "pfad": "Abs. 2 Nr. 7",
                   "konfidenz": 0.6,
@@ -106312,7 +106329,7 @@
                   "mehrteilig": false
                 },
                 {
-                  "n": "9.",
+                  "n": "8.",
                   "t": "entgegen § 22g Absatz 4 Satz 1 eine Information nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig übermittelt",
                   "pfad": "Abs. 2 Nr. 8",
                   "konfidenz": 0.6,
@@ -106320,7 +106337,7 @@
                   "mehrteilig": false
                 },
                 {
-                  "n": "10.",
+                  "n": "9.",
                   "t": "entgegen § 22g Absatz 5 eine Angabe nicht oder nicht rechtzeitig berichtigt und nicht oder nicht rechtzeitig vervollständigt",
                   "pfad": "Abs. 2 Nr. 9",
                   "konfidenz": 0.54,
@@ -106328,7 +106345,7 @@
                   "mehrteilig": false
                 },
                 {
-                  "n": "11.",
+                  "n": "10.",
                   "t": "entgegen § 22g Absatz 6 eine Aufzeichnung nicht oder nicht mindestens drei Kalenderjahre aufbewahrt",
                   "pfad": "Abs. 2 Nr. 10",
                   "konfidenz": 0.6,
@@ -106402,6 +106419,7 @@
       ],
       "tb": [
         "handelt, wer vorsätzlich oder leichtfertig",
+        "(weggefallen)",
         "einer Rechtsverordnung nach § 18c",
         "soweit sie für einen bestimmten Tatbestand auf die Bußgeldvorschrift verweist",
         "Verwaltungsbehörde im Sinne des § 36 Absatz 1 Nummer 1 des Gesetzes über Ordnungswidrigkeiten"
@@ -106412,7 +106430,6 @@
         "entgegen § 14 Absatz 2 Satz 2 eine Rechnung nicht oder nicht rechtzeitig ausstellt",
         "entgegen § 14b Abs. 1 Satz 1, auch in Verbindung mit Satz 4, ein dort bezeichnetes Doppel oder eine dort bezeichnete Rechnung nicht oder nicht mindestens acht Jahre aufbewahrt",
         "entgegen § 14b Abs. 1 Satz 5 eine dort bezeichnete Rechnung, einen Zahlungsbeleg oder eine andere beweiskräftige Unterlage nicht oder nicht mindestens zwei Jahre aufbewahrt",
-        "entgegen § 18 Abs. 12 Satz 3 die dort bezeichnete Bescheinigung nicht oder nicht rechtzeitig vorlegt",
         "entgegen § 18a Absatz 1 bis 3 in Verbindung mit Absatz 7 Satz 1, Absatz 8 oder Absatz 9 eine Zusammenfassende Meldung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig abgibt oder entgegen § 18a Absatz 10 eine Zusammenfassende Meldung nicht oder nicht rechtzeitig berichtigt",
         "zuwiderhandelt",
         "entgegen § 18d Satz 3 die dort bezeichneten Unterlagen nicht, nicht vollständig oder nicht rechtzeitig vorlegt",
@@ -106426,7 +106443,7 @@
       "definitionen": [],
       "status": "syntaktisch",
       "markierbar": true,
-      "konfidenz": 0.558,
+      "konfidenz": 0.55,
       "belegquote": 0,
       "belege": [],
       "strittig": false,
@@ -106434,9 +106451,9 @@
       "laeufe": 0,
       "verfahren": "syntaxanalyse",
       "hinweis": "Rein syntaktisch erzeugt, ohne Modelllauf. Automatisch erzeugt und nicht redaktionell geprüft. Keine Rechtsberatung.",
-      "text_hash": "310a7a428e5393d25a0050e6391e9688e6ba3b936e8e2cf5a9695402896b4f37",
+      "text_hash": "789db5c3ce70c161e8f9231861397356ed3df799e6de18a6a9c4e9aaf17acf0b",
       "format": 5,
-      "aktualisiert": "2026-08-18T10:33:52.371Z"
+      "aktualisiert": "2026-12-31T12:20:32.755Z"
     },
     "26b": {
       "typ": "gemischt",

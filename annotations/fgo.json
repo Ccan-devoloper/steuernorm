@@ -8,7 +8,7 @@
     "nur-syntax"
   ],
   "laeufe": 0,
-  "aktualisiert": "2026-12-30T12:47:21.893Z",
+  "aktualisiert": "2026-12-31T12:20:32.927Z",
   "quelle": "https://www.gesetze-im-internet.de/fgo/",
   "stand": [
     {
@@ -17,7 +17,11 @@
     },
     {
       "typ": "Stand",
-      "text": "zuletzt geändert durch Art. 14 G v. 22.10.2026 I Nr. 321"
+      "text": "zuletzt geändert durch Art. 24 G v. 21.12.2026 I Nr. 408"
+    },
+    {
+      "typ": "Hinweis",
+      "text": "Änderung durch Art. 23 Abs. 25 G v. 21.12.2026 I Nr. 432 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet"
     },
     {
       "typ": "Sonst",
@@ -11770,18 +11774,34 @@
         {
           "pfad": "Abs. 1 Satz 1",
           "von": 0,
-          "bis": 114,
+          "bis": 167,
           "typ": "aussage",
           "junktor": null,
           "elemente": [
             {
-              "art": "rf",
-              "text": "gesonderte und einheitliche Feststellung von Besteuerungsgrundlagen können Klage erheben",
+              "art": "tb",
+              "text": "Gegen alle Verwaltungsakte, die nach der Abgabenordnung und den Steuergesetzen mit der gesonderten und einheitlichen Feststellung zusammenhängen",
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 1 Satz 1",
-              "von": 25,
-              "laenge": 88,
+              "von": 0,
+              "laenge": 144,
+              "konfidenz": 0.6,
+              "stimmen": 0,
+              "laeufe": 0,
+              "syntax": true,
+              "gegenprobe": null,
+              "beleg": null,
+              "grund": "Konditionales Adverbial im Vorfeld → Anwendungsfall"
+            },
+            {
+              "art": "rf",
+              "text": "können Klage erheben",
+              "anzeige": null,
+              "teile": null,
+              "pfad": "Abs. 1 Satz 1",
+              "von": 146,
+              "laenge": 20,
               "konfidenz": 0.6,
               "stimmen": 0,
               "laeufe": 0,
@@ -11794,8 +11814,8 @@
         },
         {
           "pfad": "Abs. 1 Nr. 1",
-          "von": 118,
-          "bis": 158,
+          "von": 171,
+          "bis": 211,
           "typ": "aussage",
           "katalog": true,
           "junktor": "oder",
@@ -11806,7 +11826,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 1 Nr. 1",
-              "von": 118,
+              "von": 171,
               "laenge": 39,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -11820,8 +11840,8 @@
         },
         {
           "pfad": "Abs. 1 Nr. 1 Buchst. a",
-          "von": 162,
-          "bis": 186,
+          "von": 215,
+          "bis": 239,
           "typ": "aussage",
           "katalog": true,
           "junktor": "oder",
@@ -11832,7 +11852,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 1 Nr. 1 Buchst. a",
-              "von": 162,
+              "von": 215,
               "laenge": 23,
               "konfidenz": 0.45,
               "stimmen": 0,
@@ -11846,8 +11866,8 @@
         },
         {
           "pfad": "Abs. 1 Nr. 1 Buchst. b",
-          "von": 190,
-          "bis": 365,
+          "von": 243,
+          "bis": 411,
           "typ": "konditional",
           "junktor": "oder",
           "elemente": [
@@ -11857,7 +11877,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 1 Nr. 1 Buchst. b",
-              "von": 190,
+              "von": 243,
               "laenge": 60,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -11873,7 +11893,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 1 Nr. 1 Buchst. b",
-              "von": 252,
+              "von": 305,
               "laenge": 40,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -11885,12 +11905,12 @@
             },
             {
               "art": "rf",
-              "text": "gegen den der Feststellungsbescheid ergangen ist oder zu ergehen hätte",
+              "text": "gegen den der Verwaltungsakt ergangen ist oder zu ergehen hätte",
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 1 Nr. 1 Buchst. b",
-              "von": 294,
-              "laenge": 70,
+              "von": 347,
+              "laenge": 63,
               "konfidenz": 0.6,
               "stimmen": 0,
               "laeufe": 0,
@@ -11903,8 +11923,8 @@
         },
         {
           "pfad": "Abs. 1 Nr. 2",
-          "von": 369,
-          "bis": 439,
+          "von": 415,
+          "bis": 485,
           "typ": "aussage",
           "katalog": true,
           "junktor": "oder",
@@ -11915,7 +11935,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 1 Nr. 2",
-              "von": 369,
+              "von": 415,
               "laenge": 69,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -11929,20 +11949,20 @@
         },
         {
           "pfad": "Abs. 1 Nr. 2 Buchst. a",
-          "von": 443,
-          "bis": 484,
+          "von": 489,
+          "bis": 520,
           "typ": "aussage",
           "katalog": true,
           "junktor": "oder",
           "elemente": [
             {
               "art": "rf",
-              "text": "der Klagebefugte im Sinne des Absatzes 2",
+              "text": "der Klagebefugte nach Absatz 2",
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 1 Nr. 2 Buchst. a",
-              "von": 443,
-              "laenge": 40,
+              "von": 489,
+              "laenge": 30,
               "konfidenz": 0.6,
               "stimmen": 0,
               "laeufe": 0,
@@ -11955,8 +11975,8 @@
         },
         {
           "pfad": "Abs. 1 Nr. 2 Buchst. b",
-          "von": 488,
-          "bis": 670,
+          "von": 524,
+          "bis": 699,
           "typ": "konditional",
           "junktor": "oder",
           "elemente": [
@@ -11966,7 +11986,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 1 Nr. 2 Buchst. b",
-              "von": 488,
+              "von": 524,
               "laenge": 51,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -11982,7 +12002,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 1 Nr. 2 Buchst. b",
-              "von": 541,
+              "von": 577,
               "laenge": 56,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -11994,12 +12014,12 @@
             },
             {
               "art": "rf",
-              "text": "gegen den der Feststellungsbescheid ergangen ist oder zu ergehen hätte",
+              "text": "gegen den der Verwaltungsakt ergangen ist oder zu ergehen hätte",
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 1 Nr. 2 Buchst. b",
-              "von": 599,
-              "laenge": 70,
+              "von": 635,
+              "laenge": 63,
               "konfidenz": 0.6,
               "stimmen": 0,
               "laeufe": 0,
@@ -12012,8 +12032,8 @@
         },
         {
           "pfad": "Abs. 1 Nr. 3",
-          "von": 674,
-          "bis": 912,
+          "von": 703,
+          "bis": 934,
           "typ": "konditional",
           "junktor": "oder",
           "elemente": [
@@ -12023,7 +12043,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 1 Nr. 3",
-              "von": 674,
+              "von": 703,
               "laenge": 165,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -12035,12 +12055,12 @@
             },
             {
               "art": "rf",
-              "text": "gegen den der Feststellungsbescheid ergangen ist oder zu ergehen hätte",
+              "text": "gegen den der Verwaltungsakt ergangen ist oder zu ergehen hätte",
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 1 Nr. 3",
-              "von": 841,
-              "laenge": 70,
+              "von": 870,
+              "laenge": 63,
               "konfidenz": 0.6,
               "stimmen": 0,
               "laeufe": 0,
@@ -12053,8 +12073,8 @@
         },
         {
           "pfad": "Abs. 1 Nr. 4",
-          "von": 916,
-          "bis": 1109,
+          "von": 938,
+          "bis": 1131,
           "typ": "konditional",
           "junktor": "oder",
           "elemente": [
@@ -12064,7 +12084,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 1 Nr. 4",
-              "von": 916,
+              "von": 938,
               "laenge": 28,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -12080,7 +12100,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 1 Nr. 4",
-              "von": 946,
+              "von": 968,
               "laenge": 32,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -12096,7 +12116,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 1 Nr. 4",
-              "von": 979,
+              "von": 1001,
               "laenge": 129,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -12110,16 +12130,16 @@
         },
         {
           "pfad": "Abs. 1 Nr. 5",
-          "von": 1113,
-          "bis": 1256,
+          "von": 1135,
+          "bis": 1278,
           "typ": "konditional",
           "junktor": "oder",
           "elemente": []
         },
         {
           "pfad": "Abs. 2 Satz 1",
-          "von": 1257,
-          "bis": 1553,
+          "von": 1279,
+          "bis": 1575,
           "typ": "aussage",
           "junktor": null,
           "elemente": [
@@ -12129,7 +12149,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Satz 1",
-              "von": 1257,
+              "von": 1279,
               "laenge": 56,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -12145,7 +12165,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Satz 1",
-              "von": 1314,
+              "von": 1336,
               "laenge": 238,
               "konfidenz": 0.48,
               "stimmen": 0,
@@ -12159,8 +12179,8 @@
         },
         {
           "pfad": "Abs. 2 Satz 2",
-          "von": 1554,
-          "bis": 2001,
+          "von": 1576,
+          "bis": 2023,
           "typ": "konditional",
           "junktor": null,
           "elemente": [
@@ -12170,7 +12190,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Satz 2",
-              "von": 1554,
+              "von": 1576,
               "laenge": 87,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -12186,7 +12206,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Satz 2",
-              "von": 1643,
+              "von": 1665,
               "laenge": 321,
               "konfidenz": 0.42,
               "stimmen": 0,
@@ -12202,7 +12222,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Satz 2",
-              "von": 1966,
+              "von": 1988,
               "laenge": 17,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -12218,7 +12238,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Satz 2",
-              "von": 1991,
+              "von": 2013,
               "laenge": 9,
               "konfidenz": 0.45,
               "stimmen": 0,
@@ -12232,8 +12252,8 @@
         },
         {
           "pfad": "Abs. 2 Satz 3",
-          "von": 2002,
-          "bis": 2182,
+          "von": 2024,
+          "bis": 2204,
           "typ": "konditional",
           "junktor": null,
           "elemente": [
@@ -12243,7 +12263,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Satz 3",
-              "von": 2002,
+              "von": 2024,
               "laenge": 17,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -12259,7 +12279,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Satz 3",
-              "von": 2020,
+              "von": 2042,
               "laenge": 18,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -12275,7 +12295,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Satz 3",
-              "von": 2040,
+              "von": 2062,
               "laenge": 141,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -12302,6 +12322,14 @@
               "sub": [
                 {
                   "n": "1.",
+                  "t": "Gegen alle Verwaltungsakte, die nach der Abgabenordnung und den Steuergesetzen mit der gesonderten und einheitlichen Feststellung zusammenhängen",
+                  "pfad": "Abs. 1 Satz 1",
+                  "konfidenz": 0.6,
+                  "beleg": null,
+                  "mehrteilig": false
+                },
+                {
+                  "n": "2.",
                   "t": "wenn die rechtsfähige Personenvereinigung nicht mehr besteht",
                   "pfad": "Abs. 1 Nr. 1 Buchst. b",
                   "konfidenz": 0.6,
@@ -12309,7 +12337,7 @@
                   "mehrteilig": false
                 },
                 {
-                  "n": "2.",
+                  "n": "3.",
                   "t": "jeder Gesellschafter oder Gemeinschafter",
                   "pfad": "Abs. 1 Nr. 1 Buchst. b",
                   "konfidenz": 0.6,
@@ -12317,7 +12345,7 @@
                   "mehrteilig": false
                 },
                 {
-                  "n": "3.",
+                  "n": "4.",
                   "t": "wenn Personen nach Buchstabe a nicht vorhanden sind",
                   "pfad": "Abs. 1 Nr. 2 Buchst. b",
                   "konfidenz": 0.6,
@@ -12325,7 +12353,7 @@
                   "mehrteilig": false
                 },
                 {
-                  "n": "4.",
+                  "n": "5.",
                   "t": "jeder Gesellschafter, Gemeinschafter oder Mitberechtigte",
                   "pfad": "Abs. 1 Nr. 2 Buchst. b",
                   "konfidenz": 0.6,
@@ -12333,7 +12361,7 @@
                   "mehrteilig": false
                 },
                 {
-                  "n": "5.",
+                  "n": "6.",
                   "t": "in den Fällen des § 183 Absatz 2 Satz 1 Nummer 2 oder des § 183a Absatz 2 Satz 1 Nummer 2 der Abgabenordnung jeder Gesellschafter, Gemeinschafter oder Mitberechtigte",
                   "pfad": "Abs. 1 Nr. 3",
                   "konfidenz": 0.6,
@@ -12341,7 +12369,7 @@
                   "mehrteilig": false
                 },
                 {
-                  "n": "6.",
+                  "n": "7.",
                   "t": "soweit es sich darum handelt",
                   "pfad": "Abs. 1 Nr. 4",
                   "konfidenz": 0.6,
@@ -12349,7 +12377,7 @@
                   "mehrteilig": false
                 },
                 {
-                  "n": "7.",
+                  "n": "8.",
                   "t": "wer an dem festgestellten Betrag",
                   "pfad": "Abs. 1 Nr. 4",
                   "konfidenz": 0.6,
@@ -12365,7 +12393,7 @@
               "sub": [
                 {
                   "n": "1.",
-                  "t": "gesonderte und einheitliche Feststellung von Besteuerungsgrundlagen können Klage erheben",
+                  "t": "können Klage erheben",
                   "pfad": "Abs. 1 Satz 1",
                   "konfidenz": 0.6,
                   "beleg": null,
@@ -12389,7 +12417,7 @@
                 },
                 {
                   "n": "4.",
-                  "t": "gegen den der Feststellungsbescheid ergangen ist oder zu ergehen hätte",
+                  "t": "gegen den der Verwaltungsakt ergangen ist oder zu ergehen hätte",
                   "pfad": "Abs. 1 Nr. 1 Buchst. b",
                   "konfidenz": 0.6,
                   "beleg": null,
@@ -12405,7 +12433,7 @@
                 },
                 {
                   "n": "6.",
-                  "t": "der Klagebefugte im Sinne des Absatzes 2",
+                  "t": "der Klagebefugte nach Absatz 2",
                   "pfad": "Abs. 1 Nr. 2 Buchst. a",
                   "konfidenz": 0.6,
                   "beleg": null,
@@ -12413,7 +12441,7 @@
                 },
                 {
                   "n": "7.",
-                  "t": "gegen den der Feststellungsbescheid ergangen ist oder zu ergehen hätte",
+                  "t": "gegen den der Verwaltungsakt ergangen ist oder zu ergehen hätte",
                   "pfad": "Abs. 1 Nr. 2 Buchst. b",
                   "konfidenz": 0.6,
                   "beleg": null,
@@ -12421,7 +12449,7 @@
                 },
                 {
                   "n": "8.",
-                  "t": "gegen den der Feststellungsbescheid ergangen ist oder zu ergehen hätte",
+                  "t": "gegen den der Verwaltungsakt ergangen ist oder zu ergehen hätte",
                   "pfad": "Abs. 1 Nr. 3",
                   "konfidenz": 0.6,
                   "beleg": null,
@@ -12535,6 +12563,7 @@
         }
       ],
       "tb": [
+        "Gegen alle Verwaltungsakte, die nach der Abgabenordnung und den Steuergesetzen mit der gesonderten und einheitlichen Feststellung zusammenhängen",
         "wenn die rechtsfähige Personenvereinigung nicht mehr besteht",
         "jeder Gesellschafter oder Gemeinschafter",
         "wenn Personen nach Buchstabe a nicht vorhanden sind",
@@ -12549,14 +12578,14 @@
         "wenn die Beteiligten spätestens bei Erlass der Einspruchsentscheidung über die Klagebefugnis des Empfangsbevollmächtigten belehrt worden sind"
       ],
       "rf": [
-        "gesonderte und einheitliche Feststellung von Besteuerungsgrundlagen können Klage erheben",
+        "können Klage erheben",
         "bei rechtsfähigen Personenvereinigungen",
         "die Personenvereinigung",
-        "gegen den der Feststellungsbescheid ergangen ist oder zu ergehen hätte",
+        "gegen den der Verwaltungsakt ergangen ist oder zu ergehen hätte",
         "bei nicht rechtsfähigen Personenvereinigungen und in sonstigen Fällen",
-        "der Klagebefugte im Sinne des Absatzes 2",
-        "gegen den der Feststellungsbescheid ergangen ist oder zu ergehen hätte",
-        "gegen den der Feststellungsbescheid ergangen ist oder zu ergehen hätte",
+        "der Klagebefugte nach Absatz 2",
+        "gegen den der Verwaltungsakt ergangen ist oder zu ergehen hätte",
+        "gegen den der Verwaltungsakt ergangen ist oder zu ergehen hätte",
         "beteiligt ist und wie dieser sich auf die einzelnen Beteiligten verteilt, jeder, der durch die Feststellungen hierzu berührt wird",
         "ist der gemeinsame Empfangsbevollmächtigte im Sinne des § 183a Absatz 1 Satz 1 der Abgabenordnung oder des § 6 Absatz 1 Satz 1 der Verordnung über die gesonderte Feststellung von Besteuerungsgrundlagen nach § 180 Abs. 2 der Abgabenordnung",
         "ist klagebefugt im Sinne des Absatzes 1 Nummer 2 Buchstabe a der von der Finanzbehörde nach § 183a Absatz 1 Satz 2 und 3 der Abgabenordnung oder nach § 6 Absatz 1 Satz 3 und 4 der Verordnung über die gesonderte Feststellung von Besteuerungsgrundlagen nach § 180 Abs. 2 der Abgabenordnung bestimmte Empfangsbevollmächtigte",
@@ -12567,7 +12596,7 @@
       "definitionen": [],
       "status": "syntaktisch",
       "markierbar": true,
-      "konfidenz": 0.576,
+      "konfidenz": 0.577,
       "belegquote": 0,
       "belege": [],
       "strittig": false,
@@ -12575,9 +12604,9 @@
       "laeufe": 0,
       "verfahren": "syntaxanalyse",
       "hinweis": "Rein syntaktisch erzeugt, ohne Modelllauf. Automatisch erzeugt und nicht redaktionell geprüft. Keine Rechtsberatung.",
-      "text_hash": "52ea3662a14bb809eb51adf76f271f0ca47456e80db95c7c4e85431acd765bdd",
+      "text_hash": "14891ea1b1852fd12f639a24e129d7727c1890097b7dcf1b08e81f12ae7488e9",
       "format": 5,
-      "aktualisiert": "2026-08-18T10:33:52.841Z"
+      "aktualisiert": "2026-12-31T12:20:32.915Z"
     },
     "49": {
       "typ": "aussage",
