@@ -1,5 +1,5 @@
 {
-  "erzeugt": "2026-12-31T12:20:31.233Z",
+  "erzeugt": "2026-12-31T13:02:15.355Z",
   "format": 5,
   "modelle": [
     "nur-syntax"
@@ -9,17 +9,17 @@
     {
       "abk": "AO",
       "normen": 504,
-      "bearbeitet": 21,
-      "uebernommen": 483,
+      "bearbeitet": 0,
+      "uebernommen": 504,
       "markierbar": 496,
-      "abgelehnt": 37,
+      "abgelehnt": 0,
       "vollstaendig": true
     },
     {
       "abk": "BewG",
       "normen": 204,
-      "bearbeitet": 1,
-      "uebernommen": 203,
+      "bearbeitet": 0,
+      "uebernommen": 204,
       "markierbar": 149,
       "abgelehnt": 0,
       "vollstaendig": true
@@ -27,37 +27,37 @@
     {
       "abk": "EStG",
       "normen": 248,
-      "bearbeitet": 27,
-      "uebernommen": 221,
+      "bearbeitet": 0,
+      "uebernommen": 248,
       "markierbar": 221,
-      "abgelehnt": 137,
+      "abgelehnt": 0,
       "vollstaendig": true
     },
     {
       "abk": "KStG",
       "normen": 48,
-      "bearbeitet": 5,
-      "uebernommen": 43,
+      "bearbeitet": 0,
+      "uebernommen": 48,
       "markierbar": 44,
-      "abgelehnt": 38,
+      "abgelehnt": 0,
       "vollstaendig": true
     },
     {
       "abk": "UStG",
       "normen": 93,
-      "bearbeitet": 6,
-      "uebernommen": 87,
+      "bearbeitet": 0,
+      "uebernommen": 93,
       "markierbar": 86,
-      "abgelehnt": 12,
+      "abgelehnt": 0,
       "vollstaendig": true
     },
     {
       "abk": "GewStG",
       "normen": 41,
-      "bearbeitet": 4,
-      "uebernommen": 37,
+      "bearbeitet": 0,
+      "uebernommen": 41,
       "markierbar": 38,
-      "abgelehnt": 31,
+      "abgelehnt": 0,
       "vollstaendig": true
     },
     {
@@ -81,10 +81,10 @@
     {
       "abk": "FGO",
       "normen": 173,
-      "bearbeitet": 1,
-      "uebernommen": 172,
+      "bearbeitet": 0,
+      "uebernommen": 173,
       "markierbar": 166,
-      "abgelehnt": 1,
+      "abgelehnt": 0,
       "vollstaendig": true
     },
     {
@@ -108,10 +108,10 @@
     {
       "abk": "AStG",
       "normen": 23,
-      "bearbeitet": 2,
-      "uebernommen": 21,
+      "bearbeitet": 0,
+      "uebernommen": 23,
       "markierbar": 20,
-      "abgelehnt": 3,
+      "abgelehnt": 0,
       "vollstaendig": true
     },
     {
@@ -126,10 +126,10 @@
     {
       "abk": "InvStG",
       "normen": 58,
-      "bearbeitet": 4,
-      "uebernommen": 54,
+      "bearbeitet": 0,
+      "uebernommen": 58,
       "markierbar": 57,
-      "abgelehnt": 8,
+      "abgelehnt": 0,
       "vollstaendig": true
     }
   ],
