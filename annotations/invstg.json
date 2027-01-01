@@ -8,7 +8,7 @@
     "nur-syntax"
   ],
   "laeufe": 0,
-  "aktualisiert": "2026-12-31T13:02:16.447Z",
+  "aktualisiert": "2027-01-01T12:50:22.044Z",
   "quelle": "https://www.gesetze-im-internet.de/invstg_2018/",
   "stand": [
     {
@@ -8577,7 +8577,7 @@
         {
           "pfad": "Abs. 1 Nr. 2",
           "von": 461,
-          "bis": 666,
+          "bis": 798,
           "typ": "aussage",
           "junktor": "und",
           "elemente": [
@@ -8599,13 +8599,13 @@
             },
             {
               "art": "rf",
-              "text": "gehalten werden, die nach den §§ 5 oder 5a des Altersvorsorgeverträge-Zertifizierungsgesetzes zertifiziert wurden",
+              "text": "gehalten werden, die nach den §§ 5 oder 5a des Altersvorsorgeverträge-Zertifizierungsgesetzes zertifiziert wurden oder die von der Deutschen Bundesbank im Rahmen der kollektiven Kapitalanlage nach § 21 des Frühstartrentengesetzes gehalten werden",
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 1 Nr. 2",
               "von": 552,
-              "laenge": 113,
-              "konfidenz": 0.6,
+              "laenge": 245,
+              "konfidenz": 0.48,
               "stimmen": 0,
               "laeufe": 0,
               "syntax": true,
@@ -8617,8 +8617,8 @@
         },
         {
           "pfad": "Abs. 2 Satz 1",
-          "von": 667,
-          "bis": 793,
+          "von": 799,
+          "bis": 925,
           "typ": "konditional",
           "junktor": null,
           "elemente": [
@@ -8628,7 +8628,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Satz 1",
-              "von": 667,
+              "von": 799,
               "laenge": 29,
               "konfidenz": 0.45,
               "stimmen": 0,
@@ -8644,7 +8644,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Satz 1",
-              "von": 748,
+              "von": 880,
               "laenge": 44,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -8658,8 +8658,8 @@
         },
         {
           "pfad": "Abs. 2 Nr. 1",
-          "von": 797,
-          "bis": 986,
+          "von": 929,
+          "bis": 1118,
           "typ": "konditional",
           "katalog": true,
           "junktor": "und",
@@ -8670,7 +8670,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Nr. 1",
-              "von": 797,
+              "von": 929,
               "laenge": 183,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -8684,8 +8684,8 @@
         },
         {
           "pfad": "Abs. 2 Nr. 2",
-          "von": 990,
-          "bis": 1327,
+          "von": 1122,
+          "bis": 1459,
           "typ": "konditional",
           "junktor": "und",
           "elemente": [
@@ -8695,7 +8695,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Nr. 2",
-              "von": 990,
+              "von": 1122,
               "laenge": 26,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -8712,17 +8712,17 @@
               "teile": [
                 {
                   "text": "befreite inländische Körperschaften, Personenvereinigungen oder Vermögensmassen",
-                  "von": 1017,
+                  "von": 1149,
                   "laenge": 79
                 },
                 {
                   "text": "oder vergleichbare ausländische Körperschaften, Personenvereinigungen oder Vermögensmassen mit Sitz und Geschäftsleitung in einem Amts- und Beitreibungshilfe leistenden ausländischen Staat",
-                  "von": 1138,
+                  "von": 1270,
                   "laenge": 188
                 }
               ],
               "pfad": "Abs. 2 Nr. 2",
-              "von": 1017,
+              "von": 1149,
               "laenge": 79,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -8738,7 +8738,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Nr. 2",
-              "von": 1098,
+              "von": 1230,
               "laenge": 38,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -8752,8 +8752,8 @@
         },
         {
           "pfad": "Abs. 2 Satz 2",
-          "von": 1328,
-          "bis": 1533,
+          "von": 1460,
+          "bis": 1665,
           "typ": "aussage",
           "junktor": null,
           "elemente": [
@@ -8764,17 +8764,17 @@
               "teile": [
                 {
                   "text": "ist auch auf sonstige inländische Einkünfte",
-                  "von": 1335,
+                  "von": 1467,
                   "laenge": 43
                 },
                 {
                   "text": "anzuwenden",
-                  "von": 1379,
+                  "von": 1511,
                   "laenge": 10
                 }
               ],
               "pfad": "Abs. 2 Satz 2",
-              "von": 1335,
+              "von": 1467,
               "laenge": 43,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -8790,7 +8790,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Satz 2",
-              "von": 1445,
+              "von": 1577,
               "laenge": 87,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -8804,8 +8804,8 @@
         },
         {
           "pfad": "Abs. 3 Satz 1",
-          "von": 1534,
-          "bis": 1802,
+          "von": 1666,
+          "bis": 1934,
           "typ": "konditional",
           "junktor": null,
           "elemente": [
@@ -8815,7 +8815,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 3 Satz 1",
-              "von": 1534,
+              "von": 1666,
               "laenge": 49,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -8831,7 +8831,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 3 Satz 1",
-              "von": 1585,
+              "von": 1717,
               "laenge": 216,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -8845,8 +8845,8 @@
         },
         {
           "pfad": "Abs. 3 Satz 2",
-          "von": 1803,
-          "bis": 2081,
+          "von": 1935,
+          "bis": 2213,
           "typ": "konditional",
           "junktor": null,
           "elemente": [
@@ -8856,7 +8856,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 3 Satz 2",
-              "von": 1803,
+              "von": 1935,
               "laenge": 31,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -8872,7 +8872,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 3 Satz 2",
-              "von": 1835,
+              "von": 1967,
               "laenge": 245,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -8886,8 +8886,8 @@
         },
         {
           "pfad": "Abs. 4 Satz 1",
-          "von": 2082,
-          "bis": 2296,
+          "von": 2214,
+          "bis": 2428,
           "typ": "konditional",
           "junktor": null,
           "elemente": [
@@ -8897,7 +8897,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4 Satz 1",
-              "von": 2082,
+              "von": 2214,
               "laenge": 58,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -8913,7 +8913,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4 Satz 1",
-              "von": 2141,
+              "von": 2273,
               "laenge": 154,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -8927,8 +8927,8 @@
         },
         {
           "pfad": "Abs. 4 Satz 2",
-          "von": 2297,
-          "bis": 2372,
+          "von": 2429,
+          "bis": 2504,
           "typ": "konditional",
           "junktor": null,
           "elemente": [
@@ -8938,7 +8938,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4 Satz 2",
-              "von": 2354,
+              "von": 2486,
               "laenge": 12,
               "konfidenz": 0.45,
               "stimmen": 0,
@@ -8952,8 +8952,8 @@
         },
         {
           "pfad": "Abs. 4 Nr. 1",
-          "von": 2376,
-          "bis": 2492,
+          "von": 2508,
+          "bis": 2624,
           "typ": "aussage",
           "katalog": true,
           "junktor": "und",
@@ -8964,7 +8964,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4 Nr. 1",
-              "von": 2376,
+              "von": 2508,
               "laenge": 115,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -8978,8 +8978,8 @@
         },
         {
           "pfad": "Abs. 4 Nr. 2",
-          "von": 2496,
-          "bis": 2578,
+          "von": 2628,
+          "bis": 2710,
           "typ": "aussage",
           "junktor": "und",
           "elemente": [
@@ -8989,7 +8989,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4 Nr. 2",
-              "von": 2496,
+              "von": 2628,
               "laenge": 70,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -9003,8 +9003,8 @@
         },
         {
           "pfad": "Abs. 4 Nr. 3",
-          "von": 2582,
-          "bis": 2782,
+          "von": 2714,
+          "bis": 2914,
           "typ": "aussage",
           "junktor": "und",
           "elemente": [
@@ -9014,7 +9014,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4 Nr. 3",
-              "von": 2582,
+              "von": 2714,
               "laenge": 41,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -9031,17 +9031,17 @@
               "teile": [
                 {
                   "text": "eingeräumt wurde und keine sonstige Verpflichtung besteht, die Investmenterträge ganz oder teilweise, unmittelbar oder mittelbar anderen Personen",
-                  "von": 2624,
+                  "von": 2756,
                   "laenge": 145
                 },
                 {
                   "text": "zu vergüten",
-                  "von": 2770,
+                  "von": 2902,
                   "laenge": 11
                 }
               ],
               "pfad": "Abs. 4 Nr. 3",
-              "von": 2624,
+              "von": 2756,
               "laenge": 145,
               "konfidenz": 0.54,
               "stimmen": 0,
@@ -9122,9 +9122,9 @@
                 },
                 {
                   "n": "3.",
-                  "t": "gehalten werden, die nach den §§ 5 oder 5a des Altersvorsorgeverträge-Zertifizierungsgesetzes zertifiziert wurden",
+                  "t": "gehalten werden, die nach den §§ 5 oder 5a des Altersvorsorgeverträge-Zertifizierungsgesetzes zertifiziert wurden oder die von der Deutschen Bundesbank im Rahmen der kollektiven Kapitalanlage nach § 21 des Frühstartrentengesetzes gehalten werden",
                   "pfad": "Abs. 1 Nr. 2",
-                  "konfidenz": 0.6,
+                  "konfidenz": 0.48,
                   "beleg": null,
                   "mehrteilig": false
                 }
@@ -9375,7 +9375,7 @@
       "rf": [
         "sind auf Antrag des Investmentfonds steuerbefreit",
         "beteiligt sind",
-        "gehalten werden, die nach den §§ 5 oder 5a des Altersvorsorgeverträge-Zertifizierungsgesetzes zertifiziert wurden",
+        "gehalten werden, die nach den §§ 5 oder 5a des Altersvorsorgeverträge-Zertifizierungsgesetzes zertifiziert wurden oder die von der Deutschen Bundesbank im Rahmen der kollektiven Kapitalanlage nach § 21 des Frühstartrentengesetzes gehalten werden",
         "Inländische Immobilienerträge",
         "befreite inländische Körperschaften, Personenvereinigungen oder Vermögensmassen",
         "ist auch auf sonstige inländische Einkünfte",
@@ -9392,7 +9392,7 @@
       "definitionen": [],
       "status": "syntaktisch",
       "markierbar": true,
-      "konfidenz": 0.58,
+      "konfidenz": 0.575,
       "belegquote": 0,
       "belege": [],
       "strittig": false,
@@ -9400,9 +9400,9 @@
       "laeufe": 0,
       "verfahren": "syntaxanalyse",
       "hinweis": "Rein syntaktisch erzeugt, ohne Modelllauf. Automatisch erzeugt und nicht redaktionell geprüft. Keine Rechtsberatung.",
-      "text_hash": "9b1f311eac8900ca37eb644301bd18fef6bbc0b2a414722e70c1bf0f08a7b415",
+      "text_hash": "4ab6b2d37b31fd91dbfd5472f4c898354d217b03568ce84016e8926af8301f83",
       "format": 5,
-      "aktualisiert": "2026-08-18T10:33:53.349Z"
+      "aktualisiert": "2027-01-01T12:50:22.032Z"
     },
     "9": {
       "typ": "gemischt",
@@ -9635,19 +9635,19 @@
         {
           "pfad": "Abs. 3 Satz 1",
           "von": 1311,
-          "bis": 1606,
+          "bis": 1635,
           "typ": "konditional",
           "junktor": null,
           "elemente": [
             {
               "art": "rf",
-              "text": "setzt voraus, dass der Anbieter eines Altersvorsorge- oder Basisrentenvertrags dem Investmentfonds innerhalb eines Monats nach dessen Geschäftsjahresende mitteilt, zu welchen Zeitpunkten und in welchem Umfang Anteile erworben oder veräußert wurden",
+              "text": "setzt voraus, dass der Anbieter eines Altersvorsorge- oder Basisrentenvertrags oder die Deutsche Bundesbank dem Investmentfonds innerhalb eines Monats nach dessen Geschäftsjahresende mitteilt, zu welchen Zeitpunkten und in welchem Umfang Anteile erworben oder veräußert wurden",
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 3 Satz 1",
               "von": 1358,
-              "laenge": 247,
-              "konfidenz": 0.54,
+              "laenge": 276,
+              "konfidenz": 0.42,
               "stimmen": 0,
               "laeufe": 0,
               "syntax": true,
@@ -9787,9 +9787,9 @@
               "sub": [
                 {
                   "n": "1.",
-                  "t": "setzt voraus, dass der Anbieter eines Altersvorsorge- oder Basisrentenvertrags dem Investmentfonds innerhalb eines Monats nach dessen Geschäftsjahresende mitteilt, zu welchen Zeitpunkten und in welchem Umfang Anteile erworben oder veräußert wurden",
+                  "t": "setzt voraus, dass der Anbieter eines Altersvorsorge- oder Basisrentenvertrags oder die Deutsche Bundesbank dem Investmentfonds innerhalb eines Monats nach dessen Geschäftsjahresende mitteilt, zu welchen Zeitpunkten und in welchem Umfang Anteile erworben oder veräußert wurden",
                   "pfad": "Abs. 3 Satz 1",
-                  "konfidenz": 0.54,
+                  "konfidenz": 0.42,
                   "beleg": null,
                   "mehrteilig": false
                 }
@@ -9810,13 +9810,13 @@
         "ist nur auszustellen",
         "setzt voraus, dass der ausländische Anleger eine Körperschaft, Personenvereinigung oder Vermögensmasse ist, die nach der Satzung, dem Stiftungsgeschäft oder der sonstigen Verfassung und nach der tatsächlichen Geschäftsführung ausschließlich und unmittelbar gemeinnützigen, mildtätigen oder kirchlichen Zwecken dient (§§ 51 bis 68 der Abgabenordnung)",
         "ist auf die Befreiungsbescheinigung entsprechend",
-        "setzt voraus, dass der Anbieter eines Altersvorsorge- oder Basisrentenvertrags dem Investmentfonds innerhalb eines Monats nach dessen Geschäftsjahresende mitteilt, zu welchen Zeitpunkten und in welchem Umfang Anteile erworben oder veräußert wurden"
+        "setzt voraus, dass der Anbieter eines Altersvorsorge- oder Basisrentenvertrags oder die Deutsche Bundesbank dem Investmentfonds innerhalb eines Monats nach dessen Geschäftsjahresende mitteilt, zu welchen Zeitpunkten und in welchem Umfang Anteile erworben oder veräußert wurden"
       ],
       "ausnahmen": [],
       "definitionen": [],
       "status": "syntaktisch",
       "markierbar": true,
-      "konfidenz": 0.57,
+      "konfidenz": 0.558,
       "belegquote": 0,
       "belege": [],
       "strittig": false,
@@ -9824,9 +9824,9 @@
       "laeufe": 0,
       "verfahren": "syntaxanalyse",
       "hinweis": "Rein syntaktisch erzeugt, ohne Modelllauf. Automatisch erzeugt und nicht redaktionell geprüft. Keine Rechtsberatung.",
-      "text_hash": "a913468c0c97e05192f6a4de85b0f4cad1d69c360d281b87a050fc58036125cc",
+      "text_hash": "c1a8a11dfb765bb10c6dbb2e28f76b223440f7cb2ca200fdef2c9309b66af1b6",
       "format": 5,
-      "aktualisiert": "2026-08-18T10:33:53.351Z"
+      "aktualisiert": "2027-01-01T12:50:22.033Z"
     },
     "10": {
       "typ": "gemischt",
@@ -10198,19 +10198,19 @@
         {
           "pfad": "Abs. 4 Nr. 2",
           "von": 1363,
-          "bis": 1574,
+          "bis": 1779,
           "typ": "konditional",
           "junktor": "und",
           "elemente": [
             {
               "art": "tb",
-              "text": "der Anbieter eines Altersvorsorge- oder Basisrentenvertrags gegenüber dem Investmentfonds",
+              "text": "der Anbieter eines Altersvorsorge- oder Basisrentenvertrags gegenüber dem Investmentfonds mitzuteilen, dass er die Investmentanteile ausschließlich im Rahmen von Altersvorsorge- und Basisrentenverträgen erwirbt, oder die Deutsche Bundesbank gegenüber dem Investmentfonds",
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4 Nr. 2",
               "von": 1363,
-              "laenge": 89,
-              "konfidenz": 0.6,
+              "laenge": 270,
+              "konfidenz": 0.54,
               "stimmen": 0,
               "laeufe": 0,
               "syntax": true,
@@ -10220,12 +10220,12 @@
             },
             {
               "art": "rf",
-              "text": "mitzuteilen, dass er die Investmentanteile ausschließlich im Rahmen von Altersvorsorge- und Basisrentenverträgen erwirbt",
+              "text": "mitzuteilen, dass sie die Investmentanteile ausschließlich im Rahmen der kollektiven Kapitalanlage nach § 21 des Frühstartrentengesetzes erwirbt",
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 4 Nr. 2",
-              "von": 1453,
-              "laenge": 120,
+              "von": 1634,
+              "laenge": 144,
               "konfidenz": 0.6,
               "stimmen": 0,
               "laeufe": 0,
@@ -10238,8 +10238,8 @@
         },
         {
           "pfad": "Abs. 5 Satz 1",
-          "von": 1575,
-          "bis": 1731,
+          "von": 1780,
+          "bis": 1936,
           "typ": "konditional",
           "junktor": null,
           "elemente": [
@@ -10249,7 +10249,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 5 Satz 1",
-              "von": 1575,
+              "von": 1780,
               "laenge": 122,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -10266,17 +10266,17 @@
               "teile": [
                 {
                   "text": "ist kein Steuerabzug",
-                  "von": 1698,
+                  "von": 1903,
                   "laenge": 20
                 },
                 {
                   "text": "vorzunehmen",
-                  "von": 1719,
+                  "von": 1924,
                   "laenge": 11
                 }
               ],
               "pfad": "Abs. 5 Satz 1",
-              "von": 1698,
+              "von": 1903,
               "laenge": 20,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -10290,8 +10290,8 @@
         },
         {
           "pfad": "Abs. 6 Satz 1",
-          "von": 1732,
-          "bis": 2115,
+          "von": 1937,
+          "bis": 2320,
           "typ": "konditional",
           "junktor": null,
           "elemente": [
@@ -10301,7 +10301,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 6 Satz 1",
-              "von": 1732,
+              "von": 1937,
               "laenge": 83,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -10317,7 +10317,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 6 Satz 1",
-              "von": 1817,
+              "von": 2022,
               "laenge": 297,
               "konfidenz": 0.48,
               "stimmen": 0,
@@ -10535,9 +10535,9 @@
                 },
                 {
                   "n": "2.",
-                  "t": "der Anbieter eines Altersvorsorge- oder Basisrentenvertrags gegenüber dem Investmentfonds",
+                  "t": "der Anbieter eines Altersvorsorge- oder Basisrentenvertrags gegenüber dem Investmentfonds mitzuteilen, dass er die Investmentanteile ausschließlich im Rahmen von Altersvorsorge- und Basisrentenverträgen erwirbt, oder die Deutsche Bundesbank gegenüber dem Investmentfonds",
                   "pfad": "Abs. 4 Nr. 2",
-                  "konfidenz": 0.6,
+                  "konfidenz": 0.54,
                   "beleg": null,
                   "mehrteilig": false
                 }
@@ -10566,7 +10566,7 @@
                 },
                 {
                   "n": "3.",
-                  "t": "mitzuteilen, dass er die Investmentanteile ausschließlich im Rahmen von Altersvorsorge- und Basisrentenverträgen erwirbt",
+                  "t": "mitzuteilen, dass sie die Investmentanteile ausschließlich im Rahmen der kollektiven Kapitalanlage nach § 21 des Frühstartrentengesetzes erwirbt",
                   "pfad": "Abs. 4 Nr. 2",
                   "konfidenz": 0.6,
                   "beleg": null,
@@ -10660,7 +10660,7 @@
         "Inländische Immobilienerträge eines Investmentfonds oder einer Anteilklasse",
         "wenn sich nur steuerbegünstigte Anleger nach § 8 Absatz 1 oder 2 beteiligen dürfen",
         "Zum Nachweis der Steuerbefreiung",
-        "der Anbieter eines Altersvorsorge- oder Basisrentenvertrags gegenüber dem Investmentfonds",
+        "der Anbieter eines Altersvorsorge- oder Basisrentenvertrags gegenüber dem Investmentfonds mitzuteilen, dass er die Investmentanteile ausschließlich im Rahmen von Altersvorsorge- und Basisrentenverträgen erwirbt, oder die Deutsche Bundesbank gegenüber dem Investmentfonds",
         "Bei der Auszahlung von Kapitalerträgen an steuerbefreite Investmentfonds oder Anteilklassen im Sinne des Absatzes 1 Satz 1",
         "Wenn der Anleger die Voraussetzungen des § 8 Absatz 4 Satz 2 Nummer 3 nicht erfüllt"
       ],
@@ -10672,7 +10672,7 @@
         "setzt voraus, dass die Anlagebedingungen nur eine Rückgabe von Investmentanteilen an den Investmentfonds zulassen und die Übertragung von Investmentanteilen ausgeschlossen ist",
         "haben ihre Steuerbefreiung gegenüber dem Investmentfonds",
         "übermitteln",
-        "mitzuteilen, dass er die Investmentanteile ausschließlich im Rahmen von Altersvorsorge- und Basisrentenverträgen erwirbt",
+        "mitzuteilen, dass sie die Investmentanteile ausschließlich im Rahmen der kollektiven Kapitalanlage nach § 21 des Frühstartrentengesetzes erwirbt",
         "ist kein Steuerabzug",
         "hat der Anleger die auf seine Investmentanteile entfallenden inländischen Beteiligungseinnahmen, inländischen Immobilienerträge und sonstigen inländischen Einkünfte sowie die Investmenterträge nach § 16 Absatz 1 zu versteuern. § 36a Absatz 4 des Einkommensteuergesetzes ist entsprechend anzuwenden"
       ],
@@ -10685,7 +10685,7 @@
       ],
       "status": "syntaktisch",
       "markierbar": true,
-      "konfidenz": 0.574,
+      "konfidenz": 0.571,
       "belegquote": 0,
       "belege": [],
       "strittig": false,
@@ -10693,9 +10693,9 @@
       "laeufe": 0,
       "verfahren": "syntaxanalyse",
       "hinweis": "Rein syntaktisch erzeugt, ohne Modelllauf. Automatisch erzeugt und nicht redaktionell geprüft. Keine Rechtsberatung.",
-      "text_hash": "c3522895e04a5410564cc970007a87281b38bb556c78203e0d04a5b40ff4d324",
+      "text_hash": "c1c100a335b217282e507cc165a5072863cac636db4d3347980c63ac56855cd7",
       "format": 5,
-      "aktualisiert": "2026-08-18T10:33:53.353Z"
+      "aktualisiert": "2027-01-01T12:50:22.035Z"
     },
     "11": {
       "typ": "gemischt",
@@ -47039,6 +47039,14 @@
           "typ": "anwendung",
           "junktor": null,
           "elemente": []
+        },
+        {
+          "pfad": "Abs. 14 Satz 1",
+          "von": 7297,
+          "bis": 7492,
+          "typ": "anwendung",
+          "junktor": null,
+          "elemente": []
         }
       ],
       "schema": [],
@@ -47056,9 +47064,9 @@
       "laeufe": 0,
       "verfahren": "syntaxanalyse",
       "hinweis": "Für diese Vorschrift wird keine Markierung erzeugt (Anwendungs- oder Verweisungsvorschrift ohne eigenständige Tatbestand-Rechtsfolge-Struktur).",
-      "text_hash": "92cd064e236b8ad3742f3b49fcf4ab3431e50f81992f9dbb3cbe9f3e6ff8703d",
+      "text_hash": "a5d0edfd57425d2ba12c6506e2ae137336ad1afaf6485e80243065c3892100fa",
       "format": 5,
-      "aktualisiert": "2026-12-31T12:20:33.062Z"
+      "aktualisiert": "2027-01-01T12:50:22.044Z"
     },
     "5a": {
       "typ": "gemischt",

@@ -8,7 +8,7 @@
     "nur-syntax"
   ],
   "laeufe": 0,
-  "aktualisiert": "2026-12-31T13:02:16.342Z",
+  "aktualisiert": "2027-01-01T12:50:21.954Z",
   "quelle": "https://www.gesetze-im-internet.de/fgo/",
   "stand": [
     {
@@ -46764,7 +46764,7 @@
         {
           "pfad": "Satz 2",
           "von": 324,
-          "bis": 387,
+          "bis": 388,
           "typ": "definition",
           "junktor": null,
           "elemente": [
@@ -46786,12 +46786,12 @@
             },
             {
               "art": "tb",
-              "text": "die Finanzämter und Hauptzollämter",
+              "text": "die Finanzämter und Zolldirektionen",
               "anzeige": null,
               "teile": null,
               "pfad": "Satz 2",
               "von": 352,
-              "laenge": 34,
+              "laenge": 35,
               "konfidenz": 0.6,
               "stimmen": 0,
               "laeufe": 0,
@@ -46804,8 +46804,8 @@
         },
         {
           "pfad": "Satz 3",
-          "von": 388,
-          "bis": 430,
+          "von": 389,
+          "bis": 431,
           "typ": "konditional",
           "junktor": null,
           "elemente": [
@@ -46815,7 +46815,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Satz 3",
-              "von": 388,
+              "von": 389,
               "laenge": 21,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -46831,7 +46831,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Satz 3",
-              "von": 410,
+              "von": 411,
               "laenge": 19,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -46881,7 +46881,7 @@
                 },
                 {
                   "n": "2.",
-                  "t": "die Finanzämter und Hauptzollämter",
+                  "t": "die Finanzämter und Zolldirektionen",
                   "pfad": "Satz 2",
                   "konfidenz": 0.6,
                   "beleg": null,
@@ -46940,7 +46940,7 @@
       ],
       "tb": [
         "Soll zugunsten des Bundes, eines Landes, eines Gemeindeverbands, einer Gemeinde oder einer Körperschaft, Anstalt oder Stiftung des öffentlichen Rechts als Abgabenberechtigte vollstreckt werden",
-        "die Finanzämter und Hauptzollämter",
+        "die Finanzämter und Zolldirektionen",
         "Für die Vollstreckung"
       ],
       "rf": [
@@ -46963,9 +46963,9 @@
       "laeufe": 0,
       "verfahren": "syntaxanalyse",
       "hinweis": "Rein syntaktisch erzeugt, ohne Modelllauf. Automatisch erzeugt und nicht redaktionell geprüft. Keine Rechtsberatung.",
-      "text_hash": "fb45dad27cd1b8b0c5b8571dde6df36b073c98adc3dcc2c325f96cf5eaf93b69",
+      "text_hash": "9b3eeacca5b4272bfcb8ec85893962c1e87591318963c883f3af48b2ef08ad1d",
       "format": 5,
-      "aktualisiert": "2026-08-18T10:33:52.995Z"
+      "aktualisiert": "2027-01-01T12:50:21.953Z"
     },
     "151": {
       "typ": "gemischt",

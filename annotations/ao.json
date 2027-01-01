@@ -8,7 +8,7 @@
     "nur-syntax"
   ],
   "laeufe": 0,
-  "aktualisiert": "2026-12-31T13:02:15.580Z",
+  "aktualisiert": "2027-01-01T12:50:21.029Z",
   "quelle": "https://www.gesetze-im-internet.de/ao_1977/",
   "stand": [
     {
@@ -20629,7 +20629,7 @@
         {
           "pfad": "Abs. 2 Nr. 9",
           "von": 1555,
-          "bis": 1799,
+          "bis": 1751,
           "typ": "aussage",
           "junktor": "oder",
           "elemente": [
@@ -20651,12 +20651,12 @@
             },
             {
               "art": "rf",
-              "text": "anerkannten Verbände der freien Wohlfahrtspflege (§ 23 der Umsatzsteuer-Durchführungsverordnung), ihrer Unterverbände und ihrer angeschlossenen Einrichtungen und Anstalten",
+              "text": "anerkannten Verbände der freien Wohlfahrtspflege, ihrer Unterverbände und ihrer angeschlossenen Einrichtungen und Anstalten",
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Nr. 9",
               "von": 1627,
-              "laenge": 171,
+              "laenge": 123,
               "konfidenz": 0.6,
               "stimmen": 0,
               "laeufe": 0,
@@ -20669,8 +20669,8 @@
         },
         {
           "pfad": "Abs. 2 Nr. 10",
-          "von": 1804,
-          "bis": 2336,
+          "von": 1756,
+          "bis": 2288,
           "typ": "aussage",
           "katalog": true,
           "junktor": "oder",
@@ -20678,8 +20678,8 @@
         },
         {
           "pfad": "Abs. 2 Nr. 11",
-          "von": 2341,
-          "bis": 2384,
+          "von": 2293,
+          "bis": 2336,
           "typ": "aussage",
           "katalog": true,
           "junktor": "oder",
@@ -20690,7 +20690,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Nr. 11",
-              "von": 2341,
+              "von": 2293,
               "laenge": 42,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -20704,8 +20704,8 @@
         },
         {
           "pfad": "Abs. 2 Nr. 12",
-          "von": 2389,
-          "bis": 2483,
+          "von": 2341,
+          "bis": 2435,
           "typ": "aussage",
           "katalog": true,
           "junktor": "oder",
@@ -20716,7 +20716,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Nr. 12",
-              "von": 2389,
+              "von": 2341,
               "laenge": 93,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -20730,8 +20730,8 @@
         },
         {
           "pfad": "Abs. 2 Nr. 13",
-          "von": 2488,
-          "bis": 2610,
+          "von": 2440,
+          "bis": 2562,
           "typ": "aussage",
           "katalog": true,
           "junktor": "und",
@@ -20742,7 +20742,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Nr. 13",
-              "von": 2488,
+              "von": 2440,
               "laenge": 121,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -20756,8 +20756,8 @@
         },
         {
           "pfad": "Abs. 2 Nr. 14",
-          "von": 2615,
-          "bis": 2646,
+          "von": 2567,
+          "bis": 2598,
           "typ": "aussage",
           "katalog": true,
           "junktor": "oder",
@@ -20768,7 +20768,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Nr. 14",
-              "von": 2615,
+              "von": 2567,
               "laenge": 30,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -20782,8 +20782,8 @@
         },
         {
           "pfad": "Abs. 2 Nr. 15",
-          "von": 2651,
-          "bis": 2696,
+          "von": 2603,
+          "bis": 2648,
           "typ": "aussage",
           "katalog": true,
           "junktor": "oder",
@@ -20794,7 +20794,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Nr. 15",
-              "von": 2651,
+              "von": 2603,
               "laenge": 44,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -20808,8 +20808,8 @@
         },
         {
           "pfad": "Abs. 2 Nr. 16",
-          "von": 2701,
-          "bis": 2761,
+          "von": 2653,
+          "bis": 2713,
           "typ": "aussage",
           "katalog": true,
           "junktor": "oder",
@@ -20820,7 +20820,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Nr. 16",
-              "von": 2701,
+              "von": 2653,
               "laenge": 59,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -20834,8 +20834,8 @@
         },
         {
           "pfad": "Abs. 2 Nr. 17",
-          "von": 2766,
-          "bis": 2841,
+          "von": 2718,
+          "bis": 2793,
           "typ": "aussage",
           "katalog": true,
           "junktor": "oder",
@@ -20846,7 +20846,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Nr. 17",
-              "von": 2766,
+              "von": 2718,
               "laenge": 74,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -20860,8 +20860,8 @@
         },
         {
           "pfad": "Abs. 2 Nr. 18",
-          "von": 2846,
-          "bis": 2906,
+          "von": 2798,
+          "bis": 2858,
           "typ": "aussage",
           "katalog": true,
           "junktor": "oder",
@@ -20872,7 +20872,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Nr. 18",
-              "von": 2846,
+              "von": 2798,
               "laenge": 59,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -20886,8 +20886,8 @@
         },
         {
           "pfad": "Abs. 2 Nr. 19",
-          "von": 2911,
-          "bis": 2958,
+          "von": 2863,
+          "bis": 2910,
           "typ": "aussage",
           "katalog": true,
           "junktor": "oder",
@@ -20898,7 +20898,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Nr. 19",
-              "von": 2911,
+              "von": 2863,
               "laenge": 46,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -20912,8 +20912,8 @@
         },
         {
           "pfad": "Abs. 2 Nr. 20",
-          "von": 2963,
-          "bis": 3000,
+          "von": 2915,
+          "bis": 2952,
           "typ": "aussage",
           "katalog": true,
           "junktor": "oder",
@@ -20924,7 +20924,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Nr. 20",
-              "von": 2963,
+              "von": 2915,
               "laenge": 36,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -20938,8 +20938,8 @@
         },
         {
           "pfad": "Abs. 2 Nr. 21",
-          "von": 3005,
-          "bis": 3068,
+          "von": 2957,
+          "bis": 3020,
           "typ": "fiktion",
           "katalog": true,
           "junktor": "oder",
@@ -20950,7 +20950,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Nr. 21",
-              "von": 3005,
+              "von": 2957,
               "laenge": 62,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -20964,8 +20964,8 @@
         },
         {
           "pfad": "Abs. 2 Nr. 22",
-          "von": 3073,
-          "bis": 3143,
+          "von": 3025,
+          "bis": 3095,
           "typ": "aussage",
           "katalog": true,
           "junktor": "oder",
@@ -20976,7 +20976,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Nr. 22",
-              "von": 3073,
+              "von": 3025,
               "laenge": 69,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -20990,8 +20990,8 @@
         },
         {
           "pfad": "Abs. 2 Nr. 23",
-          "von": 3148,
-          "bis": 3420,
+          "von": 3100,
+          "bis": 3372,
           "typ": "aussage",
           "katalog": true,
           "junktor": "oder",
@@ -21002,7 +21002,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Nr. 23",
-              "von": 3148,
+              "von": 3100,
               "laenge": 271,
               "konfidenz": 0.48,
               "stimmen": 0,
@@ -21016,8 +21016,8 @@
         },
         {
           "pfad": "Abs. 2 Nr. 24",
-          "von": 3425,
-          "bis": 3682,
+          "von": 3377,
+          "bis": 3634,
           "typ": "aussage",
           "junktor": "oder",
           "elemente": [
@@ -21027,7 +21027,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Nr. 24",
-              "von": 3425,
+              "von": 3377,
               "laenge": 99,
               "konfidenz": 0.54,
               "stimmen": 0,
@@ -21043,7 +21043,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Nr. 24",
-              "von": 3525,
+              "von": 3477,
               "laenge": 156,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -21057,8 +21057,8 @@
         },
         {
           "pfad": "Abs. 2 Nr. 25",
-          "von": 3687,
-          "bis": 3797,
+          "von": 3639,
+          "bis": 3749,
           "typ": "aussage",
           "katalog": true,
           "junktor": "oder",
@@ -21069,7 +21069,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Nr. 25",
-              "von": 3687,
+              "von": 3639,
               "laenge": 109,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -21083,8 +21083,8 @@
         },
         {
           "pfad": "Abs. 2 Nr. 26",
-          "von": 3802,
-          "bis": 3960,
+          "von": 3754,
+          "bis": 3912,
           "typ": "aussage",
           "katalog": true,
           "junktor": "oder",
@@ -21095,7 +21095,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Nr. 26",
-              "von": 3802,
+              "von": 3754,
               "laenge": 157,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -21109,8 +21109,8 @@
         },
         {
           "pfad": "Abs. 2 Nr. 27 Satz 1",
-          "von": 3965,
-          "bis": 4082,
+          "von": 3917,
+          "bis": 4034,
           "typ": "aussage",
           "junktor": "oder",
           "elemente": [
@@ -21120,7 +21120,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Nr. 27 Satz 1",
-              "von": 3965,
+              "von": 3917,
               "laenge": 45,
               "konfidenz": 0.54,
               "stimmen": 0,
@@ -21136,7 +21136,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Nr. 27 Satz 1",
-              "von": 4011,
+              "von": 3963,
               "laenge": 70,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -21150,8 +21150,8 @@
         },
         {
           "pfad": "Abs. 2 Nr. 27 Satz 2",
-          "von": 4083,
-          "bis": 4385,
+          "von": 4035,
+          "bis": 4337,
           "typ": "konditional",
           "junktor": "oder",
           "elemente": [
@@ -21162,17 +21162,17 @@
               "teile": [
                 {
                   "text": "ist mit der Maßgabe",
-                  "von": 4097,
+                  "von": 4049,
                   "laenge": 19
                 },
                 {
                   "text": "anzuwenden",
-                  "von": 4117,
+                  "von": 4069,
                   "laenge": 10
                 }
               ],
               "pfad": "Abs. 2 Nr. 27 Satz 2",
-              "von": 4097,
+              "von": 4049,
               "laenge": 19,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -21188,7 +21188,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Nr. 27 Satz 2",
-              "von": 4275,
+              "von": 4227,
               "laenge": 43,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -21204,7 +21204,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Nr. 27 Satz 2",
-              "von": 4319,
+              "von": 4271,
               "laenge": 65,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -21218,8 +21218,8 @@
         },
         {
           "pfad": "Abs. 2 Nr. 27 Satz 3",
-          "von": 4386,
-          "bis": 4467,
+          "von": 4338,
+          "bis": 4419,
           "typ": "aussage",
           "junktor": "oder",
           "elemente": [
@@ -21229,7 +21229,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Nr. 27 Satz 3",
-              "von": 4409,
+              "von": 4361,
               "laenge": 57,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -21243,8 +21243,8 @@
         },
         {
           "pfad": "Abs. 2 Satz 2",
-          "von": 4468,
-          "bis": 4704,
+          "von": 4420,
+          "bis": 4656,
           "typ": "konditional",
           "junktor": null,
           "elemente": [
@@ -21254,7 +21254,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Satz 2",
-              "von": 4468,
+              "von": 4420,
               "laenge": 72,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -21270,7 +21270,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Satz 2",
-              "von": 4638,
+              "von": 4590,
               "laenge": 65,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -21284,8 +21284,8 @@
         },
         {
           "pfad": "Abs. 2 Satz 3",
-          "von": 4705,
-          "bis": 4879,
+          "von": 4657,
+          "bis": 4831,
           "typ": "aussage",
           "junktor": null,
           "elemente": [
@@ -21295,7 +21295,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 2 Satz 3",
-              "von": 4705,
+              "von": 4657,
               "laenge": 38,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -21312,17 +21312,17 @@
               "teile": [
                 {
                   "text": "haben jeweils eine Finanzbehörde im Sinne des Finanzverwaltungsgesetzes",
-                  "von": 4744,
+                  "von": 4696,
                   "laenge": 71
                 },
                 {
                   "text": "zu bestimmen",
-                  "von": 4816,
+                  "von": 4768,
                   "laenge": 12
                 }
               ],
               "pfad": "Abs. 2 Satz 3",
-              "von": 4744,
+              "von": 4696,
               "laenge": 71,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -21666,7 +21666,7 @@
                 },
                 {
                   "n": "2.",
-                  "t": "anerkannten Verbände der freien Wohlfahrtspflege (§ 23 der Umsatzsteuer-Durchführungsverordnung), ihrer Unterverbände und ihrer angeschlossenen Einrichtungen und Anstalten",
+                  "t": "anerkannten Verbände der freien Wohlfahrtspflege, ihrer Unterverbände und ihrer angeschlossenen Einrichtungen und Anstalten",
                   "pfad": "Abs. 2 Nr. 9",
                   "konfidenz": 0.6,
                   "beleg": null,
@@ -21772,7 +21772,7 @@
         "ist nicht gegeben",
         "liegt nicht allein deswegen vor, weil eine Körperschaft ihre Mittel einer Körperschaft des öffentlichen Rechts zuführt",
         "sind als Förderung der Allgemeinheit anzuerkennen",
-        "anerkannten Verbände der freien Wohlfahrtspflege (§ 23 der Umsatzsteuer-Durchführungsverordnung), ihrer Unterverbände und ihrer angeschlossenen Einrichtungen und Anstalten",
+        "anerkannten Verbände der freien Wohlfahrtspflege, ihrer Unterverbände und ihrer angeschlossenen Einrichtungen und Anstalten",
         "gehören nicht Bestrebungen, die nur bestimmte Einzelinteressen staatsbürgerlicher Art verfolgen oder die auf den kommunalpolitischen Bereich beschränkt sind",
         "ist die vergünstigte Wohnraumüberlassung an Personen im Sinne des § 53",
         "ist mit der Maßgabe",
@@ -21793,9 +21793,9 @@
       "laeufe": 0,
       "verfahren": "syntaxanalyse",
       "hinweis": "Rein syntaktisch erzeugt, ohne Modelllauf. Automatisch erzeugt und nicht redaktionell geprüft. Keine Rechtsberatung.",
-      "text_hash": "90047d698e7c4172875a497e8710fc767c13bab960d977501025ba613401631e",
+      "text_hash": "aba0bad8503a2a90cce77ac81dbcc14b612afa996379f8df17da48bd48b82644",
       "format": 5,
-      "aktualisiert": "2026-08-18T10:33:47.368Z"
+      "aktualisiert": "2027-01-01T12:50:20.928Z"
     },
     "53": {
       "typ": "gemischt",
@@ -22159,7 +22159,7 @@
         {
           "pfad": "Nr. 2 Satz 5",
           "von": 931,
-          "bis": 1244,
+          "bis": 1172,
           "typ": "aussage",
           "junktor": "oder",
           "elemente": [
@@ -22181,37 +22181,26 @@
             },
             {
               "art": "rf",
-              "text": "ist bei Empfängern von Leistungen nach dem Zweiten oder Zwölften Buch Sozialgesetzbuch, des Wohngeldgesetzes, bei Empfängern von Leistungen nach § 27a des Bundesversorgungsgesetzes oder nach § 6a des Bundeskindergeldgesetzes als nachgewiesen",
-              "anzeige": "ist bei Empfängern von Leistungen nach dem Zweiten oder Zwölften Buch Sozialgesetzbuch, des Wohngeldgesetzes, bei Empfängern von Leistungen nach § 27a des Bundesversorgungsgesetzes oder nach § 6a des Bundeskindergeldgesetzes als nachgewiesen … anzusehen",
-              "teile": [
-                {
-                  "text": "ist bei Empfängern von Leistungen nach dem Zweiten oder Zwölften Buch Sozialgesetzbuch, des Wohngeldgesetzes, bei Empfängern von Leistungen nach § 27a des Bundesversorgungsgesetzes oder nach § 6a des Bundeskindergeldgesetzes als nachgewiesen",
-                  "von": 992,
-                  "laenge": 241
-                },
-                {
-                  "text": "anzusehen",
-                  "von": 1234,
-                  "laenge": 9
-                }
-              ],
+              "text": "ist bei Empfängern von Leistungen nach dem Zweiten oder Zwölften Buch Sozialgesetzbuch, des Wohngeldgesetzes oder nach § 6a des Bundeskindergeldgesetzes als nachgewiesen anzusehen",
+              "anzeige": null,
+              "teile": null,
               "pfad": "Nr. 2 Satz 5",
               "von": 992,
-              "laenge": 241,
-              "konfidenz": 0.48,
+              "laenge": 179,
+              "konfidenz": 0.6,
               "stimmen": 0,
               "laeufe": 0,
               "syntax": true,
               "gegenprobe": null,
               "beleg": null,
-              "grund": "Hauptsatzprädikat (mehrteilig)"
+              "grund": "Hauptsatzprädikat → Rechtsfolge"
             }
           ]
         },
         {
           "pfad": "Nr. 2 Satz 6",
-          "von": 1245,
-          "bis": 1441,
+          "von": 1173,
+          "bis": 1369,
           "typ": "aussage",
           "junktor": "oder",
           "elemente": [
@@ -22221,7 +22210,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Nr. 2 Satz 6",
-              "von": 1262,
+              "von": 1190,
               "laenge": 178,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -22235,8 +22224,8 @@
         },
         {
           "pfad": "Nr. 2 Satz 7",
-          "von": 1442,
-          "bis": 1821,
+          "von": 1370,
+          "bis": 1749,
           "typ": "konditional",
           "junktor": "oder",
           "elemente": [
@@ -22246,7 +22235,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Nr. 2 Satz 7",
-              "von": 1442,
+              "von": 1370,
               "laenge": 27,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -22263,17 +22252,17 @@
               "teile": [
                 {
                   "text": "kann auf einen Nachweis der wirtschaftlichen Hilfebedürftigkeit verzichtet werden",
-                  "von": 1470,
+                  "von": 1398,
                   "laenge": 81
                 },
                 {
                   "text": "dass nur wirtschaftlich hilfebedürftige Personen im vorstehenden Sinne unterstützt werden",
-                  "von": 1644,
+                  "von": 1572,
                   "laenge": 89
                 }
               ],
               "pfad": "Nr. 2 Satz 7",
-              "von": 1470,
+              "von": 1398,
               "laenge": 81,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -22289,7 +22278,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Nr. 2 Satz 7",
-              "von": 1553,
+              "von": 1481,
               "laenge": 89,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -22305,7 +22294,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Nr. 2 Satz 7",
-              "von": 1735,
+              "von": 1663,
               "laenge": 42,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -22321,7 +22310,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Nr. 2 Satz 7",
-              "von": 1778,
+              "von": 1706,
               "laenge": 38,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -22335,8 +22324,8 @@
         },
         {
           "pfad": "Nr. 3 Satz 1",
-          "von": 1825,
-          "bis": 1905,
+          "von": 1753,
+          "bis": 1833,
           "typ": "aussage",
           "junktor": "oder",
           "elemente": [
@@ -22346,7 +22335,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Nr. 3 Satz 1",
-              "von": 1825,
+              "von": 1753,
               "laenge": 66,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -22362,7 +22351,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Nr. 3 Satz 1",
-              "von": 1892,
+              "von": 1820,
               "laenge": 12,
               "konfidenz": 0.45,
               "stimmen": 0,
@@ -22376,8 +22365,8 @@
         },
         {
           "pfad": "Nr. 3 Satz 2",
-          "von": 1906,
-          "bis": 2079,
+          "von": 1834,
+          "bis": 2007,
           "typ": "aussage",
           "junktor": "oder",
           "elemente": [
@@ -22387,7 +22376,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Nr. 3 Satz 2",
-              "von": 1906,
+              "von": 1834,
               "laenge": 20,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -22403,7 +22392,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Nr. 3 Satz 2",
-              "von": 1927,
+              "von": 1855,
               "laenge": 32,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -22419,7 +22408,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Nr. 3 Satz 2",
-              "von": 1961,
+              "von": 1889,
               "laenge": 117,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -22433,8 +22422,8 @@
         },
         {
           "pfad": "Nr. 3 Satz 3",
-          "von": 2080,
-          "bis": 2255,
+          "von": 2008,
+          "bis": 2183,
           "typ": "konditional",
           "junktor": "oder",
           "elemente": [
@@ -22444,7 +22433,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Nr. 3 Satz 3",
-              "von": 2080,
+              "von": 2008,
               "laenge": 16,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -22460,7 +22449,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Nr. 3 Satz 3",
-              "von": 2097,
+              "von": 2025,
               "laenge": 53,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -22476,7 +22465,7 @@
               "anzeige": null,
               "teile": null,
               "pfad": "Nr. 3 Satz 3",
-              "von": 2152,
+              "von": 2080,
               "laenge": 102,
               "konfidenz": 0.6,
               "stimmen": 0,
@@ -22709,11 +22698,11 @@
                 },
                 {
                   "n": "7.",
-                  "t": "ist bei Empfängern von Leistungen nach dem Zweiten oder Zwölften Buch Sozialgesetzbuch, des Wohngeldgesetzes, bei Empfängern von Leistungen nach § 27a des Bundesversorgungsgesetzes oder nach § 6a des Bundeskindergeldgesetzes als nachgewiesen … anzusehen",
+                  "t": "ist bei Empfängern von Leistungen nach dem Zweiten oder Zwölften Buch Sozialgesetzbuch, des Wohngeldgesetzes oder nach § 6a des Bundeskindergeldgesetzes als nachgewiesen anzusehen",
                   "pfad": "Nr. 2 Satz 5",
-                  "konfidenz": 0.48,
+                  "konfidenz": 0.6,
                   "beleg": null,
-                  "mehrteilig": true
+                  "mehrteilig": false
                 },
                 {
                   "n": "8.",
@@ -22802,7 +22791,7 @@
         "tritt an die Stelle des Vierfachen das Fünffache des Regelsatzes",
         "bestimmte oder geeignete Bezüge",
         "Zu berücksichtigen",
-        "ist bei Empfängern von Leistungen nach dem Zweiten oder Zwölften Buch Sozialgesetzbuch, des Wohngeldgesetzes, bei Empfängern von Leistungen nach § 27a des Bundesversorgungsgesetzes oder nach § 6a des Bundeskindergeldgesetzes als nachgewiesen",
+        "ist bei Empfängern von Leistungen nach dem Zweiten oder Zwölften Buch Sozialgesetzbuch, des Wohngeldgesetzes oder nach § 6a des Bundeskindergeldgesetzes als nachgewiesen anzusehen",
         "kann den Nachweis mit Hilfe des jeweiligen Leistungsbescheids, der für den Unterstützungszeitraum maßgeblich ist, oder mit Hilfe der Bestätigung des Sozialleistungsträgers führen",
         "kann auf einen Nachweis der wirtschaftlichen Hilfebedürftigkeit verzichtet werden",
         "gilt § 60a Absatz 3 bis 5 entsprechend",
@@ -22817,7 +22806,7 @@
       "definitionen": [],
       "status": "syntaktisch",
       "markierbar": true,
-      "konfidenz": 0.578,
+      "konfidenz": 0.581,
       "belegquote": 0,
       "belege": [],
       "strittig": false,
@@ -22825,9 +22814,9 @@
       "laeufe": 0,
       "verfahren": "syntaxanalyse",
       "hinweis": "Rein syntaktisch erzeugt, ohne Modelllauf. Automatisch erzeugt und nicht redaktionell geprüft. Keine Rechtsberatung.",
-      "text_hash": "75c1efe364d8bcf021ac37218c1b1fefa7465bc964471e8da694c0b37ef7a297",
+      "text_hash": "17705bb1014d5e5c2b35577e8895978de791ba873432c58f11973e57f60df04b",
       "format": 5,
-      "aktualisiert": "2026-08-18T10:33:47.372Z"
+      "aktualisiert": "2027-01-01T12:50:20.936Z"
     },
     "54": {
       "typ": "gemischt",
@@ -249366,11 +249355,11 @@
             },
             {
               "art": "rf",
-              "text": "sind für die Feststellung des Überschreitens des Betrags von 500 000 Euro die Summe der positiven Einkünfte nach Satz 1 eines jeden Ehegatten oder Lebenspartners",
-              "anzeige": "sind für die Feststellung des Überschreitens des Betrags von 500 000 Euro die Summe der positiven Einkünfte nach Satz 1 eines jeden Ehegatten oder Lebenspartners … maßgebend",
+              "text": "sind für die Feststellung des Überschreitens des Betrags von 750 000 Euro die Summe der positiven Einkünfte nach Satz 1 eines jeden Ehegatten oder Lebenspartners",
+              "anzeige": "sind für die Feststellung des Überschreitens des Betrags von 750 000 Euro die Summe der positiven Einkünfte nach Satz 1 eines jeden Ehegatten oder Lebenspartners … maßgebend",
               "teile": [
                 {
-                  "text": "sind für die Feststellung des Überschreitens des Betrags von 500 000 Euro die Summe der positiven Einkünfte nach Satz 1 eines jeden Ehegatten oder Lebenspartners",
+                  "text": "sind für die Feststellung des Überschreitens des Betrags von 750 000 Euro die Summe der positiven Einkünfte nach Satz 1 eines jeden Ehegatten oder Lebenspartners",
                   "von": 375,
                   "laenge": 161
                 },
@@ -249402,7 +249391,7 @@
           "elemente": [
             {
               "art": "rf",
-              "text": "ist vom Beginn des Kalenderjahrs an zu erfüllen, das auf das Kalenderjahr folgt, in dem die Summe der positiven Einkünfte im Sinne des Satzes 1 mehr als 500 000 Euro beträgt",
+              "text": "ist vom Beginn des Kalenderjahrs an zu erfüllen, das auf das Kalenderjahr folgt, in dem die Summe der positiven Einkünfte im Sinne des Satzes 1 mehr als 750 000 Euro beträgt",
               "anzeige": null,
               "teile": null,
               "pfad": "Abs. 1 Satz 3",
@@ -249708,7 +249697,7 @@
                 },
                 {
                   "n": "2.",
-                  "t": "sind für die Feststellung des Überschreitens des Betrags von 500 000 Euro die Summe der positiven Einkünfte nach Satz 1 eines jeden Ehegatten oder Lebenspartners … maßgebend",
+                  "t": "sind für die Feststellung des Überschreitens des Betrags von 750 000 Euro die Summe der positiven Einkünfte nach Satz 1 eines jeden Ehegatten oder Lebenspartners … maßgebend",
                   "pfad": "Abs. 1 Satz 2",
                   "konfidenz": 0.6,
                   "beleg": null,
@@ -249716,7 +249705,7 @@
                 },
                 {
                   "n": "3.",
-                  "t": "ist vom Beginn des Kalenderjahrs an zu erfüllen, das auf das Kalenderjahr folgt, in dem die Summe der positiven Einkünfte im Sinne des Satzes 1 mehr als 500 000 Euro beträgt",
+                  "t": "ist vom Beginn des Kalenderjahrs an zu erfüllen, das auf das Kalenderjahr folgt, in dem die Summe der positiven Einkünfte im Sinne des Satzes 1 mehr als 750 000 Euro beträgt",
                   "pfad": "Abs. 1 Satz 3",
                   "konfidenz": 0.48,
                   "beleg": null,
@@ -249822,8 +249811,8 @@
       ],
       "rf": [
         "beträgt, haben die Aufzeichnungen und Unterlagen über die den Überschusseinkünften zu Grunde liegenden Einnahmen und Werbungskosten sechs Jahre aufzubewahren",
-        "sind für die Feststellung des Überschreitens des Betrags von 500 000 Euro die Summe der positiven Einkünfte nach Satz 1 eines jeden Ehegatten oder Lebenspartners",
-        "ist vom Beginn des Kalenderjahrs an zu erfüllen, das auf das Kalenderjahr folgt, in dem die Summe der positiven Einkünfte im Sinne des Satzes 1 mehr als 500 000 Euro beträgt",
+        "sind für die Feststellung des Überschreitens des Betrags von 750 000 Euro die Summe der positiven Einkünfte nach Satz 1 eines jeden Ehegatten oder Lebenspartners",
+        "ist vom Beginn des Kalenderjahrs an zu erfüllen, das auf das Kalenderjahr folgt, in dem die Summe der positiven Einkünfte im Sinne des Satzes 1 mehr als 750 000 Euro beträgt",
         "endet mit Ablauf des fünften aufeinanderfolgenden Kalenderjahrs, in dem die Voraussetzungen des Satzes 1 nicht erfüllt sind",
         "gilt entsprechend",
         "gelten entsprechend in den Fällen, in denen die zuständige Finanzbehörde den Steuerpflichtigen für die Zukunft zur Aufbewahrung der in Satz 1 genannten Aufzeichnungen und Unterlagen",
@@ -249843,9 +249832,9 @@
       "laeufe": 0,
       "verfahren": "syntaxanalyse",
       "hinweis": "Rein syntaktisch erzeugt, ohne Modelllauf. Automatisch erzeugt und nicht redaktionell geprüft. Keine Rechtsberatung.",
-      "text_hash": "61a9bb0155ba3f772cb2d3ef42004cf8c479f81164ad9cd28b709ef54756aeb6",
+      "text_hash": "0fc21e0648879f709f82a02f908f10308cb843b5bd99ce12739c5d66de4a67cf",
       "format": 5,
-      "aktualisiert": "2026-08-18T10:33:47.831Z"
+      "aktualisiert": "2027-01-01T12:50:20.985Z"
     },
     "147b": {
       "typ": "aussage",
