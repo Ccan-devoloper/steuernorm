@@ -1,5 +1,5 @@
 {
-  "erzeugt": "2027-01-01T12:50:20.816Z",
+  "erzeugt": "2027-01-01T13:37:13.801Z",
   "format": 5,
   "modelle": [
     "nur-syntax"
@@ -9,10 +9,10 @@
     {
       "abk": "AO",
       "normen": 504,
-      "bearbeitet": 3,
-      "uebernommen": 501,
+      "bearbeitet": 0,
+      "uebernommen": 504,
       "markierbar": 496,
-      "abgelehnt": 4,
+      "abgelehnt": 0,
       "vollstaendig": true
     },
     {
@@ -27,10 +27,10 @@
     {
       "abk": "EStG",
       "normen": 248,
-      "bearbeitet": 29,
-      "uebernommen": 219,
+      "bearbeitet": 0,
+      "uebernommen": 248,
       "markierbar": 221,
-      "abgelehnt": 98,
+      "abgelehnt": 0,
       "vollstaendig": true
     },
     {
@@ -45,10 +45,10 @@
     {
       "abk": "UStG",
       "normen": 94,
-      "bearbeitet": 15,
-      "uebernommen": 79,
+      "bearbeitet": 1,
+      "uebernommen": 93,
       "markierbar": 87,
-      "abgelehnt": 83,
+      "abgelehnt": 0,
       "vollstaendig": true
     },
     {
@@ -81,8 +81,8 @@
     {
       "abk": "FGO",
       "normen": 173,
-      "bearbeitet": 1,
-      "uebernommen": 172,
+      "bearbeitet": 0,
+      "uebernommen": 173,
       "markierbar": 166,
       "abgelehnt": 0,
       "vollstaendig": true
@@ -126,10 +126,10 @@
     {
       "abk": "InvStG",
       "normen": 58,
-      "bearbeitet": 4,
-      "uebernommen": 54,
+      "bearbeitet": 0,
+      "uebernommen": 58,
       "markierbar": 57,
-      "abgelehnt": 5,
+      "abgelehnt": 0,
       "vollstaendig": true
     }
   ],
